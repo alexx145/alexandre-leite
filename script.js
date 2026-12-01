@@ -82,3 +82,66 @@ window.copyEmail = function () {
         setTimeout(() => toast.classList.remove('show'), 4000);
     }
 };
+
+// Comunicação interna: abas, filtro e galeria ampliada
+document.addEventListener('DOMContentLoaded', () => {
+    const tabs = [...document.querySelectorAll('.cm-tab')];
+    const select = (t, focus) => {
+        tabs.forEach(x => {
+            const on = x === t;
+            x.setAttribute('aria-selected', on);
+            x.tabIndex = on ? 0 : -1;
+            document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (focus) t.focus();
+    };
+    tabs.forEach((t, i) => {
+        t.addEventListener('click', () => select(t));
+        t.addEventListener('keydown', e => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                e.preventDefault();
+                select(tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length], true);
+            }
+        });
+    });
+
+    const items = [...document.querySelectorAll('.cm-gi')];
+    document.querySelectorAll('.cm-f').forEach(b => b.addEventListener('click', () => {
+        document.querySelectorAll('.cm-f').forEach(x => x.setAttribute('aria-pressed', x === b));
+        const f = b.dataset.f;
+        items.forEach(it => { it.hidden = !(f === 'all' || it.dataset.cat === f); });
+    }));
+
+    const P = [
+        { src: 'assets/vivver/25-anos.jpg', kind: 'Vídeo · set/2024 · evento interno', title: '25 anos da Vivver: melhores momentos', desc: 'Registro da celebração dos 25 anos com os colaboradores, em 02/09/2024. Ajudei a organizar o evento, participei da criação da logo comemorativa e apoiei a produção do vídeo.', url: 'https://www.instagram.com/p/C_fp1T2Oebm/' },
+        { src: 'assets/vivver/jequie.jpg', kind: 'Carrossel · nov/2024 · relacionamento', title: 'Reunião técnica com município cliente', desc: 'Cobertura da reunião da diretoria e da equipe de implantação com os gestores de saúde de Jequié (BA).', url: 'https://www.instagram.com/p/DCXBvIQxlax/' },
+        { src: 'assets/vivver/faq.jpg', kind: 'Carrossel · jun/2024 · conteúdo explicativo', title: 'Dúvidas frequentes sobre a Vivver', desc: 'Um software técnico de gestão explicado em respostas simples para gestores e servidores municipais.', url: 'https://www.instagram.com/p/C8E84mQulMH/' },
+        { src: 'assets/vivver/dengue.jpg', kind: 'Post · nov/2024 · calendário de datas', title: '23/11: Dia de Combate à Dengue', desc: 'Conteúdo de prevenção ligado ao propósito da empresa, a saúde pública.', url: 'https://www.instagram.com/p/DCtj8nltP8I/' },
+        { src: 'assets/vivver/ano-novo.jpg', kind: 'Post · dez/2024 · mensagem institucional', title: 'Mensagem de Ano Novo', desc: 'Mensagem de fim de ano para colaboradores, clientes e parceiros, com o tom de voz da marca.', url: 'https://www.instagram.com/p/DEPg5pkxk6c/' }
+    ];
+    const lb = document.getElementById('cmLb');
+    if (!lb) return;
+    let idx = 0;
+    const show = i => {
+        idx = (i + P.length) % P.length;
+        const p = P[idx];
+        const img = document.getElementById('cmLbImg');
+        img.src = p.src; img.alt = p.title;
+        document.getElementById('cmLbKind').textContent = p.kind;
+        document.getElementById('cmLbTitle').textContent = p.title;
+        document.getElementById('cmLbDesc').textContent = p.desc;
+        document.getElementById('cmLbUrl').href = p.url;
+    };
+    document.querySelectorAll('.cm-open').forEach(b => b.addEventListener('click', () => {
+        show(+b.dataset.i);
+        if (typeof lb.showModal === 'function') lb.showModal(); else window.open(P[idx].url, '_blank', 'noopener');
+    }));
+    document.getElementById('cmLbX').onclick = () => lb.close();
+    document.getElementById('cmLbP').onclick = () => show(idx - 1);
+    document.getElementById('cmLbN').onclick = () => show(idx + 1);
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+    lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+    let sx = null;
+    lb.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); sx = null; });
+});

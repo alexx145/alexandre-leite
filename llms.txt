@@ -1,6 +1,6 @@
 # Alexandre Leite
 
-> Alexandre Leite é profissional de marketing digital e jornalista em Contagem, na região de Belo Horizonte (MG). Trabalha com mídia paga, SEO, CRM e conteúdo há mais de 5 anos e cobre as Eleições 2026 para a Rádio Itatiaia.
+> Alexandre Leite é profissional de marketing digital e jornalista em Contagem, na região de Belo Horizonte (MG). Trabalha com comunicação, marketing e conteúdo há mais de 5 anos: comunicação interna e institucional, mídia paga, SEO e CRM. Foi Analista de Comunicação e Marketing na Vivver Sistemas e cobriu as Eleições 2026 pela Rádio Itatiaia.
 
 Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto145@gmail.com · https://www.linkedin.com/in/alexandreleitemkt/
 
@@ -9,15 +9,21 @@ Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto1
 - [Portfolio (English)](https://alexandreleite-mkt.vercel.app/index-en.html)
 - [Portafolio (español)](https://alexandreleite-mkt.vercel.app/index-es.html)
 
+## Comunicação interna e institucional
+- Vivver Sistemas (abr/2024 – jun/2025), Analista de Comunicação e Marketing: e-mail interno, grupos de WhatsApp, avisos e campanhas de datas comemorativas para os colaboradores; eventos internos e a celebração dos 25 anos da empresa (02/09/2024), incluindo a criação da logo comemorativa; redes sociais, site e divulgação do EAD Vivver; trabalho com RH e Comercial.
+- Peças publicadas: https://alexandreleite-mkt.vercel.app/#comunicacao
+- Meta Wholesale: documentou o fluxo de atendimento da central de leads num Procedimento Operacional Padrão (POP).
+
 ## Resultados
 - +20% conversão de lead em venda — Meta Wholesale · CRM, mídia paga e IA. Conversão de lead em venda 20% maior, com relatório semanal de CAC, CPL e vendas por canal para os sócios.
 - +30% posicionamento orgânico — Saipos · SEO e conteúdo para SaaS B2B. Posicionamento orgânico do site 30% melhor.
 - +30% captação de novos clientes — Ozen · Projetos freelance. Captação de novos clientes 30% maior, combinando SEO, mídia paga e um novo site.
-- 250+ matérias assinadas — Rádio Itatiaia · Eleições 2026. Mais de 250 matérias publicadas e um manual editorial (hierarquia de fontes, checagem de dados, links internos para SEO) adotado pela equipe.
+- 250+ matérias assinadas — Rádio Itatiaia · Eleições 2026. Mais de 250 matérias publicadas, com cada dado conferido nos registros oficiais do TSE.
 
 ## Experiência
-- Jornalista freelancer · Eleições 2026 — Rádio Itatiaia · remoto (ago/2026 – atual)
+- Jornalista freelancer · Eleições 2026 — Rádio Itatiaia · remoto (ago/2026 – nov/2026)
 - Gerente de Marketing e BDC — Meta Wholesale · Pompano Beach, EUA (remoto) (jan/2026 – ago/2026)
+- Analista de Comunicação e Marketing — Vivver Sistemas · Belo Horizonte, MG (abr/2024 – jun/2025)
 - Head de Marketing e Conteúdo (único responsável pela área, freelancer) — Ozen (projetos freelance) · remoto (abr/2023 – jan/2026)
 - Analista de Conteúdo (promovido de Redator de Conteúdo Web em out/2022) — Saipos · remoto (abr/2022 – mar/2024)
 
