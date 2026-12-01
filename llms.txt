@@ -1,6 +1,6 @@
 # Alexandre Leite
 
-> Alexandre Leite é profissional de marketing digital e jornalista em Contagem, na região de Belo Horizonte (MG). Trabalha com comunicação, marketing e conteúdo há mais de 5 anos: comunicação interna e institucional, mídia paga, SEO e CRM. Foi Analista de Comunicação e Marketing na Vivver Sistemas e cobriu as Eleições 2026 pela Rádio Itatiaia.
+> Alexandre Leite é jornalista e profissional de marketing e comunicação em Contagem, na região de Belo Horizonte (MG). Trabalha com comunicação, marketing e conteúdo há mais de 5 anos: comunicação interna e institucional, mídia paga, SEO e CRM. Foi Analista de Comunicação e Marketing na Vivver Sistemas e cobriu as Eleições 2026 pela Rádio Itatiaia.
 
 Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto145@gmail.com · https://www.linkedin.com/in/alexandreleitemkt/
 
@@ -13,19 +13,21 @@ Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto1
 - Vivver Sistemas (abr/2024 – jun/2025), Analista de Comunicação e Marketing: e-mail interno, grupos de WhatsApp, avisos e campanhas de datas comemorativas para os colaboradores; eventos internos e a celebração dos 25 anos da empresa (02/09/2024), incluindo a criação da logo comemorativa; redes sociais, site e divulgação do EAD Vivver; trabalho com RH e Comercial.
 - Peças publicadas: https://alexandreleite-mkt.vercel.app/#comunicacao
 - Meta Wholesale: documentou o fluxo de atendimento da central de leads num Procedimento Operacional Padrão (POP).
+- Artigos sobre comunicação interna no blog: https://alexandreleite-mkt.vercel.app/blog/
 
 ## Resultados
+- 25 anos da Vivver Sistemas celebrados com o time — comunicação interna e institucional, da divulgação à festa (02/09/2024), com logo comemorativa que ajudou a criar.
 - +20% conversão de lead em venda — Meta Wholesale · CRM, mídia paga e IA. Conversão de lead em venda 20% maior, com relatório semanal de CAC, CPL e vendas por canal para os sócios.
 - +30% posicionamento orgânico — Saipos · SEO e conteúdo para SaaS B2B. Posicionamento orgânico do site 30% melhor.
-- +30% captação de novos clientes — Ozen · Projetos freelance. Captação de novos clientes 30% maior, combinando SEO, mídia paga e um novo site.
+- +30% captação de novos clientes — Ozen · projetos digitais para pequenas empresas. Captação de novos clientes 30% maior, combinando SEO, mídia paga e um novo site.
 - 250+ matérias assinadas — Rádio Itatiaia · Eleições 2026. Mais de 250 matérias publicadas, com cada dado conferido nos registros oficiais do TSE.
 
 ## Experiência
-- Jornalista freelancer · Eleições 2026 — Rádio Itatiaia · remoto (ago/2026 – nov/2026)
-- Gerente de Marketing e BDC — Meta Wholesale · Pompano Beach, EUA (remoto) (jan/2026 – ago/2026)
+- Consultor de Marketing e Conteúdo — autônomo · remoto (abr/2023 – atual): estratégia de marketing, conteúdo, SEO e CRM para empresas no Brasil e nos EUA. Projetos: Meta Wholesale (revenda de veículos, Flórida, EUA, jan–ago/2026), liderando o marketing e a central de atendimento de leads (BDC); Ozen (projetos digitais para pequenas empresas); Rádio Itatiaia (jornalismo freelance nas Eleições 2026, ago–nov/2026).
+- Camp Counselor (intercâmbio cultural) — Camp Stonewall · Connecticut, EUA (jun/2025 – ago/2025)
 - Analista de Comunicação e Marketing — Vivver Sistemas · Belo Horizonte, MG (abr/2024 – jun/2025)
-- Head de Marketing e Conteúdo (único responsável pela área, freelancer) — Ozen (projetos freelance) · remoto (abr/2023 – jan/2026)
-- Analista de Conteúdo (promovido de Redator de Conteúdo Web em out/2022) — Saipos · remoto (abr/2022 – mar/2024)
+- Analista de Conteúdo (promovido de Redator de Conteúdo Web em 6 meses) — Saipos · remoto (abr/2022 – mar/2024)
+- Copywriter, promovido a Copywriter Pleno — Nilo Lima Fotografia (dez/2020 – mar/2022)
 
 ## Formação
 - MBA em Marketing Digital e Vendas — UniAmérica Descomplica · 2024
@@ -33,6 +35,7 @@ Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto1
 - Ensino médio técnico em Informática (com programação) — IFMG
 
 ## Habilidades
+- Comunicação e design: Comunicação interna, Endomarketing, Eventos corporativos, Redação institucional, Redes sociais, Pacote Adobe, Photoshop, CorelDRAW, Canva, Pacote Office, Trello, Asana
 - Mídia paga: Meta Ads, Google Ads, Tráfego pago, Testes A/B, Testes de criativo
 - SEO e conteúdo: SEO técnico, SEO on-page, Pesquisa de palavras-chave, Arquitetura de conteúdo, GEO/AEO (buscas com IA), Copywriting, Inbound marketing, SEMrush, WordPress
 - Conversão e dados: CRO, Landing pages, GA4, Google Search Console, CAC e CPL, Métricas de atribuição, Dashboards, SQL, Power BI, Excel
@@ -62,6 +65,9 @@ Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto1
 
 ## Blog
 - [Todos os artigos](https://alexandreleite-mkt.vercel.app/blog/)
+- [Plano de comunicação interna: como montar o seu em 6 passos](https://alexandreleite-mkt.vercel.app/blog/plano-de-comunicacao-interna.html): Como montar um plano de comunicação interna: diagnóstico, públicos, objetivos, canais, calendário e indicadores, com um modelo simples para começar.
+- [Canais de comunicação interna: como escolher entre e-mail, WhatsApp, mural e intranet](https://alexandreleite-mkt.vercel.app/blog/canais-de-comunicacao-interna.html): Quando usar e-mail interno, WhatsApp, mural, intranet, reuniões e eventos na comunicação interna, e como evitar que a mensagem importante se perca.
+- [Calendário de endomarketing: como planejar datas comemorativas e eventos internos](https://alexandreleite-mkt.vercel.app/blog/calendario-de-endomarketing-datas-e-eventos.html): Como montar um calendário de endomarketing com datas comemorativas, campanhas e eventos internos que aproximam o time da empresa.
 - [Cluster de conteúdo: como montar página pilar e satélites para SEO e IA](https://alexandreleite-mkt.vercel.app/blog/cluster-de-conteudo-pagina-pilar.html): Como organizar o blog em clusters de conteúdo, com página pilar e satélites ligados por links internos, para ranquear no Google e ser citado por IAs.
 - [Reaproveitamento de conteúdo: como transformar um artigo em vários canais](https://alexandreleite-mkt.vercel.app/blog/reaproveitamento-de-conteudo-um-artigo-varios-canais.html): Como transformar um artigo de blog em posts, carrosséis, e-mails e material para o comercial, sem perder qualidade e medindo o resultado por canal.
 - [E-E-A-T na prática: como mostrar experiência real no conteúdo](https://alexandreleite-mkt.vercel.app/blog/e-e-a-t-experiencia-no-conteudo.html): O que é E-E-A-T, como mostrar experiência real nos seus artigos e o que aumenta a confiança no conteúdo, no Google e nas respostas de IA.

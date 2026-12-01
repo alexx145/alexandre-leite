@@ -457,3 +457,25 @@ dialog.cm-lb::backdrop { background: rgba(5, 14, 30, 0.86); }
 @media (min-width: 960px) and (max-width: 1099px) {
     .nav-links a { padding: 0.35rem 0.34rem; font-size: 0.78rem; }
 }
+/* v3: destaque 25 anos, galeria 3x3, experiência alinhada */
+.cm-feature { display: block; background: linear-gradient(160deg, var(--navy), #0b3a73); color: #fff; border-radius: 18px; padding: 1.25rem; }
+.cm-feature .tag { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.cm-feature h4 { color: #fff; font-size: 1.25rem; margin: 0.35rem 0 0.9rem; }
+.cm-tl { list-style: none; position: relative; margin-bottom: 1.1rem; }
+.cm-tl::before { content: ''; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: rgba(156, 194, 255, 0.5); }
+.cm-tl li { position: relative; padding: 0 0 0.8rem 1.6rem; font-size: 0.85rem; color: #c9d6ea; line-height: 1.45; }
+.cm-tl li:last-child { padding-bottom: 0; }
+.cm-tl li::before { content: ''; position: absolute; left: 1px; top: 4px; width: 14px; height: 14px; border-radius: 50%; background: var(--navy); border: 3px solid #9cc2ff; }
+.cm-tl strong { display: block; color: #fff; font-size: 0.92rem; }
+.cm-see { width: 100%; background: #fff; color: var(--accent-color); border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.cm-more { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; min-height: 0; margin-top: 0.75rem; padding: 0.9rem 1.1rem; }
+.cm-xlink { margin: 1.75rem 0 0; font-size: 0.92rem; }
+.cm-xlink a, .case-card dd a { color: var(--accent-color); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.job-sub { margin: 0.9rem 0 0.35rem; font-size: 0.9rem; color: var(--text-secondary); }
+.job-sub strong { color: var(--text-primary); }
+.job-tools { margin-top: 0.8rem; font-size: 0.82rem; color: var(--text-tertiary); }
+.job-photo { width: 100%; max-width: 360px; border-radius: 12px; margin: 0.4rem 0 0.8rem; }
+@media (min-width: 640px) {
+    .service-grid { grid-template-columns: repeat(3, 1fr); }
+    .case-wide { grid-column: 1 / -1; }
+}

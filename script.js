@@ -113,12 +113,22 @@ document.addEventListener('DOMContentLoaded', () => {
     }));
 
     const P = [
-        { src: 'assets/vivver/25-anos.jpg', kind: 'Vídeo · set/2024 · evento interno', title: '25 anos da Vivver: melhores momentos', desc: 'Registro da celebração dos 25 anos com os colaboradores, em 02/09/2024. Ajudei a organizar o evento, participei da criação da logo comemorativa e apoiei a produção do vídeo.', url: 'https://www.instagram.com/p/C_fp1T2Oebm/' },
+        { src: 'assets/vivver/25-anos.jpg', kind: 'Vídeo · set/2024 · público interno', title: '25 anos da Vivver: melhores momentos', desc: 'Registro da celebração dos 25 anos com os colaboradores, em 02/09/2024. Ajudei a organizar o evento, participei da criação da logo comemorativa e apoiei a produção do vídeo.', url: 'https://www.instagram.com/p/C_fp1T2Oebm/' },
+        { src: 'assets/vivver/25-anos-obrigado.jpg', kind: 'Post · set/2024 · público interno', title: '25 anos: obrigado a clientes e colaboradores', desc: 'Peça do dia do aniversário, com a identidade comemorativa dos 25 anos, agradecendo a clientes e colaboradores.', url: 'https://www.instagram.com/p/C_acRXIOrr-/' },
+        { src: 'assets/vivver/estagiario.jpg', kind: 'Post · ago/2024 · público interno', title: 'Dia do Estagiário', desc: 'Homenagem aos estagiários da empresa, com tom leve e de reconhecimento ao time.', url: 'https://www.instagram.com/p/C-0b2_spwtM/' },
         { src: 'assets/vivver/jequie.jpg', kind: 'Carrossel · nov/2024 · relacionamento', title: 'Reunião técnica com município cliente', desc: 'Cobertura da reunião da diretoria e da equipe de implantação com os gestores de saúde de Jequié (BA).', url: 'https://www.instagram.com/p/DCXBvIQxlax/' },
         { src: 'assets/vivver/faq.jpg', kind: 'Carrossel · jun/2024 · conteúdo explicativo', title: 'Dúvidas frequentes sobre a Vivver', desc: 'Um software técnico de gestão explicado em respostas simples para gestores e servidores municipais.', url: 'https://www.instagram.com/p/C8E84mQulMH/' },
-        { src: 'assets/vivver/dengue.jpg', kind: 'Post · nov/2024 · calendário de datas', title: '23/11: Dia de Combate à Dengue', desc: 'Conteúdo de prevenção ligado ao propósito da empresa, a saúde pública.', url: 'https://www.instagram.com/p/DCtj8nltP8I/' },
+        { src: 'assets/vivver/ead.jpg', kind: 'Carrossel · mai/2024 · divulgação', title: 'EAD Vivver: cadastro e acesso aos cursos', desc: 'Passo a passo para colaboradores e clientes se cadastrarem na plataforma de cursos gratuitos do EAD Vivver.', url: 'https://www.instagram.com/p/C68tOx3t4vm/' },
+        { src: 'assets/vivver/dengue.jpg', kind: 'Post · nov/2024 · datas comemorativas', title: '23/11: Dia de Combate à Dengue', desc: 'Conteúdo de prevenção ligado ao propósito da empresa, a saúde pública.', url: 'https://www.instagram.com/p/DCtj8nltP8I/' },
+        { src: 'assets/vivver/servidor.jpg', kind: 'Post · out/2024 · datas comemorativas', title: 'Dia do Servidor Público', desc: 'Homenagem aos servidores públicos, o público que usa o sistema da Vivver nas prefeituras.', url: 'https://www.instagram.com/p/DBqqy5_MkNF/' },
         { src: 'assets/vivver/ano-novo.jpg', kind: 'Post · dez/2024 · mensagem institucional', title: 'Mensagem de Ano Novo', desc: 'Mensagem de fim de ano para colaboradores, clientes e parceiros, com o tom de voz da marca.', url: 'https://www.instagram.com/p/DEPg5pkxk6c/' }
     ];
+    document.querySelectorAll('.cm-see').forEach(b => b.addEventListener('click', () => {
+        const f = document.querySelector('.cm-f[data-f="' + b.dataset.f + '"]');
+        if (f) f.click();
+        const g = document.getElementById('cmGallery');
+        if (g) g.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
     const lb = document.getElementById('cmLb');
     if (!lb) return;
     let idx = 0;
