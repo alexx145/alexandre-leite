@@ -455,7 +455,7 @@ dialog.cm-lb::backdrop { background: rgba(5, 14, 30, 0.86); }
     .nav-links a { padding: 0.4rem 0.55rem; font-size: 0.85rem; }
 }
 @media (min-width: 960px) and (max-width: 1099px) {
-    .nav-links a { padding: 0.35rem 0.34rem; font-size: 0.78rem; }
+    .nav-links a { padding: 0.35rem 0.3rem; font-size: 0.76rem; }
 }
 /* v3: destaque 25 anos, galeria 3x3, experiência alinhada */
 .cm-feature { display: block; background: linear-gradient(160deg, var(--navy), #0b3a73); color: #fff; border-radius: 18px; padding: 1.25rem; }
