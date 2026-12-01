@@ -108,3 +108,4 @@ img { max-width: 100%; height: auto; display: block; }
 @media (min-width: 960px) { .grid { grid-template-columns: repeat(3, 1fr); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 @media print { .navbar, .toc, .more, .foot { display: none; } body { background: #fff; } }
+.c-teal { background: linear-gradient(135deg, #0f9b8e, #0b5d63); }
