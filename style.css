@@ -449,3 +449,11 @@ dialog.cm-lb::backdrop { background: rgba(5, 14, 30, 0.86); }
 @media (min-width: 640px) { .cm-stats b { font-size: 1.5rem; } .cm-stats span { font-size: 0.8rem; } }
 .cm-doc-s { gap: 0.6rem; }
 @media (min-width: 960px) { .cm-doc-s { grid-template-columns: 1fr 1fr; } .cm-doc-s .cm-note { grid-column: 1 / -1; margin: 0; } }
+@media (min-width: 960px) {
+    .brand { white-space: nowrap; }
+    .nav-links { gap: 0; }
+    .nav-links a { padding: 0.4rem 0.55rem; font-size: 0.85rem; }
+}
+@media (min-width: 960px) and (max-width: 1099px) {
+    .nav-links a { padding: 0.35rem 0.34rem; font-size: 0.78rem; }
+}
