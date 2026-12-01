@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alexandre Leite | Portfólio de Comunicação Interna e Institucional</title>
+<meta name="description" content="Portfólio de comunicação interna e institucional de Alexandre Leite, jornalista (UFV) e analista de comunicação e marketing em Belo Horizonte.">
+<meta name="robots" content="noindex, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8fafd;--surface:#fff;--text:#0f1b2d;--text2:#46536a;--text3:#6b7890;--accent:#004488;--accent-dark:#002e5c;--bright:#2f6fe0;--soft:#e6eef8;--navy:#0a1f3d;--border:#e2e8f0;--r:16px}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.6;letter-spacing:-.01em;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+p{color:var(--text2)}
+.container{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+section{padding:3rem 0}
+.alt{background:var(--surface)}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--bright);margin-bottom:.5rem}
+.title{font-size:1.75rem;margin-bottom:.6rem}
+.lead{max-width:680px;margin-bottom:1.5rem}
+/* nav */
+.top{position:sticky;top:0;z-index:20;background:rgba(248,250,253,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.top .container{display:flex;align-items:center;justify-content:space-between;height:60px;gap:1rem}
+.brand{font-weight:800;color:var(--text);font-size:1rem}
+.top nav{display:flex;gap:1.1rem;font-size:.9rem;font-weight:600;overflow-x:auto;white-space:nowrap}
+.top nav a{color:var(--text2)}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--navy),var(--accent));color:#fff;padding:3.5rem 0 3rem}
+.hero .container{display:grid;gap:2rem;align-items:center}
+.hero img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.25)}
+.hero h1{font-size:2.2rem;color:#fff;margin:.4rem 0 .8rem}
+.hero p{color:#dbe6f5;max-width:640px}
+.hero .eyebrow{color:#9cc2ff}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.tag{font-size:.8rem;font-weight:600;padding:.35rem .75rem;border-radius:999px;background:rgba(255,255,255,.12);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.92rem}
+.btn-w{background:#fff;color:var(--accent)}
+.btn-o{border:2px solid rgba(255,255,255,.5);color:#fff}
+.btn:hover{text-decoration:none;opacity:.92}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:-1.75rem;position:relative}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:1.1rem 1rem;box-shadow:0 6px 20px rgba(10,31,61,.06)}
+.stat b{display:block;font-size:1.6rem;font-weight:800;color:var(--accent);letter-spacing:-.03em}
+.stat span{font-size:.86rem;color:var(--text2)}
+/* cards */
+.grid2{display:grid;gap:1.25rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:1.4rem}
+.alt .card{background:var(--bg)}
+.card h3{font-size:1.15rem;margin-bottom:.35rem}
+.meta{font-size:.85rem;color:var(--text3);margin-bottom:.8rem}
+.card ul{padding-left:1.1rem;color:var(--text2)}
+.card li{margin-bottom:.45rem}
+.card li::marker{color:var(--bright)}
+.pill{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--soft);padding:.25rem .6rem;border-radius:999px;margin-bottom:.7rem}
+/* posts */
+.posts{display:grid;gap:1.25rem;margin-top:1.5rem}
+.post{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.post .embed{background:#fafafa;min-height:120px}
+.post .embed>blockquote>a{display:flex;align-items:center;justify-content:center;min-height:120px;font-weight:600}
+.post .embed blockquote{margin:0!important;min-width:0!important;width:100%!important;border:0!important;border-radius:0!important}
+.post .cap{padding:1rem 1.1rem 1.2rem}
+.post .cap h4{font-size:.98rem;font-weight:700;margin-bottom:.25rem}
+.post .cap p{font-size:.88rem}
+.post .cap .meta{margin:.15rem 0 .5rem}
+/* method */
+.steps{display:grid;gap:1rem;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:1.2rem 1.2rem 1.2rem 3.6rem;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:1.1rem;top:1.15rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1rem;margin-bottom:.25rem}
+.step p{font-size:.92rem}
+/* links list */
+.links{display:grid;gap:.75rem;margin-top:1rem}
+.links a{display:block;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:.9rem 1rem;color:var(--text);font-weight:600;font-size:.95rem}
+.links a small{display:block;color:var(--text3);font-weight:500;font-size:.8rem;margin-top:.15rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{font-size:.85rem;font-weight:600;padding:.4rem .8rem;border-radius:999px;background:var(--soft);color:var(--accent-dark)}
+.note{font-size:.82rem;color:var(--text3);margin-top:1rem}
+footer{background:var(--navy);color:#c9d6ea;padding:2.5rem 0}
+footer h2{color:#fff;font-size:1.5rem;margin-bottom:.5rem}
+footer p{color:#c9d6ea}
+footer .btns .btn-o{border-color:rgba(255,255,255,.35)}
+footer small{display:block;margin-top:1.5rem;color:#8ea3c2}
+@media(min-width:720px){
+ .hero .container{grid-template-columns:auto 1fr}
+ .hero h1{font-size:2.6rem}
+ .stats{grid-template-columns:repeat(4,1fr)}
+ .grid2{grid-template-columns:1fr 1fr}
+ .posts{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .links{grid-template-columns:1fr 1fr}
+ .title{font-size:2rem}
+}
+@media(min-width:1000px){.posts{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="container">
+  <span class="brand">Alexandre Leite</span>
+  <nav aria-label="Seções">
+   <a href="#vivver">Vivver</a>
+   <a href="#padrao">Padrão editorial</a>
+   <a href="#mudanca">Mudanças e processos</a>
+   <a href="#metodo">Como trabalho</a>
+   <a href="#contato">Contato</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="container">
+  <img src="assets/profile.jpg" alt="Foto de Alexandre Leite" width="132" height="132">
+  <div>
+   <p class="eyebrow">Portfólio · Comunicação interna e institucional</p>
+   <h1>Comunicação clara para quem faz a empresa funcionar.</h1>
+   <p>Sou jornalista (UFV), com MBA em Marketing Digital e Vendas, e trabalho há mais de 5 anos com comunicação e conteúdo. Como Analista de Comunicação e Marketing na Vivver Sistemas, cuidei da comunicação interna, dos eventos da empresa e dos canais institucionais, falando com colaboradores, prefeituras clientes e público geral.</p>
+   <div class="tags">
+    <span class="tag">Comunicação interna</span><span class="tag">Endomarketing e eventos</span><span class="tag">Redação institucional</span><span class="tag">Jornalismo</span><span class="tag">Belo Horizonte e região</span>
+   </div>
+   <div class="btns">
+    <a class="btn btn-w" href="assets/Alexandre_Leite_CV_Comunicacao.pdf" target="_blank" rel="noopener">Baixar currículo (PDF)</a>
+    <a class="btn btn-o" href="#contato">Entrar em contato</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="container">
+ <div class="stats">
+  <div class="stat"><b>14 meses</b><span>como Analista de Comunicação e Marketing (Vivver)</span></div>
+  <div class="stat"><b>25 anos</b><span>da Vivver: apoio na celebração e na identidade comemorativa</span></div>
+  <div class="stat"><b>250+</b><span>matérias assinadas como jornalista</span></div>
+  <div class="stat"><b>6 meses</b><span>para ser promovido na Saipos (SaaS B2B)</span></div>
+ </div>
+</div>
+
+<!-- VIVVER -->
+<section id="vivver">
+ <div class="container">
+  <p class="eyebrow">Case principal · abr/2024 – jun/2025</p>
+  <h2 class="title">Vivver Sistemas: comunicação interna e institucional</h2>
+  <p class="lead">A Vivver é uma empresa de tecnologia para a gestão da saúde pública, com prefeituras como clientes. Como Analista de Comunicação e Marketing, eu cuidava da comunicação com três públicos ao mesmo tempo: colaboradores, prefeituras clientes e público geral, sempre em parceria com o RH e o Comercial.</p>
+
+  <div class="grid2">
+   <div class="card">
+    <span class="pill">Público interno</span>
+    <h3>Comunicação com os colaboradores</h3>
+    <ul>
+     <li>E-mail interno e grupos de WhatsApp para avisos, comunicados e campanhas.</li>
+     <li>Calendário de datas comemorativas, com peças para o time.</li>
+     <li>Eventos internos e celebrações, da divulgação para o time à produção da festa, incluindo os 25 anos da empresa (02/09/2024).</li>
+     <li>Participação na criação da identidade comemorativa dos 25 anos.</li>
+     <li>Trabalho junto ao RH na comunicação com os colaboradores.</li>
+    </ul>
+   </div>
+   <div class="card">
+    <span class="pill">Público externo</span>
+    <h3>Canais institucionais</h3>
+    <ul>
+     <li>Redes sociais e site, com conteúdo para prefeituras clientes e público geral.</li>
+     <li>Cobertura institucional de visitas e reuniões técnicas com municípios clientes.</li>
+     <li>Divulgação do EAD Vivver, plataforma de cursos gratuitos para servidores municipais que usam o sistema.</li>
+     <li>Conteúdo de utilidade pública alinhado à saúde (datas de prevenção e campanhas).</li>
+     <li>Materiais e divulgação em parceria com o Comercial.</li>
+    </ul>
+   </div>
+  </div>
+
+  <h3 style="margin-top:2.25rem;font-size:1.2rem">Peças publicadas no Instagram da Vivver</h3>
+  <p class="note" style="margin-top:.3rem">Publicações oficiais da @vivver_sistemas que produzi ou das quais participei.</p>
+  <div class="posts">
+   <article class="post">
+    <div class="embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C_fp1T2Oebm/" data-instgrm-version="14"><a href="https://www.instagram.com/p/C_fp1T2Oebm/">Ver no Instagram</a></blockquote></div>
+    <div class="cap"><h4>25 anos da Vivver: melhores momentos</h4><p class="meta">Vídeo · set/2024 · evento interno</p><p>Registro da celebração dos 25 anos com os colaboradores. Apoiei a organização do evento e a produção do vídeo.</p></div>
+   </article>
+   <article class="post">
+    <div class="embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DCXBvIQxlax/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DCXBvIQxlax/">Ver no Instagram</a></blockquote></div>
+    <div class="cap"><h4>Reunião técnica com município cliente</h4><p class="meta">Carrossel · nov/2024 · relacionamento institucional</p><p>Cobertura da reunião da diretoria e da equipe de implantação com os gestores de saúde de Jequié (BA), valorizando o time e o cliente.</p></div>
+   </article>
+   <article class="post">
+    <div class="embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C8E84mQulMH/" data-instgrm-version="14"><a href="https://www.instagram.com/p/C8E84mQulMH/">Ver no Instagram</a></blockquote></div>
+    <div class="cap"><h4>Perguntas frequentes sobre a Vivver</h4><p class="meta">Carrossel · jun/2024 · conteúdo explicativo</p><p>Tradução de um software técnico de gestão em respostas simples para gestores e servidores municipais.</p></div>
+   </article>
+   <article class="post">
+    <div class="embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DCtj8nltP8I/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DCtj8nltP8I/">Ver no Instagram</a></blockquote></div>
+    <div class="cap"><h4>23/11 – Dia de Combate à Dengue</h4><p class="meta">Post · nov/2024 · calendário de datas</p><p>Conteúdo de prevenção ligado ao propósito da empresa, a saúde pública, dentro do calendário de datas comemorativas.</p></div>
+   </article>
+   <article class="post">
+    <div class="embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DEPg5pkxk6c/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DEPg5pkxk6c/">Ver no Instagram</a></blockquote></div>
+    <div class="cap"><h4>Mensagem de Ano Novo</h4><p class="meta">Post · dez/2024 · mensagem institucional</p><p>Mensagem de encerramento de ano para colaboradores, clientes e parceiros, com o tom de voz da marca.</p></div>
+   </article>
+   <article class="post">
+    <div class="cap" style="padding-top:1.4rem">
+     <span class="pill">Mais peças</span>
+     <h4>Outras publicações do período</h4>
+     <p>Produzi outras publicações da @vivver_sistemas entre abr/2024 e dez/2024, como datas comemorativas, conteúdos de produto e coberturas de implantação em municípios.</p>
+     <p style="margin-top:.75rem"><a href="https://www.instagram.com/vivver_sistemas/" target="_blank" rel="noopener">Ver o perfil @vivver_sistemas ↗</a></p>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- PADRAO EDITORIAL -->
+<section id="padrao" class="alt">
+ <div class="container">
+  <p class="eyebrow">Padrão e processo · ago–nov/2026</p>
+  <h2 class="title">Manual editorial e redação jornalística</h2>
+  <p class="lead">Na cobertura das Eleições 2026 pela Rádio Itatiaia, além de mais de 250 matérias assinadas, escrevi o manual editorial adotado pela equipe. É o mesmo raciocínio de uma comunicação interna organizada: regras claras, checagem antes de publicar e um padrão que qualquer pessoa do time consegue seguir.</p>
+  <div class="grid2">
+   <div class="card">
+    <span class="pill">Governança</span>
+    <h3>O que o manual definiu</h3>
+    <ul>
+     <li>Hierarquia de fontes: o que pode ser publicado e com qual confirmação.</li>
+     <li>Checagem de dados em registros oficiais antes de publicar.</li>
+     <li>Padrão de texto e de títulos para toda a equipe.</li>
+     <li>Links internos para organizar o conteúdo e facilitar a navegação.</li>
+    </ul>
+   </div>
+   <div class="card">
+    <span class="pill">Amostras de texto</span>
+    <h3>Matérias de serviço e explicativas</h3>
+    <div class="links" style="grid-template-columns:1fr">
+     <a href="https://www.itatiaia.com.br/politica/eleicoes/saude-veja-o-que-propoem-os-principais-candidatos-ao-governo-de-minas/" target="_blank" rel="noopener">Saúde: o que propõem os candidatos ao governo de Minas<small>Comparativo explicativo · Rádio Itatiaia</small></a>
+     <a href="https://www.itatiaia.com.br/politica/eleicoes/divida-e-propag-veja-o-que-propoem-os-principais-candidatos-ao-governo-de-minas/" target="_blank" rel="noopener">Dívida e Propag: as propostas para as contas de Minas<small>Tema econômico explicado de forma simples · Rádio Itatiaia</small></a>
+     <a href="https://www.itatiaia.com.br/politica/eleicoes/adesivo-eleitoral-no-carro-pode-anular-o-seguro-saiba-como-evitar-o-prejuizo/" target="_blank" rel="noopener">Adesivo eleitoral no carro pode anular o seguro<small>Matéria de serviço · Rádio Itatiaia</small></a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MUDANCA E PROCESSOS -->
+<section id="mudanca">
+ <div class="container">
+  <p class="eyebrow">Comunicar mudanças e processos</p>
+  <h2 class="title">Quando a mensagem precisa virar ação</h2>
+  <p class="lead">Boa parte da comunicação interna é ajudar as pessoas a entender e adotar uma mudança. Duas experiências em que fiz isso:</p>
+  <div class="grid2">
+   <div class="card">
+    <span class="pill">Saipos · abr/2022 – mar/2024</span>
+    <h3>Comunicação de lançamentos para a base de clientes</h3>
+    <p class="meta">Analista de Conteúdo, promovido de Redator em 6 meses</p>
+    <ul>
+     <li>Escrevi a comunicação de lançamento de novas funcionalidades do produto.</li>
+     <li>Produzi conteúdo de apoio à retenção, explicando como usar melhor o sistema.</li>
+     <li>Linguagem simples para um público que não é técnico: donos e equipes de restaurantes.</li>
+    </ul>
+   </div>
+   <div class="card">
+    <span class="pill">Meta Wholesale · jan–ago/2026</span>
+    <h3>Processos documentados para o time executar sozinho</h3>
+    <p class="meta">Consultoria de marketing para empresa nos EUA</p>
+    <ul>
+     <li>Documentei os processos de atendimento num passo a passo que a equipe comercial seguia sem depender de mim.</li>
+     <li>Padronizei a sequência de follow-up do time, com +20% na conversão de lead em venda.</li>
+     <li>Relatório semanal aos sócios com os números de cada canal.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- METODO -->
+<section id="metodo" class="alt">
+ <div class="container">
+  <p class="eyebrow">Como eu trabalho</p>
+  <h2 class="title">Comunicação interna, do diagnóstico ao resultado</h2>
+  <p class="lead">Numa organização grande, com públicos e unidades diferentes, sigo cinco princípios:</p>
+  <div class="steps">
+   <div class="step"><h3>Ouvir antes de comunicar</h3><p>Entender o que cada público precisa saber, com RH, lideranças e as próprias equipes.</p></div>
+   <div class="step"><h3>Calendário e planejamento</h3><p>Datas, campanhas e eventos planejados com antecedência, sem depender só de demandas urgentes.</p></div>
+   <div class="step"><h3>Canal certo para cada público</h3><p>E-mail, WhatsApp, mural, intranet ou evento, escolhidos conforme quem precisa receber a mensagem.</p></div>
+   <div class="step"><h3>Linguagem clara e checada</h3><p>Texto simples, informação conferida na fonte e padrão de marca respeitado, com os fluxos de aprovação.</p></div>
+   <div class="step"><h3>Medir e ajustar</h3><p>Acompanhar alcance, abertura, participação em campanhas e eventos e o retorno das equipes para melhorar a próxima ação.</p></div>
+   <div class="step"><h3>Uso responsável de IA</h3><p>IA para ganhar agilidade em rascunhos e revisões, sempre com checagem e revisão humana antes de publicar.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- HABILIDADES -->
+<section>
+ <div class="container">
+  <p class="eyebrow">Habilidades e formação</p>
+  <h2 class="title">Ferramentas e base</h2>
+  <div class="grid2" style="margin-top:1.25rem">
+   <div class="card">
+    <h3>Habilidades</h3>
+    <div class="chips" style="margin-top:.75rem">
+     <span class="chip">Comunicação interna</span><span class="chip">Endomarketing</span><span class="chip">Eventos corporativos</span><span class="chip">Redação institucional</span><span class="chip">Jornalismo e apuração</span><span class="chip">Roteiros</span><span class="chip">Redes sociais</span><span class="chip">Apresentação e entrevistas</span><span class="chip">Pacote Adobe</span><span class="chip">Canva</span><span class="chip">Pacote Office</span><span class="chip">WordPress</span><span class="chip">GA4</span><span class="chip">IA na produção de textos</span><span class="chip">Inglês e espanhol fluentes</span>
+    </div>
+   </div>
+   <div class="card">
+    <h3>Formação</h3>
+    <ul style="margin-top:.6rem">
+     <li><b>Jornalismo (Comunicação Social)</b>, Universidade Federal de Viçosa (UFV), 2018–2023</li>
+     <li><b>MBA em Marketing Digital e Vendas</b>, UniAmérica Descomplica, 2024</li>
+     <li>Storytelling (Santander Open Academy) · Copywriting (O Novo Mercado)</li>
+     <li>Intercâmbio internacional nos EUA (2025), com comunicação diária em inglês</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer id="contato">
+ <div class="container">
+  <h2>Vamos conversar?</h2>
+  <p>Moro em Contagem (MG) e busco uma posição em comunicação para crescer na instituição no longo prazo.</p>
+  <div class="btns">
+   <a class="btn btn-w" href="mailto:alexandreaugusto145@gmail.com">alexandreaugusto145@gmail.com</a>
+   <a class="btn btn-o" href="https://www.linkedin.com/in/alexandreleitemkt" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <small>Portfólio completo de marketing, SEO e jornalismo: <a href="/" style="color:#9cc2ff">alexandreleite-mkt.vercel.app</a></small>
+ </div>
+</footer>
+
+<script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
