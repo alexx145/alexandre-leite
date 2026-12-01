@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://alexandreleite-mkt.vercel.app/"
 BLOG = BASE + "blog/"
 PER_PAGE = 12
-CATS = {"SEO e IA": "c-blue", "Marketing": "c-green", "CRM e automação": "c-navy", "Jornalismo": "c-red", "Carreira": "c-navy"}
+CATS = {"SEO e IA": "c-blue", "Marketing": "c-green", "CRM e automação": "c-navy", "Jornalismo": "c-red", "Carreira": "c-navy", "Comunicação interna": "c-teal"}
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 e = lambda s: html.escape(s, quote=True)
 
@@ -212,7 +212,7 @@ def index_page(posts, page, pages):
     name = "index.html" if page == 1 else f"pagina-{page}.html"
     url = BLOG if page == 1 else BLOG + name
     title = "Blog de Alexandre Leite | SEO, IA, marketing e jornalismo" + (f" (página {page})" if page > 1 else "")
-    desc = "Artigos de Alexandre Leite sobre SEO, buscas com IA (AEO/GEO), marketing de conteúdo, CRM e jornalismo, escritos a partir da prática."
+    desc = "Artigos de Alexandre Leite sobre SEO, buscas com IA (AEO/GEO), marketing de conteúdo, CRM, comunicação interna e jornalismo, escritos a partir da prática."
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Blog", "@id": BLOG + "#blog", "name": "Blog de Alexandre Leite", "url": BLOG, "description": desc, "inLanguage": "pt-BR",
          "author": {"@id": BASE + "#person"},
@@ -225,7 +225,7 @@ def index_page(posts, page, pages):
     o.append('''    <main id="main">
         <section class="wrap blog-head">
             <p class="eyebrow">Blog</p>
-            <h1>SEO, buscas com IA, marketing e jornalismo</h1>
+            <h1>SEO, IA, marketing, comunicação e jornalismo</h1>
             <p>Textos curtos e práticos sobre o que eu faço no dia a dia: conteúdo que ranqueia, páginas que a IA cita, mídia paga, CRM e apuração.</p>
         </section>
         <section class="wrap">
@@ -266,7 +266,7 @@ def build(posts):
                     f"<pubDate>{datetime.datetime.strptime(p['date'], '%Y-%m-%d').strftime('%a, %d %b %Y 12:00:00 -0300')}</pubDate>"
                     f"<description>{e(p['description'])}</description></item>\n" for p in posts[:30])
     write("blog/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Blog de Alexandre Leite</title><link>{BLOG}</link>'
-                           f"<description>SEO, buscas com IA, marketing e jornalismo.</description><language>pt-BR</language>\n{items}</channel></rss>\n")
+                           f"<description>SEO, buscas com IA, marketing, comunicação interna e jornalismo.</description><language>pt-BR</language>\n{items}</channel></rss>\n")
     # sitemap (mantém a data das páginas do portfólio que já estavam lá)
     sm_path = os.path.join(ROOT, "sitemap.xml")
     old = open(sm_path, encoding="utf-8").read() if os.path.exists(sm_path) else ""
