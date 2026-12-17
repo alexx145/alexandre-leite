@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robots.txt e bots de IA: seu site bloqueia o ChatGPT?</title>
+    <meta name="description" content="Como checar se o robots.txt e o firewall do seu site bloqueiam GPTBot, OAI-SearchBot, ClaudeBot e PerplexityBot, e o que liberar para ser citado por IA.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html">
+    <link rel="alternate" type="application/rss+xml" title="Blog de Alexandre Leite" href="https://alexandreleite-mkt.vercel.app/blog/feed.xml">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Robots.txt e bots de IA: seu site bloqueia o ChatGPT?">
+    <meta property="og:description" content="Como checar se o robots.txt e o firewall do seu site bloqueiam GPTBot, OAI-SearchBot, ClaudeBot e PerplexityBot, e o que liberar para ser citado por IA.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html#article", "headline": "Seu site está bloqueando as IAs? Como checar o robots.txt e os robôs de IA", "description": "Como checar se o robots.txt e o firewall do seu site bloqueiam GPTBot, OAI-SearchBot, ClaudeBot e PerplexityBot, e o que liberar para ser citado por IA.", "url": "https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "pt-BR", "wordCount": 928, "articleSection": "SEO e IA", "keywords": "robots.txt, bots de IA, GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, AEO, GEO", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/#blog", "name": "Blog de Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/blog/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Profissional de Marketing Digital e Jornalista", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfólio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Seu site está bloqueando as IAs? Como checar o robots.txt e os robôs de IA", "item": "https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html#faq", "mainEntity": [{"@type": "Question", "name": "Bloquear o GPTBot tira o meu site do ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "Não necessariamente. O GPTBot é usado para treino. A busca do ChatGPT usa o OAI-SearchBot. Por isso, dá para bloquear um e liberar o outro, de acordo com a decisão da empresa."}}, {"@type": "Question", "name": "O Google-Extended afeta o meu ranqueamento no Google?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O Google-Extended controla o uso do conteúdo para treinar e melhorar os modelos Gemini. A busca, incluindo os resumos com IA, continua usando o Googlebot."}}, {"@type": "Question", "name": "Todos os robôs respeitam o robots.txt?", "acceptedAnswer": {"@type": "Answer", "text": "Os robôs das grandes empresas dizem respeitar. Mas o arquivo é um pedido, não uma trava. Para impedir de fato um acesso, a regra precisa estar no servidor ou no firewall."}}, {"@type": "Question", "name": "Preciso de um arquivo llms.txt?", "acceptedAnswer": {"@type": "Answer", "text": "O llms.txt é uma proposta para orientar as IAs sobre as páginas mais importantes do site. Ele pode ajudar, mas não substitui um robots.txt correto nem um site que os robôs conseguem acessar."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Pular para o conteúdo</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navegação">
+                <a href="../">Portfólio</a>
+                <a href="./">Blog</a>
+                <a href="../#contato" class="nav-cta">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="Você está em"><a href="../">Portfólio</a> › <a href="./">Blog</a> › <span>SEO e IA</span></nav>
+            <span class="tag c-blue">SEO e IA</span>
+            <h1>Seu site está bloqueando as IAs? Como checar o robots.txt e os robôs de IA</h1>
+            <div class="byline">
+                <img src="../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../" rel="author">Alexandre Leite</a><span><time datetime="2026-12-17">17 de dezembro de 2026</time> · 5 min de leitura</span></p>
+            </div>
+            <aside class="quick" aria-label="Resposta rápida">
+                <strong>Resposta rápida</strong>
+                <p>Para saber se o seu site bloqueia as IAs, abra seusite.com.br/robots.txt e procure regras de Disallow para robôs como GPTBot, OAI-SearchBot, ClaudeBot e PerplexityBot. Depois, confirme com a TI se o firewall ou a proteção contra bots não barra esses robôs. Sem acesso ao site, a IA não consegue ler nem citar o seu conteúdo.</p>
+            </aside>
+            <nav class="toc" aria-label="Neste artigo">
+                <strong>Neste artigo</strong>
+                <ol>
+                    <li><a href="#como-as-ias-leem-o-seu-site">Como as IAs leem o seu site?</a></li>
+                    <li><a href="#quais-sao-os-principais-robos-de-ia">Quais são os principais robôs de IA?</a></li>
+                    <li><a href="#como-checar-o-robots-txt-em-5-minutos">Como checar o robots.txt em 5 minutos</a></li>
+                    <li><a href="#o-bloqueio-que-nao-aparece-no-robots-txt">O bloqueio que não aparece no robots.txt</a></li>
+                    <li><a href="#depois-de-liberar-como-saber-se-funcionou">Depois de liberar, como saber se funcionou?</a></li>
+                    <li><a href="#checklist-rapido">Checklist rápido</a></li>
+                    <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>Uma empresa pode fazer tudo certo no conteúdo e mesmo assim não aparecer nas respostas do ChatGPT, do Perplexity ou do Claude. Às vezes o motivo é simples e fica escondido: o site está dizendo para os robôs de IA não entrarem. Isso pode acontecer por uma linha esquecida no robots.txt ou por uma configuração de segurança do servidor que ninguém do marketing conhece.</p>
+<p>Antes de investir em mais conteúdo para ser citado por IA, vale fazer uma checagem de dez minutos para garantir que esses robôs conseguem ler as suas páginas.</p>
+
+<h2 id="como-as-ias-leem-o-seu-site">Como as IAs leem o seu site?</h2>
+<p>As ferramentas de IA usam robôs, chamados de crawlers ou bots, para visitar páginas. Cada empresa tem os seus, e eles têm funções diferentes. Alguns coletam conteúdo para treinar modelos. Outros montam o índice usado nas buscas dentro da ferramenta. E há os que entram no site na hora em que um usuário pede para a IA ler um link.</p>
+<p>Na prática, isso significa que bloquear um robô não tem sempre o mesmo efeito. Bloquear o robô de treino de uma empresa não é o mesmo que sumir da busca dela. Por isso, o primeiro passo é saber quais robôs existem e o que cada um faz.</p>
+
+<h2 id="quais-sao-os-principais-robos-de-ia">Quais são os principais robôs de IA?</h2>
+<p>Os nomes abaixo são os mais comuns no robots.txt hoje. As empresas mudam e criam robôs com frequência, então confira sempre a documentação oficial de cada uma.</p>
+<ul>
+<li><strong>OpenAI:</strong> GPTBot (treino), OAI-SearchBot (busca do ChatGPT) e ChatGPT-User (quando um usuário pede para ler uma página).</li>
+<li><strong>Anthropic:</strong> ClaudeBot (treino), Claude-SearchBot (busca) e Claude-User (pedidos de usuários).</li>
+<li><strong>Perplexity:</strong> PerplexityBot (índice de busca) e Perplexity-User (pedidos de usuários).</li>
+<li><strong>Google:</strong> o Googlebot continua sendo o robô da busca, inclusive dos resumos com IA. O Google-Extended é um controle separado, que diz se o conteúdo pode ser usado para treinar e melhorar os modelos Gemini.</li>
+<li><strong>Microsoft:</strong> o Bingbot alimenta a busca do Bing, que também é usada pelo Copilot.</li>
+</ul>
+
+<h2 id="como-checar-o-robots-txt-em-5-minutos">Como checar o robots.txt em 5 minutos</h2>
+<p>O robots.txt é um arquivo de texto que fica na raiz do domínio e diz aos robôs o que eles podem ou não acessar. Para ver o seu, basta abrir seusite.com.br/robots.txt no navegador.</p>
+<ol>
+<li><strong>Procure linhas de bloqueio geral.</strong> Um "User-agent: *" seguido de "Disallow: /" bloqueia todos os robôs que respeitam o arquivo, inclusive o Google. Isso costuma sobrar de quando o site estava em construção.</li>
+<li><strong>Procure os nomes dos robôs de IA.</strong> Se aparecer, por exemplo, "User-agent: OAI-SearchBot" com "Disallow: /", o site está pedindo para a busca do ChatGPT não ler nenhuma página.</li>
+<li><strong>Veja se o bloqueio foi uma decisão.</strong> Algumas empresas bloqueiam os robôs de treino de propósito e liberam os de busca. Isso é uma escolha legítima. O problema é quando ninguém sabe por que a regra está lá.</li>
+<li><strong>Confira as páginas importantes.</strong> Às vezes o bloqueio não é no site todo, mas em pastas como /blog/ ou /produtos/, justamente as que você quer que apareçam.</li>
+</ol>
+<p>Uma configuração comum para quem quer ser citado é liberar os robôs de busca e de pedidos de usuários, e decidir à parte sobre os de treino. Essa decisão envolve marketing, jurídico e TI, e não precisa ser tomada sozinha.</p>
+
+<h2 id="o-bloqueio-que-nao-aparece-no-robots-txt">O bloqueio que não aparece no robots.txt</h2>
+<p>O robots.txt pode estar perfeito e mesmo assim os robôs não conseguirem entrar. Firewalls e serviços de proteção contra bots, como os de CDN, podem barrar robôs de IA antes que eles cheguem ao site. Alguns desses serviços passaram a oferecer o bloqueio de robôs de IA como opção padrão ou com um clique.</p>
+<p>Para descobrir, converse com quem cuida da infraestrutura e pergunte três coisas:</p>
+<ul>
+<li>Existe alguma regra de firewall ou de proteção contra bots que bloqueia robôs de IA?</li>
+<li>Os logs do servidor mostram visitas de robôs como OAI-SearchBot, PerplexityBot ou ClaudeBot? Elas recebem a página ou um erro?</li>
+<li>Alguma página importante depende de JavaScript para mostrar o texto? Muitos robôs leem só o HTML que chega primeiro.</li>
+</ul>
+
+<h2 id="depois-de-liberar-como-saber-se-funcionou">Depois de liberar, como saber se funcionou?</h2>
+<p>Liberar o acesso não garante citação, mas é a condição para ela acontecer. Para acompanhar, use três sinais:</p>
+<ul>
+<li><strong>Logs do servidor:</strong> mostram se os robôs passaram a visitar as páginas e se recebem o conteúdo.</li>
+<li><strong>Tráfego vindo de IA:</strong> no GA4, dá para separar as visitas que chegam do ChatGPT, do Perplexity e de outras ferramentas. Eu expliquei o passo a passo em <a href="trafego-de-ia-no-ga4-chatgpt-perplexity.html">como medir o tráfego de IA no GA4</a>.</li>
+<li><strong>Testes manuais:</strong> pergunte às IAs sobre temas em que você tem conteúdo e veja se o seu site aparece entre as fontes.</li>
+</ul>
+<p>Com o acesso garantido, o trabalho volta para o conteúdo: responder de forma direta, usar dados estruturados e mostrar experiência real. Se quiser seguir por esse caminho, veja <a href="como-ser-citado-por-ia-aeo.html">como ser citado por IA</a> e <a href="dados-estruturados-schema-seo-e-ia.html">dados estruturados para SEO e IA</a>.</p>
+
+<h2 id="checklist-rapido">Checklist rápido</h2>
+<ul>
+<li>Abri o robots.txt e não há bloqueio geral esquecido.</li>
+<li>Sei quais robôs de IA estão liberados e quais estão bloqueados, e por quê.</li>
+<li>As pastas mais importantes do site estão liberadas.</li>
+<li>Confirmei com a TI que o firewall não barra os robôs de busca de IA.</li>
+<li>O texto principal das páginas aparece no HTML, sem depender só de JavaScript.</li>
+<li>Acompanho os logs e o tráfego de IA no GA4.</li>
+</ul>
+
+                <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+                <h3>Bloquear o GPTBot tira o meu site do ChatGPT?</h3>
+                <p>Não necessariamente. O GPTBot é usado para treino. A busca do ChatGPT usa o OAI-SearchBot. Por isso, dá para bloquear um e liberar o outro, de acordo com a decisão da empresa.</p>
+                <h3>O Google-Extended afeta o meu ranqueamento no Google?</h3>
+                <p>Não. O Google-Extended controla o uso do conteúdo para treinar e melhorar os modelos Gemini. A busca, incluindo os resumos com IA, continua usando o Googlebot.</p>
+                <h3>Todos os robôs respeitam o robots.txt?</h3>
+                <p>Os robôs das grandes empresas dizem respeitar. Mas o arquivo é um pedido, não uma trava. Para impedir de fato um acesso, a regra precisa estar no servidor ou no firewall.</p>
+                <h3>Preciso de um arquivo llms.txt?</h3>
+                <p>O llms.txt é uma proposta para orientar as IAs sobre as páginas mais importantes do site. Ele pode ajudar, mas não substitui um robots.txt correto nem um site que os robôs conseguem acessar.</p>
+            </div>
+            <aside class="author">
+                <img src="../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Profissional de marketing digital e jornalista em Contagem (MG). Trabalha com SEO, mídia paga, CRM e conteúdo há mais de 5 anos e cobre as Eleições 2026 para a Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../#resultados">Ver resultados</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../#contato">Contato</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Continue lendo</h2>
+            <div class="grid">
+                <a class="card" href="intencao-de-busca-seo.html"><span class="card-top c-blue">SEO e IA</span><span class="card-body"><strong>Intenção de busca: como descobrir o que o usuário quer antes de escrever</strong><span>O que é intenção de busca, os quatro tipos e como descobrir a intenção antes de escrever, para criar conteúdo que ranqueia no Google e é citado por IAs.</span><small><time datetime="2026-12-14">14 de dezembro de 2026</time> · 4 min de leitura</small></span></a>
+                <a class="card" href="cluster-de-conteudo-pagina-pilar.html"><span class="card-top c-blue">SEO e IA</span><span class="card-body"><strong>Cluster de conteúdo: como montar página pilar e satélites para SEO e IA</strong><span>Como organizar o blog em clusters de conteúdo, com página pilar e satélites ligados por links internos, para ranquear no Google e ser citado por IAs.</span><small><time datetime="2026-11-30">30 de novembro de 2026</time> · 5 min de leitura</small></span></a>
+                <a class="card" href="e-e-a-t-experiencia-no-conteudo.html"><span class="card-top c-blue">SEO e IA</span><span class="card-body"><strong>E-E-A-T na prática: como mostrar experiência real no conteúdo</strong><span>O que é E-E-A-T, como mostrar experiência real nos seus artigos e o que aumenta a confiança no conteúdo, no Google e nas respostas de IA.</span><small><time datetime="2026-11-25">25 de novembro de 2026</time> · 3 min de leitura</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">Vamos conversar?</p>
+            <p>Estou aberto a oportunidades em marketing e jornalismo, remotas ou na região de Belo Horizonte.</p>
+            <p class="foot-links"><a href="../#contato">Contato</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../">Portfólio</a><a href="feed.xml">RSS</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

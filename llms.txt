@@ -65,6 +65,7 @@ Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto1
 
 ## Blog
 - [Todos os artigos](https://alexandreleite-mkt.vercel.app/blog/)
+- [Seu site está bloqueando as IAs? Como checar o robots.txt e os robôs de IA](https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html): Como checar se o robots.txt e o firewall do seu site bloqueiam GPTBot, OAI-SearchBot, ClaudeBot e PerplexityBot, e o que liberar para ser citado por IA.
 - [Intenção de busca: como descobrir o que o usuário quer antes de escrever](https://alexandreleite-mkt.vercel.app/blog/intencao-de-busca-seo.html): O que é intenção de busca, os quatro tipos e como descobrir a intenção antes de escrever, para criar conteúdo que ranqueia no Google e é citado por IAs.
 - [Plano de comunicação interna: como montar o seu em 6 passos](https://alexandreleite-mkt.vercel.app/blog/plano-de-comunicacao-interna.html): Como montar um plano de comunicação interna: diagnóstico, públicos, objetivos, canais, calendário e indicadores, com um modelo simples para começar.
 - [Canais de comunicação interna: como escolher entre e-mail, WhatsApp, mural e intranet](https://alexandreleite-mkt.vercel.app/blog/canais-de-comunicacao-interna.html): Quando usar e-mail interno, WhatsApp, mural, intranet, reuniões e eventos na comunicação interna, e como evitar que a mensagem importante se perca.
