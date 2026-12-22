@@ -65,6 +65,7 @@ Portfólio pessoal em português, inglês e espanhol. Contato: alexandreaugusto1
 
 ## Blog
 - [Todos os artigos](https://alexandreleite-mkt.vercel.app/blog/)
+- [Lead scoring: como priorizar leads sem ferramenta cara](https://alexandreleite-mkt.vercel.app/blog/lead-scoring-como-priorizar-leads.html): O que é lead scoring, como montar uma pontuação simples com perfil e interesse, onde entra o BANT e como validar os pesos no CRM.
 - [Entregabilidade de e-mail: como sair do spam com SPF, DKIM e DMARC](https://alexandreleite-mkt.vercel.app/blog/entregabilidade-de-email-spf-dkim-dmarc.html): O que é entregabilidade de e-mail, como SPF, DKIM e DMARC funcionam, as regras do Gmail para remetentes e um checklist para não cair no spam.
 - [Newsletter interna: como fazer uma que as pessoas abrem e leem](https://alexandreleite-mkt.vercel.app/blog/newsletter-interna-como-fazer.html): Como montar uma newsletter interna que os colaboradores leem: o que incluir, como escrever, frequência, horário de envio e como medir abertura e cliques.
 - [Seu site está bloqueando as IAs? Como checar o robots.txt e os robôs de IA](https://alexandreleite-mkt.vercel.app/blog/robots-txt-e-bots-de-ia.html): Como checar se o robots.txt e o firewall do seu site bloqueiam GPTBot, OAI-SearchBot, ClaudeBot e PerplexityBot, e o que liberar para ser citado por IA.
