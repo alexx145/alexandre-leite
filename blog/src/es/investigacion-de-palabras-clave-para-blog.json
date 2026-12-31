@@ -1,0 +1,38 @@
+{
+  "slug": "investigacion-de-palabras-clave-para-blog",
+  "pt": "pesquisa-de-palavras-chave-para-blog",
+  "title": "Investigación de palabras clave para un blog: cómo elegir temas que traen clientes",
+  "seo_title": "Palabras clave para un blog: elige temas que traen clientes",
+  "description": "Cómo investigar palabras clave para el blog de una empresa: fuentes gratuitas, intención de búsqueda y cómo priorizar temas que traen clientes.",
+  "date": "2026-11-23",
+  "category": "SEO e IA",
+  "keywords": [
+    "investigación de palabras clave",
+    "palabras clave para blog",
+    "intención de búsqueda",
+    "planificación de contenido",
+    "SEO para blog",
+    "Google Search Console",
+    "pauta de contenido"
+  ],
+  "quick_answer": "Una buena investigación de palabras clave empieza por las dudas reales de los clientes, no por la herramienta. Reúne preguntas de ventas, atención al cliente, Search Console y las sugerencias de Google, agrúpalas por tema, identifica la intención de cada búsqueda y prioriza lo que puede traer clientes. El volumen es solo un criterio.",
+  "body_html": "<p>Muchas empresas deciden los temas del blog según lo que les parece interesante. El resultado son textos bien escritos que nadie busca, o que traen visitas de quien nunca va a comprar. La investigación de palabras clave existe para resolver eso: descubrir qué escribe tu cliente en Google (y qué les pregunta a las IA) cuando intenta resolver un problema que tú resuelves.</p>\n<p>En Saipos, los temas del blog nacían de esta investigación. Antes de escribir, entendíamos qué buscaba el dueño de restaurante y por qué. Abajo está el proceso que sigo, desde cero hasta la lista de temas.</p>\n\n<h2>1. ¿Por qué empezar por las preguntas reales y no por la herramienta?</h2>\n<p>Las mejores palabras clave suelen estar dentro de la propia empresa:</p>\n<ul>\n<li><strong>Ventas:</strong> ¿qué dudas aparecen en toda reunión de venta?</li>\n<li><strong>Atención y soporte:</strong> ¿qué preguntan los clientes después de comprar?</li>\n<li><strong>Objeciones:</strong> ¿por qué la gente desiste? ¿Precio, comparación con un competidor, miedo al cambio?</li>\n</ul>\n<p>Anota todo con las palabras que usa el cliente, no con la jerga de la empresa. Quien vende lo llama \"plataforma de gestión\"; el cliente busca \"cómo controlar el inventario del restaurante\".</p>\n\n<h2>2. ¿Qué fuentes gratuitas amplían la lista?</h2>\n<ul>\n<li><strong>Google Search Console:</strong> muestra las búsquedas que ya traen impresiones a tu sitio. Oro para quien ya tiene algo de contenido.</li>\n<li><strong>Sugerencias de Google:</strong> el autocompletado y la sección \"Más preguntas\" revelan variaciones y dudas relacionadas.</li>\n<li><strong>Respuestas de IA:</strong> pregúntale a ChatGPT o a Perplexity cómo buscaría alguien tu tema y mira qué fuentes citan.</li>\n<li><strong>Foros y comunidades:</strong> Reddit, grupos y comentarios muestran la duda tal como aparece realmente.</li>\n</ul>\n<p>Herramientas pagas como Semrush y Ahrefs ayudan con el volumen y la competencia, pero no reemplazan esta etapa. Muestran números; las preguntas reales muestran el contexto.</p>\n\n<h2>3. ¿Cómo identificar la intención de cada búsqueda?</h2>\n<p>Dos búsquedas parecidas pueden pedir contenidos totalmente distintos. Sepáralas en cuatro grupos:</p>\n<ul>\n<li><strong>Aprender:</strong> \"qué es el costo de ventas\", \"cómo calcular una ficha técnica\". Pide una guía o una explicación.</li>\n<li><strong>Comparar:</strong> \"mejor sistema para restaurantes\", \"X o Y\". Pide una comparativa honesta.</li>\n<li><strong>Resolver un problema específico:</strong> \"cómo reducir el desperdicio en la cocina\". Pide un paso a paso.</li>\n<li><strong>Comprar:</strong> \"precio de sistema para restaurantes\". Pide una página de producto, no un post de blog.</li>\n</ul>\n<p>Una forma rápida de confirmarlo: busca la palabra y mira qué muestra Google arriba. Si son guías, haz una guía. Si son páginas de producto, difícilmente un post va a posicionar ahí.</p>\n\n<h2>4. ¿Por qué agrupar por tema y no por palabra?</h2>\n<p>Escribir un texto para cada variación (\"cómo hacer una ficha técnica\", \"ficha técnica de restaurante\", \"modelo de ficha técnica\") crea páginas que compiten entre sí. Junta las variaciones con la misma intención en un único contenido completo y usa las demás como subtítulos o preguntas frecuentes.</p>\n\n<h2>5. ¿Cómo priorizar según el valor para el negocio?</h2>\n<p>Con la lista agrupada, ponle una nota a cada tema considerando tres cosas:</p>\n<ol>\n<li><strong>Cercanía a la compra:</strong> ¿quien busca esto está cerca de necesitar tu producto?</li>\n<li><strong>Chance real de posicionar:</strong> ¿quién aparece arriba hoy? ¿Puedes hacerlo mejor?</li>\n<li><strong>Volumen de búsqueda:</strong> importa, pero va al final. Un tema con 100 búsquedas de gente lista para comprar vale más que uno con 10.000 de curiosos.</li>\n</ol>\n<blockquote>El volumen trae visitas. La intención trae clientes. La lista de temas debe equilibrar los dos, pero empezar por la intención.</blockquote>\n\n<h2>6. ¿Cómo convertir la lista en encargos?</h2>\n<p>Para cada tema elegido, arma un brief corto antes de escribir: palabra clave principal, variaciones, intención, preguntas que el texto debe responder, enlaces internos y llamada a la acción. Eso evita textos genéricos y facilita la revisión.</p>\n<p>Después de publicar, síguelo en Search Console durante algunas semanas. Las búsquedas que aparezcan para ese texto se convierten en ideas de ajuste o de nuevos contenidos, y el ciclo empieza otra vez.</p>\n\n<h2>¿Qué incluye la lista rápida de revisión?</h2>\n<ol>\n<li>Haz una lista de las dudas reales de ventas, de atención y de las objeciones.</li>\n<li>Amplíala con Search Console, sugerencias de Google, IA y comunidades.</li>\n<li>Clasifica la intención de cada búsqueda mirando lo que ya aparece arriba.</li>\n<li>Agrupa las variaciones con la misma intención en un único contenido.</li>\n<li>Prioriza por cercanía a la compra, chance de posicionar y, al final, volumen.</li>\n<li>Arma un brief antes de escribir y sigue el resultado después.</li>\n</ol>",
+  "faq": [
+    {
+      "q": "¿Necesito una herramienta paga para investigar palabras clave?",
+      "a": "No para empezar. Search Console, las sugerencias de Google, las respuestas de IA y las dudas de ventas ya dan una buena lista. Las herramientas pagas ayudan a estimar volumen y competencia cuando el blog crece."
+    },
+    {
+      "q": "¿Qué volumen de búsqueda es bueno para un post de blog?",
+      "a": "No hay un número mínimo. En nichos B2B, temas con pocas búsquedas mensuales pueden traer clientes muy calificados. Evalúa primero la intención y la cercanía a la compra."
+    },
+    {
+      "q": "¿Debo escribir un texto para cada palabra clave?",
+      "a": "No. Las variaciones con la misma intención deben quedar en el mismo contenido. Textos separados para búsquedas casi iguales terminan compitiendo entre sí en Google."
+    },
+    {
+      "q": "¿La investigación de palabras clave todavía sirve con las búsquedas con IA?",
+      "a": "Sí. Las IA responden con base en contenidos que explican bien las dudas reales de la gente. Entender cómo pregunta tu público sigue siendo el punto de partida, en Google o en ChatGPT."
+    }
+  ]
+}

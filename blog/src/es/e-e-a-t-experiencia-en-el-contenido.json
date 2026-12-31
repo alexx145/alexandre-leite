@@ -1,0 +1,34 @@
+{
+  "slug": "e-e-a-t-experiencia-en-el-contenido",
+  "pt": "e-e-a-t-experiencia-no-conteudo",
+  "title": "E-E-A-T en la práctica: cómo mostrar experiencia real en el contenido",
+  "seo_title": "E-E-A-T en la práctica: muestra experiencia real",
+  "description": "Qué es el E-E-A-T, cómo mostrar experiencia real en tus artículos y qué aumenta la confianza en el contenido, en Google y en las respuestas de IA.",
+  "date": "2026-11-25",
+  "category": "SEO e IA",
+  "keywords": [
+    "E-E-A-T",
+    "experiencia en el contenido",
+    "SEO e IA"
+  ],
+  "quick_answer": "E-E-A-T significa experiencia, especialización, autoridad y confiabilidad. No es un factor de posicionamiento aislado, pero resume lo que Google busca en un contenido útil. En la práctica, muestra casos reales y el proceso que seguiste, identifica al autor, cita fuentes, mantén las fechas actualizadas y verifica cada dato antes de publicar.",
+  "body_html": "<p>Con la IA escribiendo textos a escala, el contenido genérico se volvió barato. Lo que se volvió raro es el contenido que muestra que alguien de verdad hizo, probó y aprendió de algo. Eso es lo que Google describe como E-E-A-T: experiencia, especialización, autoridad y confiabilidad.</p>\n<p>El concepto viene de las directrices que Google usa para entrenar a sus evaluadores de calidad. No es un factor de posicionamiento aislado, con nota o un botón para activar. Pero resume bien lo que Google dice buscar: contenido útil, confiable y hecho para personas. Y es el mismo tipo de señal que ayuda a que una página se cite en respuestas de IA.</p>\n\n<h2>¿Qué significa cada letra del E-E-A-T?</h2>\n<ul>\n<li><strong>Experiencia:</strong> ¿quien escribió lo vivió? ¿Usó el producto, aplicó el método, cometió el error?</li>\n<li><strong>Especialización:</strong> ¿la persona tiene conocimiento para tratar el tema en profundidad?</li>\n<li><strong>Autoridad:</strong> ¿otras fuentes reconocen a quien escribió o a la empresa como referencia en el tema?</li>\n<li><strong>Confiabilidad:</strong> ¿la información es correcta, tiene fuente, está actualizada y deja claro quién está detrás? Para Google, esta es la parte más importante.</li>\n</ul>\n\n<h2>¿Cómo mostrar experiencia real en el texto?</h2>\n<p>La experiencia no se declara, se demuestra. Algunas formas prácticas:</p>\n<ul>\n<li><strong>Cuenta el caso:</strong> qué hiciste, en qué contexto y qué pasó. \"Cuando rehicimos las landing pages, subió la conversión de lead en venta\" vale más que \"las landing pages son importantes\".</li>\n<li><strong>Muestra el proceso:</strong> un paso a paso con los detalles que solo conoce quien lo hizo, incluido lo que no funcionó.</li>\n<li><strong>Usa material propio:</strong> capturas, hojas de cálculo, ejemplos y números reales (con autorización del cliente cuando corresponda).</li>\n<li><strong>Da una opinión fundamentada:</strong> cuando recomiendas una cosa y no otra, explica por qué.</li>\n</ul>\n<p>En el periodismo la regla es parecida: un buen reportaje tiene personaje, hecho y fuente. Un texto que solo repite definiciones se parece a todos los demás, y es exactamente el tipo de contenido que la IA puede generar sola.</p>\n\n<h2>¿Cómo dejar claro quién está detrás del contenido?</h2>\n<ul>\n<li><strong>Autor identificado:</strong> nombre, foto y un resumen corto de su experiencia en cada artículo.</li>\n<li><strong>Página del autor o \"Acerca de\":</strong> con trayectoria, formación y enlaces a perfiles profesionales.</li>\n<li><strong>Datos estructurados:</strong> marcado Article con autor y fechas, y Person u Organization conectadas a los perfiles oficiales.</li>\n<li><strong>Fechas visibles:</strong> publicación y actualización, que coincidan con lo que está en el marcado.</li>\n</ul>\n\n<h2>¿Qué aumenta la confiabilidad de una página?</h2>\n<ol>\n<li><strong>Verificación antes de publicar:</strong> confirma números, nombres y fechas en la fuente original.</li>\n<li><strong>Fuentes citadas:</strong> un enlace a un estudio, documentación oficial o dato público cuando haces una afirmación.</li>\n<li><strong>Actualización:</strong> revisa las páginas antiguas y corrige lo que cambió.</li>\n<li><strong>Transparencia:</strong> contacto fácil de encontrar, empresa identificada y una política clara cuando hay venta o recolección de datos.</li>\n<li><strong>Sin exagerar:</strong> una promesa demasiado grande derriba la confianza del lector antes que la de Google.</li>\n</ol>\n\n<h2>¿El E-E-A-T ayuda a que la IA te cite?</h2>\n<p>No hay garantía, pero las señales son las mismas. Los asistentes de IA tienden a citar páginas claras, con respuesta directa, información verificable y un autor o marca reconocible. El contenido con experiencia real también aporta algo que el modelo no encuentra en mil textos iguales: un caso, un dato propio, una opinión con argumento.</p>\n\n<h2>¿Por dónde empezar?</h2>\n<ul>\n<li>Elige los 5 artículos que más visitas o leads traen.</li>\n<li>Agrega autor, fecha de actualización y un ejemplo real a cada uno.</li>\n<li>Revisa los datos y las fuentes.</li>\n<li>Crea o mejora la página \"Acerca de\" y la página del autor.</li>\n<li>Repite el proceso en los próximos artículos, ya al momento de escribir.</li>\n</ul>\n<p>El contenido con experiencia lleva un poco más de tiempo escribirlo. A cambio, es el tipo de página en la que el lector confía, que Google valora y que la IA tiene motivos para citar.</p>",
+  "faq": [
+    {
+      "q": "¿El E-E-A-T es un factor de posicionamiento de Google?",
+      "a": "No como una nota aislada. Es un concepto de las directrices de los evaluadores de calidad de Google que resume lo que busca el buscador: contenido útil, confiable y hecho para personas."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre experiencia y especialización?",
+      "a": "La experiencia es haberlo vivido en la práctica, como usar un producto o aplicar un método. La especialización es tener un conocimiento profundo del tema. Lo ideal es que el contenido muestre las dos."
+    },
+    {
+      "q": "¿Un contenido escrito con IA puede tener E-E-A-T?",
+      "a": "Sí, si la IA es una herramienta de apoyo. Lo que le da experiencia al texto son los casos, los datos y las opiniones de quien lo hizo, además de la revisión y la verificación humanas."
+    },
+    {
+      "q": "¿Necesito una página de autor en el blog?",
+      "a": "Es recomendable. Muestra quién está detrás del contenido, la trayectoria de la persona y sus perfiles profesionales, lo que refuerza la confianza del lector y ayuda a las máquinas a entender la autoría."
+    }
+  ]
+}

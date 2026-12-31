@@ -1,0 +1,38 @@
+{
+  "slug": "como-reactivar-clientes-inactivos-crm",
+  "pt": "como-reativar-clientes-inativos-crm",
+  "title": "Cómo reactivar clientes inactivos en el CRM: flujo de win-back en 5 pasos",
+  "seo_title": "Cómo reactivar clientes inactivos: win-back en 5 pasos",
+  "description": "Mira cómo armar un flujo de win-back para reactivar clientes y leads inactivos en el CRM: segmentación, mensaje, canales, salida fácil y medición.",
+  "date": "2026-10-19",
+  "category": "CRM e automação",
+  "keywords": [
+    "reactivar clientes inactivos",
+    "win-back",
+    "flujo de relación",
+    "CRM",
+    "reactivación de leads",
+    "retención de clientes",
+    "protección de datos"
+  ],
+  "quick_answer": "Para reactivar clientes inactivos en el CRM, divide la base por el tiempo sin contacto, escribe el primer mensaje a partir de lo que la persona buscaba, arma un flujo corto de tres contactos en canales distintos, ofrece darse de baja en un clic y compara el resultado con un grupo que no recibió la campaña.",
+  "body_html": "<p>Todo CRM guarda contactos que mostraron interés y dejaron de responder. Como el foco del mes suele estar en el lead nuevo, esa base queda quieta. Un buen flujo de win-back vuelve a convertir parte de ella en conversación, con un costo de medios cercano a cero.</p>\n<p>En este texto muestro los cinco pasos que uso para armar una campaña de reactivación.</p>\n\n<h2>¿Qué es una campaña de win-back?</h2>\n<p><strong>El win-back es la secuencia de contactos pensada para recuperar clientes o leads que se enfriaron.</strong> Sirve para quien compró y no volvió, para quien canceló una suscripción y para quien habló con ventas y desapareció.</p>\n<p>La diferencia con una campaña común es el punto de partida. Ya sabes quién es la persona, qué buscó y dónde se cortó la conversación. Eso permite un mensaje mucho más específico que cualquier anuncio.</p>\n\n<h2>¿Cuáles son los 5 pasos de un flujo de reactivación?</h2>\n<h3>1. Segmenta por tiempo sin contacto</h3>\n<p>Quien se enfrió hace 30 días todavía recuerda la conversación. Quien desapareció hace un año probablemente no. Separa al menos tres grupos y trata a cada uno de una manera distinta.</p>\n<table>\n<thead><tr><th>Grupo</th><th>Situación</th><th>Enfoque</th></tr></thead>\n<tbody>\n<tr><td>Enfriándose</td><td>Hasta 30 días sin respuesta</td><td>Retomar la conversación donde quedó</td></tr>\n<tr><td>Inactivo</td><td>De 1 a 6 meses</td><td>Recordar el motivo y mostrar qué cambió</td></tr>\n<tr><td>Perdido</td><td>Más de 6 meses</td><td>Volver a presentar la empresa, sin presión</td></tr>\n</tbody>\n</table>\n<h3>2. Empieza por el motivo, no por la oferta</h3>\n<p>El primer mensaje recuerda lo que la persona buscaba. Un descuento en el primer contacto le enseña a la base a esperar promociones y reduce el margen. Deja la oferta para más adelante, para quien respondió y todavía tiene dudas.</p>\n<h3>3. Usa un flujo corto</h3>\n<p>Tres contactos suelen bastar: uno el primer día, otro unos días después por un canal distinto y un último contacto con una salida clara. Cada mensaje tiene un único siguiente paso fácil, como responder con un número o elegir un horario.</p>\n<h3>4. Ofrece una salida en un clic</h3>\n<p>Quien ya no quiere recibir mensajes tiene que poder salir con facilidad. Además de ser una cuestión de respeto, leyes de privacidad como la LGPD de Brasil exigen una base legal para el contacto y el derecho de oposición. Una base limpia también mejora la entregabilidad de los próximos envíos.</p>\n<h3>5. Mide contra un grupo de control</h3>\n<p>Separa una parte del segmento que no recibe la campaña. Después de algunas semanas, compara cuántos volvieron en cada grupo. Sin esa comparación, no sabes si la reactivación vino de la campaña o habría pasado de todos modos.</p>\n\n<h2>¿Qué mensaje usar en el primer contacto?</h2>\n<p><strong>El mejor primer mensaje es corto, personal y termina con una pregunta simple.</strong> Menciona el interés anterior y pregunta si todavía tiene sentido conversar.</p>\n<blockquote>Hola, Ana. En marzo buscabas un SUV para la familia y la conversación quedó aquí. Esta semana llegaron tres modelos en ese rango de precio. ¿Quieres que te mande las opciones?</blockquote>\n<p>Fíjate que el mensaje no pide disculpas por la ausencia ni empuja una oferta. Retoma el tema y hace fácil la respuesta.</p>\n\n<h2>¿Qué aprendí haciendo campañas de reactivación?</h2>\n<p>En una concesionaria de vehículos en EE. UU., creé una campaña de reactivación de clientes inactivos a partir de la base del CRM, con su propia segmentación y secuencia de contacto. Antes, en un SaaS por suscripción, trabajé en acciones de retención, churn y win-back. En los dos casos, lo que más marcó la diferencia fue segmentar antes de enviar y mantener el flujo corto.</p>\n<p>El error más común que veo es tratar a toda la base con el mismo correo. La persona que desapareció ayer y la que desapareció hace dos años reciben la misma promoción, y las dos la ignoran.</p>",
+  "faq": [
+    {
+      "q": "¿Cuántos mensajes debe tener un flujo de win-back?",
+      "a": "Tres contactos suelen bastar. Más que eso tiende a aumentar las bajas sin traer muchas respuestas nuevas. Quien no respondió al flujo puede pasar a una nutrición más espaciada."
+    },
+    {
+      "q": "¿Debo ofrecer un descuento para reactivar clientes?",
+      "a": "No en el primer contacto. Empieza recordando el motivo del interés y mostrando qué cambió. La oferta funciona mejor para quien respondió y todavía está en duda."
+    },
+    {
+      "q": "¿Puedo escribirles a contactos antiguos de la base?",
+      "a": "Depende de la base legal y del consentimiento registrados en el CRM. Envía solo a quien autorizó el contacto y ofrece la opción de baja en todos los mensajes, como exigen leyes como la LGPD."
+    },
+    {
+      "q": "¿Cómo saber si la campaña de reactivación funcionó?",
+      "a": "Compara el grupo que recibió el flujo con un grupo de control que no lo recibió. La diferencia entre los dos muestra lo que la campaña generó de verdad."
+    }
+  ]
+}

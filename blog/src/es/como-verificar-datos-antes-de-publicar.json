@@ -1,0 +1,41 @@
+{
+  "slug": "como-verificar-datos-antes-de-publicar",
+  "pt": "como-checar-dados-antes-de-publicar",
+  "title": "Cómo verificar datos antes de publicar un contenido: checklist de 5 puntos",
+  "seo_title": "Cómo verificar datos antes de publicar: 5 puntos clave",
+  "description": "Un número sin fuente le quita confianza al lector, al buscador y a la IA. Mira el checklist de 5 puntos que traigo del periodismo al contenido de marca.",
+  "date": "2026-10-09",
+  "category": "Jornalismo",
+  "keywords": [
+    "verificación de datos",
+    "fact-checking",
+    "fuente primaria",
+    "marketing de contenidos",
+    "periodismo",
+    "E-E-A-T"
+  ],
+  "quick_answer": "Antes de publicar un dato, revisa cinco puntos: la fuente primaria, la fecha, el método de la investigación, la base de comparación y, si falta alguno, escribe sin el número. Todo dato tiene que responder quién lo midió, cuándo y cómo. Un enlace a la investigación original en el texto le muestra al lector que la afirmación se verificó.",
+  "body_html": "<p>Con la IA, producir texto se volvió fácil. Verificar lo que el texto afirma sigue dando trabajo, y ahí es donde un contenido gana o pierde la confianza de quien lo lee.</p>\n<p>Lo aprendí en el periodismo y uso la misma regla en el marketing de contenidos. En este texto muestro el checklist que aplico antes de que cualquier número salga al aire.</p>\n\n<h2>¿Por qué un número sin fuente perjudica el contenido?</h2>\n<p><strong>Un número sin fuente no se puede verificar, y el lector que lo nota empieza a dudar del resto del texto.</strong> Un \"los estudios muestran\" sin enlace compromete el artículo entero, aunque toda la otra información sea correcta.</p>\n<p>El efecto va más allá del lector. Los buscadores evalúan las señales de confianza de la página, y los asistentes de IA tienen que elegir qué fragmentos citar. Entre dos páginas que dicen lo mismo, la que muestra de dónde salió el dato tiene más chances de usarse. Hablé de esto en <a href=\"como-ser-citado-por-ia-aeo.html\">cómo lograr que la IA cite tu página</a>.</p>\n\n<h2>¿Cuáles son los 5 puntos del checklist?</h2>\n<p>Es la rutina de cualquier redacción, adaptada al contenido de marca. Toma pocos minutos por dato.</p>\n<h3>1. Fuente primaria</h3>\n<p>Ve a la investigación original y no al post que la citó. Es común que un dato circule por varios sitios con el número redondeado, el año cambiado o el sentido alterado. Si no encuentras el origen, no lo uses.</p>\n<h3>2. Fecha</h3>\n<p>Revisa cuándo se recolectó el dato, que no siempre es el año en que se publicó el informe. Un dato antiguo presentado como actual es un error, aunque el número sea correcto.</p>\n<h3>3. Método</h3>\n<p>Mira a quién se consultó, cuántas personas y en qué país. Una encuesta con clientes de una sola empresa extranjera no describe tu mercado. Si el método no está disponible, trata el dato con desconfianza.</p>\n<h3>4. Contexto</h3>\n<p>Un porcentaje sin base de comparación no dice nada. \"Creció 40%\", ¿en relación con qué y en qué período? Dale al lector el punto de partida para que entienda el tamaño real del cambio.</p>\n<h3>5. Ante la duda, sin número</h3>\n<p>Si alguno de los cuatro puntos anteriores falla, escribe la frase sin la estadística. Una afirmación honesta y bien explicada vale más que un número frágil.</p>\n\n<h2>¿Cómo citar la fuente dentro del texto?</h2>\n<p><strong>Di quién lo midió, cuándo y con quién, y pon el enlace en la propia frase.</strong> La diferencia aparece cuando comparas las dos formas de escribir.</p>\n<table>\n<thead><tr><th>Elemento</th><th>Sin verificación</th><th>Con verificación</th></tr></thead>\n<tbody>\n<tr><td>Origen</td><td>\"Los estudios muestran que...\"</td><td>\"Según la investigación [nombre], de [institución]...\"</td></tr>\n<tr><td>Fecha</td><td>No se informa</td><td>Año de recolección de los datos</td></tr>\n<tr><td>Muestra</td><td>No se informa</td><td>Quién respondió y cuántas personas</td></tr>\n<tr><td>Enlace</td><td>Ninguno, o a un post que repite el dato</td><td>Al informe original</td></tr>\n<tr><td>Comparación</td><td>Un porcentaje suelto</td><td>Un porcentaje con período y punto de partida</td></tr>\n</tbody>\n</table>\n<p>Vale también para los datos de la propia empresa. Si el número es interno, dilo y explica cómo se midió.</p>\n\n<h2>¿La IA puede hacer la verificación por mí?</h2>\n<p><strong>La IA ayuda a encontrar y organizar fuentes, pero la verificación final tiene que hacerla una persona.</strong> Las herramientas de IA pueden presentar números y referencias que parecen reales y no existen. Por eso, todo dato que aparece en un borrador generado por IA debe tratarse como no verificado hasta que alguien abra la fuente original.</p>\n<p>Una división del trabajo que funciona:</p>\n<ol>\n<li>La IA sugiere la estructura y el borrador.</li>\n<li>Tú marcas todas las afirmaciones que dependen de un dato externo.</li>\n<li>Para cada una, abres la fuente primaria y la pasas por los cinco puntos.</li>\n<li>Lo que no pase sale del texto o se reescribe sin número.</li>\n</ol>\n\n<h2>¿Qué cambia esta rutina en el resultado?</h2>\n<p>En una redacción, ningún número sale al aire sin que alguien haya verificado su origen. Cuando el dato viene de un organismo público, por ejemplo, se consulta directo en el registro oficial y no en una nota de otro medio. Es la misma disciplina que llevo al marketing.</p>\n<p>Cuando trabajé con contenido y SEO en un SaaS de gestión para restaurantes, el posicionamiento orgánico creció 30%. Lo que me quedó de ese trabajo es que el contenido que posiciona bien es contenido en el que se puede confiar, y la confianza se construye afirmación por afirmación. Los detalles están en la sección de <a href=\"../#resultados\">resultados del portafolio</a>.</p>\n<blockquote>En resumen: fuente primaria, fecha, método, contexto y, ante la duda, sin número. El borrador puede venir de la IA. La verificación sigue siendo trabajo de personas.</blockquote>",
+  "faq": [
+    {
+      "q": "¿Qué es una fuente primaria?",
+      "a": "Es el documento en el que el dato se publicó originalmente: el informe de la investigación, la base oficial o el estudio. Un post o una nota que cita el dato es una fuente secundaria y puede haber cambiado el número o el contexto."
+    },
+    {
+      "q": "¿Puedo usar un dato que solo encontré en otro blog?",
+      "a": "Lo ideal es no usarlo. Busca la investigación original que citó el blog. Si no existe o no está accesible, escribe la idea sin el número."
+    },
+    {
+      "q": "¿Se puede usar un dato antiguo?",
+      "a": "Sí, siempre que informes el año de recolección y no exista un dato más reciente de la misma fuente. El error es presentar un dato antiguo como si fuera actual."
+    },
+    {
+      "q": "¿Cómo citar datos internos de la empresa?",
+      "a": "Di claramente que el número es interno y explica cómo se midió, en qué período y en relación con qué base. Eso le da al lector condiciones para evaluar el dato aunque no tenga acceso al sistema."
+    },
+    {
+      "q": "¿Verificar datos ayuda al SEO?",
+      "a": "De forma indirecta, sí. Las fuentes claras, la autoría identificada y las fechas actualizadas son señales de confianza para lectores y buscadores, y facilitan que los asistentes de IA citen los fragmentos."
+    }
+  ]
+}

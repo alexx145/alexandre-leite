@@ -1,0 +1,38 @@
+{
+  "slug": "como-actualizar-contenido-antiguo-seo",
+  "pt": "como-atualizar-conteudo-antigo-seo",
+  "title": "Cómo actualizar contenido antiguo: cuándo reescribir, unir o redirigir una página",
+  "seo_title": "Actualizar contenido antiguo: reescribir, unir o redirigir",
+  "description": "Una guía para decidir qué hacer con posts antiguos que perdieron tráfico: actualizar, unir páginas parecidas o redirigir, y qué revisar después.",
+  "date": "2026-11-02",
+  "category": "SEO e IA",
+  "keywords": [
+    "actualizar contenido antiguo",
+    "content refresh",
+    "canibalización de palabras clave",
+    "unir páginas",
+    "redirección 301",
+    "Google Search Console",
+    "SEO para IA"
+  ],
+  "quick_answer": "Abre Google Search Console, compara los últimos tres meses con el mismo período del año anterior y separa las páginas que perdieron clics. Si la página todavía responde bien a la búsqueda, actualízala. Si dos páginas compiten por la misma consulta, únelas en la mejor. Si el tema murió, redirige a la página más cercana.",
+  "body_html": "<p>Todo blog con más de un año tiene el mismo problema: posts que ya trajeron muchas visitas y hoy aparecen cada vez menos. La reacción más común es escribir un contenido nuevo sobre el mismo tema. La mayoría de las veces, eso empeora la situación, porque ahora son dos páginas compitiendo por la misma búsqueda.</p>\n<p>Antes de escribir algo nuevo, conviene mirar lo que ya existe. Abajo está la guía que uso para decidir qué hacer con cada página antigua.</p>\n\n<h2>¿Cómo saber qué páginas necesitan atención?</h2>\n<p>El punto de partida es Google Search Console. En el informe de rendimiento, compara los últimos tres meses con el mismo período del año anterior y ordena las páginas por la diferencia de clics. Comparar con el año anterior evita confundir una caída real con estacionalidad.</p>\n<p>Para cada página que cayó, anota tres cosas:</p>\n<ul>\n<li><strong>La consulta principal:</strong> la búsqueda que más clics traía antes de la caída.</li>\n<li><strong>Qué cambió:</strong> ¿bajó la posición, o la posición se mantuvo y bajaron los clics? La segunda situación suele indicar un resumen de IA, nuevos elementos en la página de resultados o un título que dejó de llamar la atención.</li>\n<li><strong>Quién ocupa tu lugar:</strong> busca la consulta y mira qué tienen las páginas que están arriba de la tuya que la tuya no tiene.</li>\n</ul>\n\n<h2>¿Cuándo basta con actualizar la página?</h2>\n<p>Actualizar es el camino cuando la página todavía responde a la intención de búsqueda, pero quedó desactualizada o incompleta. Señales comunes: datos de hace años, capturas de herramientas que cambiaron de interfaz, enlaces rotos y preguntas que la gente hace hoy y el texto no responde.</p>\n<p>Una buena actualización no es cambiar el año en el título. En la práctica, implica:</p>\n<ol>\n<li>Poner la respuesta directa al inicio, en un párrafo corto. Eso ayuda al lector y aumenta la probabilidad de que la página se use en resúmenes de IA.</li>\n<li>Revisar cada dato y cada afirmación, con fuente.</li>\n<li>Convertir los subtítulos genéricos en preguntas reales, tal como aparecen en Search Console.</li>\n<li>Incluir los puntos que cubren las páginas competidoras y la tuya no.</li>\n<li>Actualizar la fecha de modificación solo cuando el contenido cambió de verdad.</li>\n</ol>\n\n<h2>¿Cuándo unir dos páginas en una?</h2>\n<p>Si tienes dos o más posts sobre prácticamente el mismo tema, Google tiene que elegir cuál mostrar, y muchas veces alterna entre ellos. Es la canibalización. La señal más clara está en Search Console: filtra por la consulta y mira si más de una URL tuya recibe impresiones para ella.</p>\n<p>En ese caso, elige la página más fuerte (la que tiene más enlaces, más clics o la URL más clara), trae a ella lo mejor de las otras y redirige las demás con 301 a la elegida. El resultado es una página más completa en lugar de varias medianas.</p>\n<blockquote>Unir páginas no es perder contenido. Es concentrar en una dirección lo que estaba repartido en varias.</blockquote>\n\n<h2>¿Cuándo redirigir o retirar una página?</h2>\n<p>Algunos contenidos pierden sentido: una promoción que terminó, una función que la herramienta discontinuó, un evento que ya pasó. Si existe una página cercana que atienda a quien llegaría ahí, redirige con 301. Si no hay nada parecido y la página no recibe visitas ni enlaces, puede salir del aire.</p>\n<p>El error que hay que evitar es redirigir todo a la página de inicio. Para el usuario es frustrante caer en el inicio buscando otra cosa, y Google suele tratarlo como una página inexistente.</p>\n\n<h2>¿Cómo organizar esta revisión sin frenar la producción?</h2>\n<p>Una tabla simple resuelve. En una hoja de cálculo, haz una lista de las páginas que cayeron, la consulta principal, la decisión (actualizar, unir o redirigir) y la fecha del cambio. Reserva parte de la rutina de contenido para esa fila, en lugar de tratar la actualización como algo que solo pasa cuando sobra tiempo.</p>\n<table>\n<thead><tr><th>Situación</th><th>Decisión</th><th>Qué revisar después</th></tr></thead>\n<tbody>\n<tr><td>La página todavía responde a la búsqueda, pero está desactualizada</td><td>Actualizar</td><td>Posición y clics de la consulta principal</td></tr>\n<tr><td>Dos URL reciben impresiones para la misma consulta</td><td>Unir y redirigir con 301</td><td>Si solo aparece la URL elegida para la consulta</td></tr>\n<tr><td>El tema perdió sentido</td><td>Redirigir a la página más cercana</td><td>Errores de rastreo y enlaces internos antiguos</td></tr>\n</tbody>\n</table>\n\n<h2>¿Cómo medir si la actualización funcionó?</h2>\n<p>Dale tiempo a Google para volver a rastrear la página. Puedes pedir la inspección de la URL en Search Console para acelerar. Después de algunas semanas, compara el mismo intervalo antes y después del cambio, mirando la consulta principal y el total de clics de la página. Anota el resultado en la misma hoja: con el tiempo, muestra qué tipo de ajuste funciona mejor en tu sitio.</p>\n<p>También conviene actualizar los enlaces internos. Si otras páginas del sitio todavía apuntan a una URL que fue redirigida, cámbiala por la dirección final. Eso evita redirecciones en cadena y refuerza la página que elegiste.</p>",
+  "faq": [
+    {
+      "q": "¿Cambiar la fecha de un post antiguo ayuda al SEO?",
+      "a": "Solo cambiar la fecha, sin cambiar el contenido, no ayuda y puede darle una información falsa al lector. Actualiza la fecha de modificación cuando haya una revisión real del texto, de los datos o de la estructura."
+    },
+    {
+      "q": "¿Cuántas páginas debo actualizar por mes?",
+      "a": "No hay un número correcto. Lo que funciona es tener una fila priorizada por las páginas que más clics perdieron y reservar una parte fija de la rutina de contenido para ella."
+    },
+    {
+      "q": "¿Unir páginas hace perder tráfico?",
+      "a": "Cuando las páginas compiten por la misma búsqueda, unirlas suele concentrar las señales en una sola URL. Usa redirecciones 301 de las páginas antiguas a la elegida y actualiza los enlaces internos."
+    },
+    {
+      "q": "¿Actualizar contenido ayuda a aparecer en respuestas de IA?",
+      "a": "Ayuda cuando la actualización deja la respuesta más clara y más fácil de citar: respuesta directa al inicio, subtítulos en forma de pregunta, datos con fuente e información actualizada."
+    }
+  ]
+}

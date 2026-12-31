@@ -1,0 +1,38 @@
+{
+  "slug": "cadencia-de-sms-para-nutrir-leads",
+  "pt": "cadencia-de-sms-para-nutrir-leads",
+  "title": "Cadencia de SMS para nutrir leads: cómo armar un flujo que ayude y no moleste",
+  "seo_title": "Cadencia de SMS para nutrir leads: un flujo que ayude",
+  "description": "Cómo armar una cadencia de SMS para el seguimiento y la reactivación de leads: disparadores, intervalos, texto corto, consentimiento, baja y CRM.",
+  "date": "2026-11-16",
+  "category": "CRM e automação",
+  "keywords": [
+    "SMS marketing",
+    "cadencia de SMS",
+    "seguimiento de leads",
+    "automatización de SMS",
+    "nutrición de leads",
+    "reactivación de clientes",
+    "CRM"
+  ],
+  "quick_answer": "Una buena cadencia de SMS empieza con un disparador claro (el lead pidió contacto, desapareció después de la propuesta o está inactivo), usa pocos mensajes cortos con un siguiente paso en cada uno, respeta el horario y el consentimiento, ofrece una salida fácil y se detiene apenas la persona responde o compra. Todo conectado al CRM, para que el vendedor sepa qué ya se envió.",
+  "body_html": "<p>El SMS tiene una ventaja que el correo perdió: se lee. El mensaje llega a la pantalla del celular, es corto y no compite con promociones en una bandeja de entrada llena. Justamente por eso es fácil pasarse. Demasiados mensajes, en el horario equivocado o sin motivo, se vuelven una molestia, y la persona pide salir.</p>\n<p>Cuando trabajé en una concesionaria en Estados Unidos, armé flujos de SMS con una cadencia definida para dar seguimiento a leads nuevos, hacer seguimiento después de la visita y reactivar clientes inactivos. Lo que aprendí es que la cadencia importa menos por la cantidad de mensajes y más por tres cosas: el disparador, el texto y el momento de parar.</p>\n\n<h2>1. ¿Cuál es el disparador de cada flujo?</h2>\n<p>Cada cadencia debe nacer de un evento, no de las ganas de \"mandar algo\". Los disparadores más comunes:</p>\n<ul>\n<li><strong>Lead nuevo</strong>: la persona completó un formulario o pidió contacto.</li>\n<li><strong>Lead que se enfrió</strong>: recibió una propuesta o visitó y dejó de responder.</li>\n<li><strong>Cliente inactivo</strong>: compró en el pasado y no volvió dentro del plazo esperado.</li>\n<li><strong>Recordatorio</strong>: visita, reunión o demostración agendada.</li>\n</ul>\n<p>Disparadores distintos piden mensajes distintos. Mezclarlos todos en un solo flujo es la receta para mandar lo equivocado a la persona equivocada.</p>\n\n<h2>2. ¿Cuántos mensajes y con qué intervalo?</h2>\n<p>No hay un número mágico, pero sí sentido común. Para un lead nuevo, el primer mensaje vale más cuanto más rápido llega, mientras el interés todavía está caliente. Después, los intervalos pueden crecer: algunas horas, luego días.</p>\n<p>Para la reactivación, el ritmo es más lento. Quien está inactivo hace meses no necesita tres mensajes en la misma semana.</p>\n<p>Una regla práctica: escribe la cadencia completa en una hoja de cálculo antes de automatizar, con el día, el horario, el objetivo y el texto de cada envío. Si no puedes explicar por qué existe el mensaje 4, probablemente no debería existir.</p>\n\n<h2>3. ¿Cómo escribir un SMS que la persona responda?</h2>\n<ul>\n<li><strong>Di quién escribe</strong> al principio. Un SMS sin identificación parece una estafa.</li>\n<li><strong>Una idea por mensaje</strong>, con un siguiente paso claro: responder, agendar, hacer clic.</li>\n<li><strong>Tono de conversación</strong>, como hablaría un vendedor, no como un anuncio.</li>\n<li><strong>Personaliza con lo que sabes</strong>: el nombre, el producto que la persona miró, la fecha de la visita.</li>\n<li><strong>Enlace solo cuando tiene sentido</strong>, y de preferencia a una página hecha para ese contexto.</li>\n</ul>\n\n<h2>4. ¿Cómo manejar el consentimiento, el horario y la baja?</h2>\n<p>El SMS es un canal personal. Envía solo a quien autorizó el contacto y respeta las reglas de cada país (en Brasil, la LGPD; en Estados Unidos, las reglas de consentimiento para mensajes de texto). Evita los horarios de descanso y los fines de semana, salvo que el contexto lo pida.</p>\n<p>Ofrece una forma simple de salir, como responder \"BAJA\", y respeta el pedido de inmediato. Una base más pequeña e interesada vale más que una lista grande que solo genera quejas.</p>\n\n<h2>5. ¿Cuándo debe detenerse la cadencia?</h2>\n<p>Este es el punto que más flujos olvidan. La automatización debe detenerse cuando:</p>\n<ul>\n<li>la persona responde (a partir de ahí, es una conversación humana);</li>\n<li>agenda o compra;</li>\n<li>pide no recibir más mensajes.</li>\n</ul>\n<p>Nada quema más la marca que mandar \"¿Sigues interesado?\" a quien cerró el negocio ayer.</p>\n\n<h2>6. ¿Por qué el SMS tiene que hablar con el CRM?</h2>\n<p>La cadencia funciona mejor cuando está conectada al CRM. El vendedor necesita ver qué ya se envió, qué respondió la persona y en qué etapa está. Así, el SMS no atropella una llamada, y la llamada no repite lo que el mensaje ya dijo.</p>\n<p>También es en el CRM donde mides lo que importa: la tasa de respuesta por mensaje, cuántos leads avanzaron de etapa y cuántos pidieron salir. Si un mensaje genera muchos pedidos de baja, reescríbelo o elimínalo.</p>\n<blockquote>Un buen SMS parece un recordatorio útil de alguien que conoces. Uno malo parece spam. La diferencia está en el disparador, en el texto y en saber cuándo parar.</blockquote>\n\n<h2>Checklist rápido</h2>\n<ol>\n<li>Un flujo por disparador: lead nuevo, lead frío, inactivo, recordatorio.</li>\n<li>La cadencia escrita en una hoja de cálculo antes de automatizar.</li>\n<li>Mensajes cortos, identificados y con un siguiente paso.</li>\n<li>Solo a quien lo autorizó, en un horario adecuado y con una salida fácil.</li>\n<li>Parada automática cuando la persona responde, compra o pide la baja.</li>\n<li>Integración con el CRM y seguimiento de las respuestas.</li>\n</ol>",
+  "faq": [
+    {
+      "q": "¿El SMS todavía funciona con WhatsApp tan popular?",
+      "a": "Depende del público y del país. En mercados donde el SMS es el canal estándar, como Estados Unidos, es esencial. En Brasil, suele funcionar mejor para recordatorios y avisos rápidos, muchas veces junto con WhatsApp."
+    },
+    {
+      "q": "¿Cuántos SMS puedo enviarle a un lead?",
+      "a": "No hay un número ideal. Lo correcto es tener un motivo para cada mensaje, aumentar el intervalo con el tiempo y parar apenas la persona responde, compra o pide la baja."
+    },
+    {
+      "q": "¿Necesito autorización para enviar SMS de marketing?",
+      "a": "Sí. Envía solo a quien consintió recibir contacto y sigue las reglas de protección de datos del país, ofreciendo siempre una forma simple de cancelar."
+    },
+    {
+      "q": "¿Qué herramienta usar para automatizar SMS?",
+      "a": "Lo ideal es una herramienta integrada al CRM que ya usas, para que el historial de mensajes quede junto con el resto de la relación con el lead."
+    }
+  ]
+}

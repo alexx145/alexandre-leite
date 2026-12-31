@@ -1,0 +1,38 @@
+{
+  "slug": "como-medir-campana-de-crm-grupo-de-control",
+  "pt": "como-medir-campanha-de-crm-grupo-de-controle",
+  "title": "Cómo medir si una campaña de CRM funcionó: línea de base y grupo de control",
+  "seo_title": "Medir una campaña de CRM: línea de base y grupo de control",
+  "description": "La tasa de apertura no prueba resultados. Usa una línea de base, un grupo de control y un plazo definido para medir el efecto real de una campaña de CRM.",
+  "date": "2026-10-20",
+  "category": "CRM e automação",
+  "keywords": [
+    "medir campaña de CRM",
+    "grupo de control",
+    "línea de base",
+    "incrementalidad",
+    "métricas de CRM",
+    "retención",
+    "churn"
+  ],
+  "quick_answer": "Para medir una campaña de CRM, registra el número de partida (la línea de base), separa al azar un grupo de control que no recibe la acción, define el plazo de análisis y compara el resultado de los dos grupos al final. La diferencia entre ellos muestra el efecto real de la campaña, y no solo quién abrió el correo.",
+  "body_html": "<p>Los informes de CRM suelen mostrar la tasa de apertura, los clics y las ventas de los contactos que recibieron la campaña. El problema es que parte de esas personas habría comprado de todos modos. Sin un punto de comparación, la campaña se lleva el mérito de algo que no generó.</p>\n<p>En este texto explico las tres piezas que uso para saber si una acción de CRM funcionó de verdad.</p>\n\n<h2>¿Por qué la tasa de apertura no prueba resultados?</h2>\n<p><strong>La apertura y el clic miden atención, no un cambio de comportamiento.</strong> Un cliente fiel abre todos los correos y compra todos los meses. Si recibió la campaña, la venta entra en su cuenta, aunque la campaña no haya cambiado nada.</p>\n<p>Lo que le interesa al negocio es la diferencia: cuántas personas más compraron, renovaron o volvieron gracias a la acción. Ese número tiene un nombre técnico, incrementalidad, y solo aparece cuando hay comparación.</p>\n\n<h2>¿Cuáles son las 3 piezas de una medición confiable?</h2>\n<h3>1. Línea de base</h3>\n<p>Antes de enviar, anota el valor actual del indicador que la campaña quiere cambiar. Si el objetivo es reducir cancelaciones, registra el churn del segmento en los meses anteriores. Sin el número de antes, no hay con qué comparar después.</p>\n<h3>2. Grupo de control</h3>\n<p>Separa por sorteo una parte del segmento que no recibe la acción. Los dos grupos tienen que ser parecidos, por eso el sorteo es mejor que elegir a dedo. En bases pequeñas, un control del 10% al 20% suele dar una lectura útil.</p>\n<h3>3. Plazo definido</h3>\n<p>Decide de antemano cuándo vas a mirar el resultado: 30, 60 o 90 días, según el ciclo del producto. Mirar todos los días y parar cuando el número se ve bien lleva a conclusiones equivocadas.</p>\n\n<h2>¿Cómo leer el resultado?</h2>\n<p><strong>Compara la tasa del grupo que recibió la campaña con la del grupo de control en el mismo período.</strong> La diferencia entre las dos es el efecto de la campaña.</p>\n<table>\n<thead><tr><th>Grupo</th><th>Contactos</th><th>Volvieron a comprar</th><th>Tasa</th></tr></thead>\n<tbody>\n<tr><td>Recibió el flujo</td><td>900</td><td>81</td><td>9%</td></tr>\n<tr><td>Control</td><td>100</td><td>5</td><td>5%</td></tr>\n</tbody>\n</table>\n<p>En el ejemplo de arriba, que es ilustrativo, la campaña generó 4 puntos porcentuales más. Sin el control, el informe diría que trajo de vuelta a 81 clientes, cuando parte de ellos habría vuelto solo.</p>\n\n<h2>¿Qué errores complican más la medición?</h2>\n<ul>\n<li><strong>Elegir el control a dedo.</strong> Si dejas fuera solo a los clientes más fieles, la comparación nace torcida. Usa un sorteo.</li>\n<li><strong>Cambiar la campaña a mitad de la prueba.</strong> Cambiar mensaje, público y oferta al mismo tiempo impide saber qué causó la diferencia.</li>\n<li><strong>Contaminar el control.</strong> Si el grupo de control recibe la misma oferta por otro canal, deja de ser control.</li>\n<li><strong>Medir solo la venta inmediata.</strong> En retención, el efecto puede aparecer recién en la siguiente renovación. Define el plazo según el ciclo del producto.</li>\n</ul>\n\n<h2>¿Qué hacer con el resultado?</h2>\n<p>La medición termina en una decisión. Si la diferencia es consistente, la acción va a toda la base. Si es pequeña, ajusta el mensaje o el segmento antes de descartar el formato. Si el grupo que recibió la campaña quedó peor que el control, detén la campaña: está molestando más de lo que ayuda.</p>\n<p>También conviene mirar los efectos secundarios, como las bajas y las quejas. Una campaña que reactiva el 4% y hace que el 10% de la base pida salir no compensa.</p>\n\n<h2>¿Cómo lo uso en el día a día?</h2>\n<p>Cuando trabajé en una concesionaria de vehículos en EE. UU., cruzaba los datos del CRM y de las plataformas de anuncios en SQL y seguía el embudo en un tablero semanal en Power BI. Tener el número de antes y el recorte por canal fue lo que permitió decidir, con datos, dónde poner el presupuesto. La misma lógica vale para cualquier acción de relación: antes de ejecutarla, defino qué indicador va a decir si funcionó, cuál es la línea de base y en cuánto tiempo espero ver el resultado.</p>",
+  "faq": [
+    {
+      "q": "¿Qué es un grupo de control en marketing?",
+      "a": "Es una parte del público, elegida por sorteo, que no recibe la acción. Comparar ese grupo con quienes la recibieron muestra el efecto real de la campaña."
+    },
+    {
+      "q": "¿Cuál es el tamaño ideal del grupo de control?",
+      "a": "Depende del tamaño de la base. En bases pequeñas, del 10% al 20% del segmento suele bastar para una lectura útil. En bases grandes, una porción menor ya alcanza."
+    },
+    {
+      "q": "¿Dejar clientes sin la campaña no es perder ventas?",
+      "a": "Es un costo pequeño y temporal. A cambio, descubres qué acciones funcionan y dejas de invertir en las que no, lo que vale más a largo plazo."
+    },
+    {
+      "q": "¿Qué indicadores seguir en una campaña de retención?",
+      "a": "El principal es el churn del segmento comparado con el control. Junto con él, sigue los ingresos retenidos, las bajas y las quejas, para no cambiar retención por desgaste de la base."
+    }
+  ]
+}

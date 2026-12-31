@@ -1,0 +1,46 @@
+{
+  "slug": "como-distribuir-leads-entre-vendedores-en-el-crm",
+  "pt": "como-distribuir-leads-entre-vendedores-no-crm",
+  "title": "Cómo distribuir leads entre vendedores en el CRM: modelos, reglas y qué seguir",
+  "seo_title": "Cómo distribuir leads entre vendedores en el CRM",
+  "description": "Rotación simple, con peso o por criterio: cómo elegir el modelo, escribir las reglas de excepción y medir el tiempo de respuesta al distribuir leads.",
+  "date": "2026-10-28",
+  "category": "CRM e automação",
+  "keywords": [
+    "cómo distribuir leads entre vendedores",
+    "distribución de leads en el CRM",
+    "rotación de leads",
+    "round robin de leads",
+    "tiempo de respuesta al lead",
+    "CRM",
+    "seguimiento de ventas"
+  ],
+  "quick_answer": "Para distribuir leads entre vendedores, haz la división en el CRM, no en las campañas ni en grupos de mensajes. Elige entre rotación simple, rotación con peso o distribución por criterio, como idioma o región. Define por escrito las excepciones y un plazo de primer contacto que devuelve el lead a la fila, y sigue el tiempo de respuesta y la conversión por vendedor.",
+  "body_html": "<p>Cuando llega un lead y nadie sabe de quién es, alguien responde tarde o nadie responde. Cuando dos vendedores creen que el lead es suyo, el cliente recibe dos mensajes distintos. Los dos problemas tienen el mismo origen: la regla de distribución no está clara o está en el lugar equivocado.</p>\n<p>Abajo está cómo organizo la distribución de leads en el CRM, desde el criterio de rotación hasta el seguimiento.</p>\n\n<h2>¿Por qué la distribución de leads debe estar en el CRM?</h2>\n<p><strong>Porque el CRM es el único lugar que ve todos los leads, todos los vendedores y el historial de cada contacto al mismo tiempo.</strong> Cuando la división se hace en la estructura de las campañas, en la bandeja de entrada de alguien o en el grupo de mensajes, cada canal sigue una regla y nadie tiene la visión completa.</p>\n<p>En una concesionaria de vehículos en EE. UU. donde trabajé, cada vendedor tenía su propia campaña de anuncios, y la división de leads ocurría ahí. Cambiamos la lógica: las campañas pasaron a organizarse según lo que cambia el mensaje para el cliente, y la distribución entre vendedores pasó al CRM. Escribí sobre la parte de medios en <a href=\"estrutura-de-campanhas-meta-ads.html\">estructura de campañas en Meta Ads</a>.</p>\n\n<h2>¿Cuáles son los modelos de distribución más comunes?</h2>\n<p><strong>Los tres más usados son la rotación simple, la rotación con peso y la distribución por criterio.</strong> La elección depende del volumen de leads, del tamaño del equipo y de cuánto se diferencian los leads entre sí.</p>\n<table>\n<thead><tr><th>Modelo</th><th>Cómo funciona</th><th>Cuándo usarlo</th><th>Cuidado</th></tr></thead>\n<tbody>\n<tr><td>Rotación simple</td><td>Cada lead va al siguiente vendedor de la fila</td><td>Equipo pequeño, leads parecidos</td><td>Saltar a quien está de franco o atendiendo</td></tr>\n<tr><td>Rotación con peso</td><td>Quien convierte más o trabaja más horas recibe una parte mayor</td><td>Equipos con cargas o niveles distintos</td><td>Revisar los pesos con datos, no con impresiones</td></tr>\n<tr><td>Por criterio</td><td>El idioma, la región, el producto o el tamaño del cliente definen al responsable</td><td>Leads que exigen conocimiento específico</td><td>Tener una regla de respaldo para el lead que no encaja</td></tr>\n</tbody>\n</table>\n<p>En la práctica, muchos equipos combinan los dos últimos: primero el criterio (por ejemplo, el idioma del cliente) y después la rotación dentro del grupo que atiende ese criterio.</p>\n\n<h2>¿Cómo definir la regla sin crear conflictos en el equipo?</h2>\n<p><strong>Escribe la regla antes de configurarla y acuerda con el equipo qué pasa en cada excepción.</strong> La configuración en el CRM es la parte fácil. Lo que genera roces es el caso que nadie previó.</p>\n<ol>\n<li><strong>Define qué es un lead nuevo.</strong> ¿Un contacto que ya existe en la base vuelve al vendedor que lo atendió o entra en la rotación? Decídelo y regístralo.</li>\n<li><strong>Acuerda el horario.</strong> ¿Para quién va el lead que llega de noche o el fin de semana? A la fila del día siguiente, a una guardia o a una atención automática que califica y agenda.</li>\n<li><strong>Establece un plazo de primer contacto.</strong> Si el responsable no habla con el lead dentro del plazo acordado, el lead vuelve a la fila.</li>\n<li><strong>Resuelve las ausencias.</strong> Vacaciones, francos y licencias tienen que sacar al vendedor de la rotación automáticamente, sin depender de que alguien se acuerde.</li>\n<li><strong>Deja claro quién puede transferir.</strong> Una transferencia sin registro hace que se pierda el historial.</li>\n</ol>\n\n<h2>¿Qué seguir una vez que la distribución está activa?</h2>\n<p><strong>El tiempo hasta el primer contacto, la tasa de contacto y la conversión por vendedor y por origen.</strong> Esos tres números muestran si la regla funciona o si el lead se está enfriando en la fila.</p>\n<ul>\n<li><strong>Tiempo hasta el primer contacto:</strong> el intervalo entre la entrada del lead al CRM y el primer intento registrado. Es el indicador que más deja ver los cuellos de botella.</li>\n<li><strong>Tasa de contacto:</strong> cuántos leads se atendieron de verdad, no solo cuántos se recibieron.</li>\n<li><strong>Conversión por vendedor y por origen:</strong> ayuda a separar un problema del canal de un problema de atención.</li>\n</ul>\n<p>Yo seguía estos números en un tablero semanal en SQL y Power BI, junto con el costo por lead de cada canal. Ver las dos puntas juntas evita culpar a los medios por un lead que se enfrió en la fila, o culpar al vendedor por un lead que nunca tuvo perfil. Mostré cómo armar una comparación justa en <a href=\"como-medir-campanha-de-crm-grupo-de-controle.html\">cómo medir si una campaña de CRM funcionó</a>.</p>\n\n<h2>¿Distribuir bien resuelve la conversión por sí solo?</h2>\n<p><strong>No. La distribución garantiza que el lead llegue rápido a la persona correcta; lo que pasa después depende del seguimiento y de la página que generó el contacto.</strong> En la misma concesionaria, la conversión de lead en venta subió 20% cuando rehicimos las landing pages y estandarizamos la secuencia de seguimiento de los vendedores. La distribución organizada fue la base de ese trabajo, no el trabajo entero.</p>\n<p>Una secuencia de seguimiento estándar suele tener pocos contactos, en canales distintos y con un siguiente paso claro en cada uno. También vuelve comparable la atención entre vendedores, lo que hace más confiables los números del tablero.</p>\n\n<blockquote><strong>En resumen:</strong> pon la distribución en el CRM, elige el modelo según el tipo de lead, escribe las excepciones antes de configurar, define un plazo de primer contacto con devolución automática a la fila y sigue el tiempo de respuesta, la tasa de contacto y la conversión por vendedor y por origen.</blockquote>\n\n<p>Si quieres ver otros proyectos de CRM y automatización en los que trabajé, están en mi <a href=\"../#experiencia\">portafolio</a>.</p>",
+  "faq": [
+    {
+      "q": "¿Qué es la rotación de leads?",
+      "a": "Es la distribución automática en la que cada lead nuevo va al siguiente vendedor de una fila. Funciona bien en equipos pequeños, con leads parecidos entre sí."
+    },
+    {
+      "q": "¿Qué modelo de distribución de leads elegir?",
+      "a": "Rotación simple para equipos pequeños y leads parecidos, rotación con peso cuando los vendedores tienen cargas o niveles distintos y distribución por criterio cuando el lead exige un conocimiento específico, como idioma o producto."
+    },
+    {
+      "q": "¿Qué hacer con el lead que llega fuera de horario?",
+      "a": "Acuérdalo antes: puede entrar en la fila del día siguiente, ir a una guardia o pasar por una atención automática que califica y agenda. Lo importante es que la regla exista y esté escrita."
+    },
+    {
+      "q": "¿Cómo evitar que el lead se enfríe en manos de un vendedor?",
+      "a": "Define un plazo de primer contacto. Si el responsable no registra el intento dentro de ese plazo, el CRM devuelve el lead a la fila automáticamente."
+    },
+    {
+      "q": "¿Qué métricas seguir en la distribución de leads?",
+      "a": "El tiempo hasta el primer contacto, la tasa de contacto y la conversión por vendedor y por origen. Juntas muestran si el problema está en el canal, en la fila o en la atención."
+    },
+    {
+      "q": "¿Por qué no dividir los leads por campañas de anuncios?",
+      "a": "Porque el presupuesto y los datos de aprendizaje quedan repartidos en campañas pequeñas, y cada canal termina siguiendo una regla distinta. En el CRM, la regla es una sola y el historial queda completo."
+    }
+  ]
+}
