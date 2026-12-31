@@ -1,0 +1,42 @@
+{
+  "slug": "seo-para-salud-contenido-ymyl",
+  "pt": "seo-para-saude-conteudo-ymyl",
+  "title": "SEO para empresas de salud: cómo escribir contenido YMYL en el que Google y la IA confían",
+  "seo_title": "SEO para salud: cómo escribir contenido YMYL confiable",
+  "description": "Qué es el contenido YMYL, por qué la salud y los seguros médicos piden más cuidado y cómo escribir páginas que Google y la IA traten como confiables.",
+  "date": "2027-01-01",
+  "category": "SEO e IA",
+  "keywords": [
+    "SEO para salud",
+    "contenido YMYL",
+    "E-E-A-T",
+    "marketing de salud",
+    "contenido sobre seguros médicos",
+    "IA en el contenido",
+    "revisión especializada"
+  ],
+  "quick_answer": "El contenido YMYL es el que puede afectar la salud, el dinero o la seguridad de quien lo lee, como las páginas sobre seguros médicos y tratamientos. Para que Google y la IA confíen en él, la página necesita un autor o revisor calificado, fuentes primarias, fecha de actualización, lenguaje claro y ninguna promesa que la empresa no pueda cumplir.",
+  "body_html": "<p>Una página que explica cómo elegir un seguro médico no es igual a una página de recetas de tortas. Si la primera está equivocada, alguien puede tomar una mala decisión sobre su salud o su dinero. Por eso, los buscadores y los asistentes de IA tratan este tipo de contenido con más rigor.</p>\n<p>En este texto explico qué cambia en la práctica cuando el tema es salud, beneficios o seguros, y cómo escribir para que te encuentren y te citen sin poner en riesgo la marca.</p>\n\n<h2>¿Qué es el contenido YMYL?</h2>\n<p><strong>YMYL viene de \"Your Money or Your Life\" y es el nombre que Google usa para los temas que pueden afectar la salud, la estabilidad financiera o la seguridad de las personas.</strong> La salud, los seguros médicos, los medicamentos, los impuestos, los seguros y las inversiones entran en esa lista.</p>\n<p>Google explica en sus propias orientaciones sobre <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" target=\"_blank\" rel=\"noopener\">contenido útil y confiable</a> que, en estos temas, les da todavía más peso a las señales de confianza. En la práctica, una página YMYL tiene que mostrar quién la escribió, de dónde viene la información y por qué el lector debería creerle.</p>\n\n<h2>¿Por qué la salud y los seguros médicos piden más cuidado?</h2>\n<p>Tres motivos aparecen en casi todos los proyectos del área:</p>\n<ul>\n<li><strong>El error tiene un costo real.</strong> Una información equivocada sobre cobertura, plazos o precio puede llevar a alguien a elegir mal o a no buscar atención.</li>\n<li><strong>Las reglas cambian.</strong> Las normas, los límites y los plazos se revisan con frecuencia, y un texto que estaba bien el año pasado puede estar mal hoy.</li>\n<li><strong>La confianza decide.</strong> Quien elige un beneficio para su familia o para sus empleados compara fuentes antes de decidir. Una página genérica pierde frente a una que muestra fuentes y responsables.</li>\n</ul>\n\n<h2>¿Qué necesita un contenido YMYL?</h2>\n<p><strong>Necesita responsables identificados, fuentes verificables, fecha de actualización y un lenguaje que separe la información de la recomendación.</strong> La tabla de abajo resume lo que reviso antes de publicar.</p>\n<table>\n<thead><tr><th>Elemento</th><th>Cómo mostrarlo en la página</th></tr></thead>\n<tbody>\n<tr><td>Autor o revisor</td><td>Nombre, función y por qué la persona conoce el tema; en salud, la revisión de un profesional calificado</td></tr>\n<tr><td>Fuentes</td><td>Enlaces a organismos oficiales, normas y documentos primarios, no a otros blogs</td></tr>\n<tr><td>Actualización</td><td>Fecha visible de la última revisión y un responsable de revisar cuando cambie la regla</td></tr>\n<tr><td>Límites</td><td>Dejar claro cuándo el lector debe hablar con un profesional o con atención al cliente</td></tr>\n<tr><td>Transparencia</td><td>Quién es la empresa, qué vende y cómo contactarla</td></tr>\n</tbody>\n</table>\n<p>Escribí más sobre cómo mostrar experiencia real en el texto en <a href=\"e-e-a-t-experiencia-no-conteudo.html\">E-E-A-T y experiencia en el contenido</a>.</p>\n\n<h2>¿Cómo usar la IA sin poner la página en riesgo?</h2>\n<p><strong>Usa la IA para la estructura, el borrador y la revisión de claridad, nunca como fuente de la información.</strong> Toda afirmación sobre salud, precio o cobertura tiene que volver a una fuente primaria antes de publicarse.</p>\n<ul>\n<li>Pídele a la IA que haga una lista de las afirmaciones del borrador que necesitan fuente, en lugar de pedirle que invente la fuente.</li>\n<li>Nunca pongas datos de pacientes o de clientes en herramientas de IA. Trabaja solo con información pública o anonimizada.</li>\n<li>Define quién aprueba: el contenido de salud pasa por un revisor del área antes de publicarse, y la aprobación queda registrada.</li>\n</ul>\n<p>El flujo completo, del brief a la revisión humana, está en <a href=\"fluxo-de-conteudo-com-ia-revisao-humana.html\">flujo de contenido con IA</a>, y la verificación de números está en <a href=\"como-checar-dados-antes-de-publicar.html\">cómo verificar datos antes de publicar</a>.</p>\n\n<h2>¿Cómo estructurar la página para Google y para las respuestas de IA?</h2>\n<p>La estructura que funciona para los buscadores también ayuda a los asistentes de IA a entender y citar la página:</p>\n<ol>\n<li>Un título con la pregunta que hace el lector.</li>\n<li>Una respuesta directa en las dos primeras frases.</li>\n<li>Subtítulos en forma de pregunta, cada uno con una respuesta completa.</li>\n<li>Preguntas frecuentes al final, con respuestas cortas.</li>\n<li>Datos estructurados de artículo y de FAQ, como mostré en <a href=\"dados-estruturados-schema-seo-e-ia.html\">datos estructurados</a>.</li>\n<li>Revisión periódica, actualizando la fecha solo cuando el contenido cambió de verdad.</li>\n</ol>\n\n<h2>¿Qué traigo de la redacción a este tipo de contenido?</h2>\n<p>En el periodismo aprendí que una información sin fuente no sale al aire. Llevo la misma regla al contenido de marca, y pesa todavía más en los temas YMYL. En Saipos trabajé SEO y contenido con esa disciplina de investigación y estructura, y el posicionamiento orgánico subió un 30%, como muestro en los <a href=\"../#resultados\">resultados del portafolio</a>.</p>\n<blockquote>En resumen: en salud y beneficios, muestra quién escribió y quién revisó, usa fuentes primarias, deja visible la fecha de actualización, usa la IA solo como apoyo y nunca prometas lo que la empresa no garantiza.</blockquote>",
+  "faq": [
+    {
+      "q": "¿Qué significa YMYL?",
+      "a": "Es la sigla de \"Your Money or Your Life\". Google usa el término para los temas que pueden afectar la salud, el dinero o la seguridad de las personas, como la salud, los seguros y las finanzas."
+    },
+    {
+      "q": "¿El contenido de salud tiene que escribirlo un médico?",
+      "a": "No necesariamente, pero necesita la revisión de alguien calificado en el tema y fuentes confiables. Mostrar el nombre y la función del revisor en la página aumenta la confianza."
+    },
+    {
+      "q": "¿Puedo usar IA para escribir contenido de salud?",
+      "a": "Puedes usarla para la estructura y el borrador, siempre que cada afirmación se verifique en una fuente primaria y el texto pase por una revisión especializada. Nunca uses datos de pacientes en herramientas de IA."
+    },
+    {
+      "q": "¿Cada cuánto revisar una página YMYL?",
+      "a": "Cada vez que cambie la regla, el precio o la cobertura, y al menos una vez al año. Actualiza la fecha solo cuando el contenido cambie de verdad."
+    },
+    {
+      "q": "¿Qué tienen en cuenta las respuestas de IA para citar una página?",
+      "a": "La claridad de la respuesta, la estructura en preguntas, las fuentes y las señales de confianza. Las páginas con una respuesta directa al inicio y responsables identificados suelen tener más chances."
+    }
+  ]
+}
