@@ -1,0 +1,38 @@
+{
+  "slug": "reactivate-inactive-customers-crm",
+  "pt": "como-reativar-clientes-inativos-crm",
+  "title": "How to Reactivate Inactive Customers in Your CRM: A 5-Step Win-Back Flow",
+  "seo_title": "How to Reactivate Inactive Customers: 5-Step Win-Back Flow",
+  "description": "How to build a win-back flow to reactivate inactive customers and leads in your CRM: segmentation, message, channels, easy opt-out and measurement.",
+  "date": "2026-10-19",
+  "category": "CRM e automação",
+  "keywords": [
+    "reactivate inactive customers",
+    "win-back",
+    "lifecycle flow",
+    "CRM",
+    "lead reactivation",
+    "customer retention",
+    "data privacy"
+  ],
+  "quick_answer": "To reactivate inactive customers in your CRM, split the list by time since last contact, write the first message around what the person was looking for, build a short three-touch flow across different channels, offer one-click unsubscribe and compare results with a group that didn’t receive the campaign.",
+  "body_html": "<p>Every CRM holds contacts who showed interest and then stopped responding. Since the month's focus is usually on new leads, that list just sits there. A well-built win-back flow turns part of it back into conversations, with media cost close to zero.</p>\n<p>In this article, I show the five steps I use to build a reactivation campaign.</p>\n\n<h2>What is a win-back campaign?</h2>\n<p><strong>Win-back is the sequence of touchpoints designed to bring back customers or leads who went cold.</strong> It applies to people who bought and didn't come back, people who canceled a subscription and people who talked to sales and disappeared.</p>\n<p>The difference from a regular campaign is the starting point. You already know who the person is, what they were looking for and where the conversation stopped. That allows a far more specific message than any ad.</p>\n\n<h2>What are the 5 steps of a reactivation flow?</h2>\n<h3>1. Segment by time since last contact</h3>\n<p>Someone who went cold 30 days ago still remembers the conversation. Someone who disappeared a year ago probably doesn't. Split at least three groups and treat each one differently.</p>\n<table>\n<thead><tr><th>Group</th><th>Situation</th><th>Approach</th></tr></thead>\n<tbody>\n<tr><td>Cooling</td><td>Up to 30 days without a reply</td><td>Pick up the conversation where it stopped</td></tr>\n<tr><td>Inactive</td><td>1 to 6 months</td><td>Remind them why they were interested and show what changed</td></tr>\n<tr><td>Lost</td><td>More than 6 months</td><td>Reintroduce the company, without pressure</td></tr>\n</tbody>\n</table>\n<h3>2. Start with the reason, not the offer</h3>\n<p>The first message reminds the person what they were looking for. A discount on the very first touch teaches your list to wait for promotions and cuts your margin. Save the offer for later, for people who replied and still have doubts.</p>\n<h3>3. Keep the flow short</h3>\n<p>Three touches are usually enough: one on day one, another a few days later through a different channel and a final message with a clear way out. Each message has a single easy next step, like replying with a number or picking a time.</p>\n<h3>4. Offer a one-click way out</h3>\n<p>People who don't want to hear from you anymore need to be able to leave easily. Beyond being a matter of respect, privacy laws like Brazil's LGPD require a legal basis for contact and the right to object. A clean list also improves deliverability for future sends.</p>\n<h3>5. Measure against a control group</h3>\n<p>Set aside part of the segment that doesn't receive the campaign. After a few weeks, compare how many came back in each group. Without that comparison, you don't know whether the reactivation came from the campaign or would have happened anyway.</p>\n\n<h2>What message should you use on the first touch?</h2>\n<p><strong>The best first message is short, personal and ends with a simple question.</strong> It mentions the earlier interest and asks whether it still makes sense to talk.</p>\n<blockquote>Hi, Ana. In March you were looking for a family SUV and our conversation stopped there. Three models in that price range came in this week. Want me to send you the options?</blockquote>\n<p>Notice that the message doesn't apologize for the silence or push an offer. It picks the subject back up and makes replying easy.</p>\n\n<h2>What have I learned from running reactivation campaigns?</h2>\n<p>At a vehicle dealership in the U.S., I created a campaign to reactivate inactive customers from the CRM list, with its own segmentation and contact sequence. Before that, at a subscription SaaS, I worked on retention, churn and win-back campaigns. In both cases, what made the biggest difference was segmenting before sending and keeping the flow short.</p>\n<p>The most common mistake I see is sending the whole list the same email. The person who disappeared yesterday and the one who disappeared two years ago get the same promotion, and both ignore it.</p>",
+  "faq": [
+    {
+      "q": "How many messages should a win-back flow have?",
+      "a": "Three touches are usually enough. More than that tends to increase unsubscribes without bringing many new replies. People who didn't respond to the flow can move to a more spaced-out nurture."
+    },
+    {
+      "q": "Should I offer a discount to reactivate customers?",
+      "a": "Not on the first touch. Start by reminding them why they were interested and showing what changed. The offer works better for people who replied and are still undecided."
+    },
+    {
+      "q": "Can I message old contacts in my list?",
+      "a": "It depends on the legal basis and consent recorded in your CRM. Send only to people who authorized contact and offer an unsubscribe option in every message, as privacy laws like the LGPD require."
+    },
+    {
+      "q": "How do I know whether the reactivation campaign worked?",
+      "a": "Compare the group that received the flow with a control group that didn't. The difference between the two shows what the campaign actually generated."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "high-cost-per-lead-landing-page",
+  "pt": "custo-por-lead-alto-landing-page",
+  "title": "Cost Per Lead Went Up? 6 Landing Page Checks Before You Raise the Budget",
+  "seo_title": "High Cost Per Lead? 6 Landing Page Checks Before More Budget",
+  "description": "When cost per lead rises, the problem is often after the click. Here are 6 landing page checks to run before asking for more budget.",
+  "date": "2026-10-09",
+  "category": "Marketing",
+  "keywords": [
+    "cost per lead",
+    "CPL",
+    "landing page",
+    "CRO",
+    "Meta Ads",
+    "Google Ads",
+    "paid media",
+    "conversion rate"
+  ],
+  "quick_answer": "When cost per lead goes up, check the landing page before changing the ad or raising the budget. See whether the headline repeats the ad’s offer, whether there’s a single goal, whether the form is short, whether the page works well on mobile, whether tests change one variable at a time and whether you track cost per qualified lead.",
+  "body_html": "<p>When cost per lead goes up, the reflex is to change the ad: new creative, new audience, more budget. Often the problem is one click later.</p>\n<p>The ad makes a promise. The page needs to keep that promise within a few seconds. When it doesn't, the company pays for the click and loses the lead.</p>\n\n<h2>Why doesn't raising the budget fix it?</h2>\n<p><strong>More budget buys more visits, but it doesn't change the share of visitors who become leads.</strong> If the page converts poorly, doubling the investment just doubles the number of people who arrive and leave without filling out the form.</p>\n<p>The math is simple: cost per lead is cost per click divided by the page's conversion rate. You can lower cost per lead by getting cheaper clicks or by getting more visitors to convert. The second lever is usually less explored and depends less on the ad auction.</p>\n\n<h2>What are the 6 things to check on the landing page?</h2>\n<p>This is the list I run through before asking for more budget on Meta Ads or Google Ads.</p>\n<h3>1. The same message as the ad</h3>\n<p>The page headline repeats the ad's offer, in the same words. If the ad promises a free 15-minute demo, visitors need to read that as soon as the page opens.</p>\n<h3>2. One page, one goal</h3>\n<p>One main button and no menu that takes people away. Every extra link is an exit. The site's homepage is almost never a good campaign destination.</p>\n<h3>3. A lean form</h3>\n<p>Ask only for the fields the sales team actually uses on first contact. The rest can be asked later, in conversation.</p>\n<h3>4. Mobile first</h3>\n<p>Much of the traffic from social ads is on mobile. The page needs to load fast and show the offer and the button without people having to scroll.</p>\n<h3>5. One test at a time</h3>\n<p>Write the hypothesis, change one variable and decide in advance which result ends the test. Changing the headline, image and form at once makes it impossible to know what worked.</p>\n<h3>6. The right metric</h3>\n<p>Track cost per qualified lead and customer acquisition cost (CAC), not just cost per click and click-through rate. An ad can have cheap clicks and bring contacts who never buy.</p>\n\n<h2>What does a page look like before and after?</h2>\n<p>The example below uses a software demo campaign. The ad is the same in both cases.</p>\n<table>\n<thead><tr><th>Element</th><th>Before</th><th>After</th></tr></thead>\n<tbody>\n<tr><td>Ad</td><td>Free demo in 15 minutes</td><td>Free demo in 15 minutes</td></tr>\n<tr><td>Page headline</td><td>Welcome to our company</td><td>Book your free 15-minute demo</td></tr>\n<tr><td>Navigation</td><td>Menu with About, Blog and Contact</td><td>No menu, a single button</td></tr>\n<tr><td>Form</td><td>Nine fields</td><td>Three fields</td></tr>\n<tr><td>Button</td><td>Submit</td><td>Get my demo</td></tr>\n</tbody>\n</table>\n\n<h2>Who should own the landing page?</h2>\n<p><strong>The landing page needs an owner, and that person should follow the campaign together with whoever manages the ads.</strong> In many teams, paid media handles the ad, content handles the site and the page ends up with no owner. That's where the message gets lost.</p>\n<p>In freelance projects where I was responsible for ads, SEO and the website at the same time, new client acquisition grew 30%. What I took from that work is that the campaign and the page work as a single piece. You can find this case in my <a href=\"../#resultados\">portfolio results</a>.</p>\n<p>A work order that avoids waste:</p>\n<ol>\n<li>Open the page on mobile, coming from the ad itself.</li>\n<li>Go through the six checks and note what fails.</li>\n<li>Fix the message and the form first, which usually have the biggest effect.</li>\n<li>Track cost per qualified lead for a few weeks.</li>\n<li>Only then decide on the budget.</li>\n</ol>\n<blockquote>The short version: paid media buys the visit. The page is what converts.</blockquote>",
+  "faq": [
+    {
+      "q": "What is cost per lead (CPL)?",
+      "a": "It's the media spend divided by the number of leads generated in the same period. It depends on two things: how much each click costs and how many page visitors become leads."
+    },
+    {
+      "q": "What's the difference between CPL and CAC?",
+      "a": "CPL measures how much it costs to generate a contact. CAC measures how much it costs to win a customer, adding media and other marketing and sales costs. A low CPL with bad leads can result in a high CAC."
+    },
+    {
+      "q": "Can I use my homepage as the ad destination?",
+      "a": "Generally, it's not the best choice. The homepage speaks to several audiences and has many exits. A page built for the ad's offer, with a single goal, usually converts better."
+    },
+    {
+      "q": "How many fields should the form have?",
+      "a": "The minimum the sales team needs to make first contact. Every extra field is a reason for people to give up, so ask the rest in conversation."
+    },
+    {
+      "q": "How long should I wait to evaluate a page change?",
+      "a": "Long enough to have the volume of visits and leads you need to compare. In small campaigns, that can take a few weeks. Setting the criterion before you start avoids deciding on impulse."
+    },
+    {
+      "q": "When does it make sense to raise the budget?",
+      "a": "When the page already keeps the ad's promise, cost per qualified lead is within the expected range and the sales team can handle more contacts without slowing down response time."
+    }
+  ]
+}

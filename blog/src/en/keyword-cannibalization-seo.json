@@ -1,0 +1,37 @@
+{
+  "slug": "keyword-cannibalization-seo",
+  "pt": "canibalizacao-de-palavras-chave-seo",
+  "title": "Keyword Cannibalization: How to Find Pages on Your Site Competing for the Same Search",
+  "seo_title": "Keyword Cannibalization: Find Pages Competing on Your Site",
+  "description": "How to find pages on the same site competing for the same search in Search Console and decide whether to merge, redirect, differentiate or relink.",
+  "date": "2026-11-11",
+  "category": "SEO e IA",
+  "keywords": [
+    "keyword cannibalization",
+    "Google Search Console",
+    "content consolidation",
+    "301 redirect",
+    "search intent",
+    "on-page SEO"
+  ],
+  "quick_answer": "Cannibalization happens when two or more pages on the same site try to answer the same search and Google keeps switching between them. To find it, filter the query in Search Console and see whether several URLs get impressions. Then pick one main page: merge the content and redirect the other, or separate the intent of each and fix internal links.",
+  "body_html": "<p>A common sign of cannibalization is a query that goes up and down for no apparent reason. One day a blog article shows up, the next a service page, then an old article on the same topic. Google doesn't know which page on your site is the best answer, and none of them settles in.</p>\n<p>This usually happens on sites that have published for years without a topic map. Each person writes about the topic of the month, and over time three or four similar texts pile up. Below is how I find and fix these cases.</p>\n\n<h2>What is keyword cannibalization?</h2>\n<p>It's when pages on the same site compete for the same search and the same intent. The problem isn't having two pages that mention the same term. It's having two pages trying to deliver the same answer to the same person.</p>\n<p>A page on \"what is a CRM\" and another on \"how to choose a CRM for real estate\" can live together fine, because they serve different moments. Two articles called \"CRM guide\" and \"everything about CRM\" probably can't.</p>\n\n<h2>How do you find out if it's happening?</h2>\n<p>The most direct way is the performance report in Google Search Console:</p>\n<ol>\n<li>Filter by the query you want to analyze (or use \"query contains\" to catch variations).</li>\n<li>Open the pages tab.</li>\n<li>If two or more URLs get meaningful impressions for that query, write them down.</li>\n<li>Switch the period to the last 3 to 6 months and see whether the pages take turns in the rankings.</li>\n</ol>\n<p>Another quick check: search Google for <strong>site:yourdomain.com</strong> followed by the topic. If several pages with almost identical titles show up, open them one by one.</p>\n<blockquote>Several pages with impressions for the same search aren't a problem on their own. They become one when they take turns and none gains strength.</blockquote>\n\n<h2>How do you decide what to do with each page?</h2>\n<table>\n<thead><tr><th>Situation</th><th>What to do</th></tr></thead>\n<tbody>\n<tr><td>Two pages answer the same thing and one is clearly better</td><td>Move what's useful into the better one and redirect the other with a 301</td></tr>\n<tr><td>The pages look alike but could serve different intents</td><td>Rewrite titles, intros and focus to separate the intents</td></tr>\n<tr><td>A service page competes with a blog article</td><td>Have the article point to the service page and remove the sales promise from the article</td></tr>\n<tr><td>Old page with no traffic and no links</td><td>Decide whether to update it, merge it into another or remove it</td></tr>\n</tbody>\n</table>\n<p>To pick the main page, I look at four things: which one gets more clicks for the query, which has more links from other sites, which is more aligned with what Google shows on the first page and which matters more to the business.</p>\n\n<h2>How do you merge two pages without losing traffic?</h2>\n<ul>\n<li><strong>Bring over the useful content:</strong> examples, data and questions that only existed on the page that's going away.</li>\n<li><strong>Redirect with a 301:</strong> the old URL should go straight to the main one, without passing through other redirects.</li>\n<li><strong>Update internal links:</strong> replace links that pointed to the old page. Don't rely on the redirect alone.</li>\n<li><strong>Remove the old URL from the sitemap.</strong></li>\n<li><strong>Track it for a few weeks:</strong> compare clicks and position for the main query before and after.</li>\n</ul>\n\n<h2>Where do internal links come in?</h2>\n<p>Internal links tell Google which page is the reference on a topic. If your menu, homepage and several articles point to different pages using the same anchor text, you reinforce the confusion. Choose the main page and have related content point to it with anchors that describe the topic.</p>\n\n<h2>Does cannibalization affect your presence in AI answers?</h2>\n<p>It can, indirectly. AI tools that search the web tend to cite clear, complete pages on a topic. When the content is spread across several thin pages, none of them stands out as a source. One well-organized main page, with the direct answer at the start, has a better chance of being used.</p>\n\n<h2>How do you keep it from happening again?</h2>\n<p>Keep a simple spreadsheet with each page, the main search it serves and its intent. Before writing a new text, look up the search in that list. If a page already exists for it, the job is probably to update that page, not to create another.</p>",
+  "faq": [
+    {
+      "q": "Is two pages showing up for the same search always cannibalization?",
+      "a": "No. If each page serves a different intent and both stay stable, it can even be positive. It's cannibalization when they take turns and neither settles in."
+    },
+    {
+      "q": "Can I use a canonical tag instead of redirecting?",
+      "a": "A canonical is a suggestion to Google and makes sense when both pages need to keep existing for users. If one of them no longer needs to exist, a 301 redirect is clearer."
+    },
+    {
+      "q": "How long does it take to see results after merging pages?",
+      "a": "It depends on how often Google crawls the site. In general, track a few weeks, comparing the same period before and after for the main query."
+    },
+    {
+      "q": "Do I need a paid tool to find cannibalization?",
+      "a": "No. Google Search Console and a site: search on Google handle most cases. Paid tools help on very large sites."
+    }
+  ]
+}

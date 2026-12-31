@@ -1,0 +1,38 @@
+{
+  "slug": "measure-crm-campaign-control-group",
+  "pt": "como-medir-campanha-de-crm-grupo-de-controle",
+  "title": "How to Measure Whether a CRM Campaign Worked: Baseline and Control Group",
+  "seo_title": "How to Measure a CRM Campaign: Baseline and Control Group",
+  "description": "Open rate doesn’t prove results. Here is how to use a baseline, a control group and a set deadline to measure the real effect of a CRM campaign.",
+  "date": "2026-10-20",
+  "category": "CRM e automação",
+  "keywords": [
+    "measure CRM campaign",
+    "control group",
+    "baseline",
+    "incrementality",
+    "CRM metrics",
+    "retention",
+    "churn"
+  ],
+  "quick_answer": "To measure a CRM campaign, record the starting number (the baseline), randomly set aside a control group that doesn’t get the campaign, define the analysis window and compare both groups at the end. The difference between them shows the campaign’s real effect, not just who opened the email.",
+  "body_html": "<p>CRM reports usually show open rate, clicks and sales from the contacts who received the campaign. The problem is that some of those people would have bought anyway. Without a point of comparison, the campaign gets credit for something it didn't cause.</p>\n<p>In this article, I explain the three pieces I use to know whether a CRM campaign really worked.</p>\n\n<h2>Why doesn't open rate prove results?</h2>\n<p><strong>Opens and clicks measure attention, not a change in behavior.</strong> A loyal customer opens every email and buys every month. If they received the campaign, the sale counts toward it, even if the campaign changed nothing.</p>\n<p>What matters to the business is the difference: how many more people bought, renewed or came back because of the campaign. That number has a technical name, incrementality, and it only shows up when there's a comparison.</p>\n\n<h2>What are the 3 pieces of reliable measurement?</h2>\n<h3>1. Baseline</h3>\n<p>Before sending, write down the current value of the metric the campaign wants to change. If the goal is to reduce cancellations, record the segment's churn over the previous months. Without the before number, there's nothing to compare afterward.</p>\n<h3>2. Control group</h3>\n<p>Randomly set aside part of the segment that won't receive the campaign. The two groups need to be similar, which is why a random draw is better than hand-picking. On small lists, a 10% to 20% control usually gives a useful read.</p>\n<h3>3. A set deadline</h3>\n<p>Decide in advance when you'll look at the result: 30, 60 or 90 days, depending on the product cycle. Checking every day and stopping when the number looks good leads to wrong conclusions.</p>\n\n<h2>How do you read the result?</h2>\n<p><strong>Compare the rate of the group that received the campaign with the control group's rate over the same period.</strong> The difference between them is the campaign's effect.</p>\n<table>\n<thead><tr><th>Group</th><th>Contacts</th><th>Bought again</th><th>Rate</th></tr></thead>\n<tbody>\n<tr><td>Received the flow</td><td>900</td><td>81</td><td>9%</td></tr>\n<tr><td>Control</td><td>100</td><td>5</td><td>5%</td></tr>\n</tbody>\n</table>\n<p>In the example above, which is illustrative, the campaign generated 4 extra percentage points. Without the control, the report would say it brought 81 customers back, when some of them would have come back on their own.</p>\n\n<h2>Which mistakes get in the way of measurement most?</h2>\n<ul>\n<li><strong>Hand-picking the control.</strong> If you leave out only the most loyal customers, the comparison is skewed from the start. Use a random draw.</li>\n<li><strong>Changing the campaign mid-test.</strong> Switching message, audience and offer at once makes it impossible to know what caused the difference.</li>\n<li><strong>Contaminating the control.</strong> If the control group gets the same offer through another channel, it stops being a control.</li>\n<li><strong>Measuring only the immediate sale.</strong> In retention, the effect may only show up at the next renewal. Set the deadline according to the product cycle.</li>\n</ul>\n\n<h2>What do you do with the result?</h2>\n<p>Measurement ends in a decision. If the difference is consistent, the campaign goes to the whole list. If it's small, adjust the message or the segment before dropping the format. If the group that received it did worse than the control, stop the campaign: it's annoying more than it's helping.</p>\n<p>It's also worth looking at side effects, like unsubscribes and complaints. A campaign that reactivates 4% and makes 10% of the list ask to leave isn't worth it.</p>\n\n<h2>How do I use this day to day?</h2>\n<p>When I worked at a vehicle dealership in the U.S., I combined CRM and ad platform data in SQL and tracked the funnel in a weekly Power BI dashboard. Having the before number and the breakdown by channel is what let us decide, with data, where to put the budget. The same logic applies to any relationship campaign: before running it, I define which metric will say whether it worked, what the baseline is and how long I expect to wait for the result.</p>",
+  "faq": [
+    {
+      "q": "What is a control group in marketing?",
+      "a": "It's part of the audience, chosen at random, that doesn't receive the campaign. Comparing that group with the people who received it shows the campaign's real effect."
+    },
+    {
+      "q": "What's the ideal control group size?",
+      "a": "It depends on the size of the list. On small lists, 10% to 20% of the segment is usually enough for a useful read. On large lists, a smaller slice is enough."
+    },
+    {
+      "q": "Isn't leaving customers out of the campaign losing sales?",
+      "a": "It's a small, temporary cost. In return, you find out which campaigns work and stop investing in the ones that don't, which is worth more in the long run."
+    },
+    {
+      "q": "Which metrics should you track in a retention campaign?",
+      "a": "The main one is the segment's churn compared with the control. Alongside it, track retained revenue, unsubscribes and complaints, so you don't trade retention for list fatigue."
+    }
+  ]
+}

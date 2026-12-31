@@ -1,0 +1,38 @@
+{
+  "slug": "sms-cadence-lead-nurturing",
+  "pt": "cadencia-de-sms-para-nutrir-leads",
+  "title": "SMS Cadence for Lead Nurturing: How to Build a Flow That Helps Instead of Annoys",
+  "seo_title": "SMS Cadence for Lead Nurturing: Build a Flow That Helps",
+  "description": "How to build an SMS cadence for lead follow-up and reactivation: triggers, intervals, short copy, consent, opt-out and CRM integration.",
+  "date": "2026-11-16",
+  "category": "CRM e automação",
+  "keywords": [
+    "SMS marketing",
+    "SMS cadence",
+    "lead follow-up",
+    "SMS automation",
+    "lead nurturing",
+    "customer reactivation",
+    "CRM"
+  ],
+  "quick_answer": "A good SMS cadence starts with a clear trigger (the lead asked to be contacted, went quiet after a proposal or is inactive), uses a few short messages with one next step each, respects timing and consent, offers an easy opt-out and stops as soon as the person replies or buys. All of it connected to the CRM, so sales knows what was already sent.",
+  "body_html": "<p>SMS has an advantage email has lost: it gets read. The message lands on the phone screen, it's short and it doesn't compete with promotions in an overflowing inbox. That's exactly why it's easy to overdo it. Too many messages, at the wrong time or for no reason, become a nuisance, and people ask to opt out.</p>\n<p>When I worked at a car dealership in the United States, I built SMS flows with a set cadence to follow up on new leads, check in after a visit and reactivate dormant customers. What I learned is that a cadence matters less for the number of messages and more for three things: the trigger, the copy and knowing when to stop.</p>\n\n<h2>1. What is the trigger for each flow?</h2>\n<p>Each cadence should start from an event, not from a desire to \"send something.\" The most common triggers:</p>\n<ul>\n<li><strong>New lead</strong>: the person filled out a form or asked to be contacted.</li>\n<li><strong>Lead that went cold</strong>: received a proposal or visited and stopped responding.</li>\n<li><strong>Inactive customer</strong>: bought in the past and didn't come back within the expected time.</li>\n<li><strong>Reminder</strong>: a scheduled visit, meeting or demo.</li>\n</ul>\n<p>Different triggers call for different messages. Mixing them all into one flow is a recipe for sending the wrong thing to the wrong person.</p>\n\n<h2>2. How many messages, and how far apart?</h2>\n<p>There's no magic number, but there is common sense. For a new lead, the first message is worth more the faster it arrives, while interest is still warm. After that, the intervals can grow: a few hours, then days.</p>\n<p>For reactivation, the pace is slower. Someone who has been inactive for months doesn't need three messages in the same week.</p>\n<p>A practical rule: write out the whole cadence in a spreadsheet before automating, with the day, time, goal and copy for each send. If you can't explain why message 4 exists, it probably shouldn't.</p>\n\n<h2>3. How do you write an SMS people reply to?</h2>\n<ul>\n<li><strong>Say who's texting</strong> right at the start. An unidentified SMS looks like a scam.</li>\n<li><strong>One idea per message</strong>, with a clear next step: reply, book, click.</li>\n<li><strong>A conversational tone</strong>, the way a salesperson would talk, not like an ad.</li>\n<li><strong>Personalize with what you know</strong>: the name, the product the person looked at, the visit date.</li>\n<li><strong>Links only when they make sense</strong>, ideally to a page built for that context.</li>\n</ul>\n\n<h2>4. How do you handle consent, timing and opt-out?</h2>\n<p>SMS is a personal channel. Send only to people who authorized contact and follow the rules of each country (in Brazil, the LGPD; in the United States, the consent rules for text messages). Avoid rest hours and weekends unless the context calls for it.</p>\n<p>Offer a simple way out, like replying \"STOP,\" and honor the request immediately. A smaller, interested list is worth more than a big one that only generates complaints.</p>\n\n<h2>5. When should the cadence stop?</h2>\n<p>This is the point most flows forget. The automation should stop when:</p>\n<ul>\n<li>the person replies (from then on, it's a human conversation);</li>\n<li>they book or buy;</li>\n<li>they ask not to receive more messages.</li>\n</ul>\n<p>Nothing burns a brand faster than texting \"Still interested?\" to someone who closed the deal yesterday.</p>\n\n<h2>6. Why does SMS need to talk to the CRM?</h2>\n<p>A cadence works better when it's connected to the CRM. Salespeople need to see what was already sent, what the person replied and what stage they're in. That way, the SMS doesn't run over a phone call, and the call doesn't repeat what the message already said.</p>\n<p>The CRM is also where you measure what matters: reply rate per message, how many leads moved forward a stage and how many opted out. If a message drives a lot of opt-outs, rewrite it or cut it.</p>\n<blockquote>A good SMS feels like a helpful reminder from someone you know. A bad one feels like spam. The difference is in the trigger, the copy and knowing when to stop.</blockquote>\n\n<h2>Quick checklist</h2>\n<ol>\n<li>One flow per trigger: new lead, cold lead, inactive, reminder.</li>\n<li>The cadence written in a spreadsheet before automating.</li>\n<li>Short, identified messages with one next step.</li>\n<li>Only to people who opted in, at a reasonable time and with an easy way out.</li>\n<li>Automatic stop when the person replies, buys or opts out.</li>\n<li>CRM integration and tracking of replies.</li>\n</ol>",
+  "faq": [
+    {
+      "q": "Does SMS still work when WhatsApp is so popular?",
+      "a": "It depends on the audience and the country. In markets where SMS is the default channel, like the United States, it's essential. In Brazil, it usually works best for reminders and quick notices, often alongside WhatsApp."
+    },
+    {
+      "q": "How many texts can I send a lead?",
+      "a": "There's no ideal number. The right approach is to have a reason for each message, increase the interval over time and stop as soon as the person replies, buys or opts out."
+    },
+    {
+      "q": "Do I need permission to send marketing texts?",
+      "a": "Yes. Send only to people who consented to be contacted and follow the country's data protection rules, always offering a simple way to cancel."
+    },
+    {
+      "q": "Which tool should I use to automate SMS?",
+      "a": "Ideally one integrated with the CRM you already use, so the message history sits alongside the rest of the relationship with the lead."
+    }
+  ]
+}

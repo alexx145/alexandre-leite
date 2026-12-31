@@ -1,0 +1,38 @@
+{
+  "slug": "comparison-and-alternatives-pages-seo-saas",
+  "pt": "paginas-de-comparacao-e-alternativas-seo-saas",
+  "title": "Comparison and Alternatives Pages: The SEO Content Closest to the Purchase",
+  "seo_title": "Comparison and Alternatives Pages: SEO Close to the Purchase",
+  "description": "People searching \"X vs Y\" or \"X alternatives\" are close to deciding. Here is how to build honest comparison pages that rank and help close deals.",
+  "date": "2026-10-23",
+  "category": "SEO e IA",
+  "keywords": [
+    "comparison pages",
+    "alternatives pages",
+    "SaaS SEO",
+    "B2B SEO",
+    "bottom-of-funnel content",
+    "X vs Y",
+    "GEO"
+  ],
+  "quick_answer": "Comparison and alternatives pages serve searches like \"X vs Y\" and \"X alternatives,\" made by people already choosing a vendor. To work, they need an honest comparison, a clear table by criterion, a note on who each option is for and a visible update date.",
+  "body_html": "<p>Someone searching \"best CRM tool\" is still exploring. Someone searching \"tool A vs tool B\" or \"tool A alternatives\" already has a short list and is deciding. Even with lower volume, those searches usually bring visitors much closer to buying.</p>\n<p>In this article, I show how to structure this type of page without falling into ad copy no one takes seriously.</p>\n\n<h2>What are comparison and alternatives pages?</h2>\n<p><strong>They're pages that answer searches where the buyer compares options by name.</strong> There are two main formats:</p>\n<ul>\n<li><strong>Direct comparison (X vs Y):</strong> your solution side by side with a specific competitor.</li>\n<li><strong>Alternatives (X alternatives):</strong> a list of options for people who use or are evaluating a competitor and want to switch.</li>\n</ul>\n\n<h2>Why do they work for SEO and AI?</h2>\n<p><strong>They answer a specific question from someone close to deciding, in a format that's easy to cite.</strong> When AI tools get questions like \"what's the difference between A and B,\" they tend to look for pages that compare by criterion, with objective, current information.</p>\n<p>There's also a direct sales effect. Salespeople can use the same page in follow-ups when a prospect says they're evaluating a competitor.</p>\n\n<h2>How do you structure a good comparison page?</h2>\n<h3>1. A short answer at the start</h3>\n<p>Say in two or three sentences who each option works best for. People arriving from search want the conclusion first and the detail after.</p>\n<h3>2. A table by criterion</h3>\n<p>Compare the points buyers actually evaluate: price or billing model, implementation, integrations, support and limits. Use public, verifiable information about the competitor.</p>\n<table>\n<thead><tr><th>Criterion</th><th>Your solution</th><th>Competitor</th></tr></thead>\n<tbody>\n<tr><td>Billing model</td><td>Monthly per user</td><td>Annual per package</td></tr>\n<tr><td>Implementation</td><td>Self-serve</td><td>With consulting</td></tr>\n<tr><td>WhatsApp integration</td><td>Native</td><td>Through a partner</td></tr>\n</tbody>\n</table>\n<p>The table above is just a template. The real content needs to come from your offer and from the competitor's public sources.</p>\n<h3>3. Who each option is for</h3>\n<p>Admitting where the competitor is better builds trust in the rest of the page. A comparison where you win at everything looks like an ad.</p>\n<h3>4. Update date and sources</h3>\n<p>Prices and features change. Show when the page was last reviewed and where the competitor information came from.</p>\n\n<h2>Which metrics should you track on these pages?</h2>\n<p><strong>Visits are the least important indicator here.</strong> Since search volume is lower, what counts is how much the page helps close deals.</p>\n<ul>\n<li><strong>Assisted conversions:</strong> how many contacts went through the page before asking for a demo or a quote.</li>\n<li><strong>Use by the sales team:</strong> how often the link was sent during negotiations.</li>\n<li><strong>Position for the exact search:</strong> track queries with the competitor's name in Search Console.</li>\n<li><strong>Citations in AI answers:</strong> periodically test comparison questions in the main tools and note which sources show up.</li>\n</ul>\n\n<h2>What should you be careful about?</h2>\n<ul>\n<li><strong>Don't invent or exaggerate.</strong> Wrong information about a competitor creates distrust and can create legal trouble.</li>\n<li><strong>Don't copy the same text and swap the name.</strong> Each comparison needs its own criteria and conclusions.</li>\n<li><strong>Review it with the people who sell.</strong> The sales team knows which objections come up when a prospect mentions that competitor.</li>\n</ul>\n\n<h2>Where do you start in practice?</h2>\n<p>Ask the sales team which competitors come up most often in deals and start with them. One page per relevant competitor, reviewed every quarter, usually pays off more than dozens of top-of-funnel articles. Working on SEO and content at a B2B SaaS company, where the site's organic positioning improved 30%, is where I learned to prioritize the content that sits close to the decision.</p>",
+  "faq": [
+    {
+      "q": "Can I mention a competitor's name on my page?",
+      "a": "In general, yes, as long as the comparison is true, based on public information and doesn't disparage the brand. When in doubt, check with the company's legal team."
+    },
+    {
+      "q": "What's the difference between a comparison page and an alternatives page?",
+      "a": "A comparison page puts two options side by side, like \"A vs B.\" An alternatives page lists several options for people who want to switch from a specific vendor."
+    },
+    {
+      "q": "Do comparison pages help you show up in AI answers?",
+      "a": "They can, because they answer a specific question with clear criteria and current information, a format often used in answers. There's no guarantee of a citation."
+    },
+    {
+      "q": "How often should you update a comparison page?",
+      "a": "Review it at least every quarter, or whenever either side changes pricing or a major feature, and show the date of the last review on the page."
+    }
+  ]
+}

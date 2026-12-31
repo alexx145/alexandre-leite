@@ -1,0 +1,34 @@
+{
+  "slug": "e-e-a-t-experience-in-content",
+  "pt": "e-e-a-t-experiencia-no-conteudo",
+  "title": "E-E-A-T in Practice: How to Show Real Experience in Your Content",
+  "seo_title": "E-E-A-T in Practice: Show Real Experience in Your Content",
+  "description": "What E-E-A-T is, how to show real experience in your articles and what builds trust in your content, on Google and in AI answers.",
+  "date": "2026-11-25",
+  "category": "SEO e IA",
+  "keywords": [
+    "E-E-A-T",
+    "experience in content",
+    "SEO and AI"
+  ],
+  "quick_answer": "E-E-A-T stands for experience, expertise, authoritativeness and trustworthiness. It isn’t a standalone ranking factor, but it sums up what Google looks for in helpful content. In practice, show real cases and the process you followed, name the author, cite sources, keep dates current and check every data point before publishing.",
+  "body_html": "<p>With AI writing text at scale, generic content got cheap. What became rare is content that shows a real person did, tested and learned from something. That's what Google describes as E-E-A-T: experience, expertise, authoritativeness and trustworthiness.</p>\n<p>The concept comes from the guidelines Google uses to train its quality raters. It isn't a standalone ranking factor with a score or a switch to turn on. But it sums up well what Google says it looks for: helpful, reliable content made for people. And it's the same kind of signal that helps a page get cited in AI answers.</p>\n\n<h2>What does each letter in E-E-A-T mean?</h2>\n<ul>\n<li><strong>Experience:</strong> did the writer live it? Use the product, apply the method, make the mistake?</li>\n<li><strong>Expertise:</strong> does the person have the knowledge to cover the topic in depth?</li>\n<li><strong>Authoritativeness:</strong> do other sources recognize the writer or the company as a reference on the subject?</li>\n<li><strong>Trustworthiness:</strong> is the information correct, sourced, up to date and clear about who's behind it? For Google, this is the most important part.</li>\n</ul>\n\n<h2>How do you show real experience in the text?</h2>\n<p>Experience isn't claimed, it's shown. Some practical ways:</p>\n<ul>\n<li><strong>Tell the case:</strong> what you did, in what context and what happened. \"When we rebuilt the landing pages, lead-to-sale conversion went up\" is worth more than \"landing pages are important.\"</li>\n<li><strong>Show the process:</strong> a step-by-step with the details only someone who did it knows, including what didn't work.</li>\n<li><strong>Use your own material:</strong> screenshots, spreadsheets, examples and real numbers (with the client's permission when needed).</li>\n<li><strong>Give a reasoned opinion:</strong> when you recommend one thing over another, explain why.</li>\n</ul>\n<p>In journalism, the rule is similar: a good story has a person, a fact and a source. Text that only repeats definitions looks like all the others, and that's exactly the kind of content AI can generate on its own.</p>\n\n<h2>How do you make clear who's behind the content?</h2>\n<ul>\n<li><strong>A named author:</strong> name, photo and a short summary of their experience on every article.</li>\n<li><strong>An author or \"About\" page:</strong> with background, education and links to professional profiles.</li>\n<li><strong>Structured data:</strong> Article markup with author and dates, and Person or Organization linked to official profiles.</li>\n<li><strong>Visible dates:</strong> publication and update dates that match what's in the markup.</li>\n</ul>\n\n<h2>What makes a page more trustworthy?</h2>\n<ol>\n<li><strong>Fact-checking before publishing:</strong> check numbers, names and dates against the original source.</li>\n<li><strong>Cited sources:</strong> a link to a study, official documentation or public data when you make a claim.</li>\n<li><strong>Updates:</strong> review old pages and correct what changed.</li>\n<li><strong>Transparency:</strong> easy-to-find contact info, an identified company and a clear policy when there are sales or data collection.</li>\n<li><strong>No exaggeration:</strong> an oversized promise breaks the reader's trust before it breaks Google's.</li>\n</ol>\n\n<h2>Does E-E-A-T help you get cited by AI?</h2>\n<p>There's no guarantee, but the signals are the same. AI assistants tend to cite clear pages with direct answers, verifiable information and a recognizable author or brand. Content with real experience also brings something the model can't find in a thousand identical texts: a case, original data, an opinion with an argument.</p>\n\n<h2>Where should you start?</h2>\n<ul>\n<li>Pick the 5 articles that bring the most visits or leads.</li>\n<li>Add an author, an update date and a real example to each one.</li>\n<li>Review data and sources.</li>\n<li>Create or improve the \"About\" page and the author page.</li>\n<li>Repeat the process on upcoming articles, right when you write them.</li>\n</ul>\n<p>Content with experience takes a little longer to write. In return, it's the kind of page readers trust, Google values and AI has a reason to cite.</p>",
+  "faq": [
+    {
+      "q": "Is E-E-A-T a Google ranking factor?",
+      "a": "Not as a standalone score. It's a concept from Google's quality rater guidelines that sums up what the search engine looks for: helpful, reliable content made for people."
+    },
+    {
+      "q": "What's the difference between experience and expertise?",
+      "a": "Experience is having lived something in practice, like using a product or applying a method. Expertise is having deep knowledge of the topic. Ideally, content shows both."
+    },
+    {
+      "q": "Can AI-written content have E-E-A-T?",
+      "a": "Yes, if AI is a support tool. What gives the text experience are the cases, data and opinions of the person who did the work, plus human review and fact-checking."
+    },
+    {
+      "q": "Do I need an author page on my blog?",
+      "a": "It's recommended. It shows who's behind the content, the person's background and professional profiles, which builds reader trust and helps machines understand authorship."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "how-to-fact-check-before-publishing",
+  "pt": "como-checar-dados-antes-de-publicar",
+  "title": "How to Fact-Check Data Before Publishing Content: A 5-Point Checklist",
+  "seo_title": "How to Fact-Check Before Publishing: A 5-Point Checklist",
+  "description": "A number without a source costs you trust with readers, search engines and AI. Here is the 5-point checklist I bring from journalism to brand content.",
+  "date": "2026-10-09",
+  "category": "Jornalismo",
+  "keywords": [
+    "fact-checking",
+    "data verification",
+    "primary source",
+    "content marketing",
+    "journalism",
+    "E-E-A-T"
+  ],
+  "quick_answer": "Before publishing a data point, check five things: the primary source, the date, the research method, the baseline for comparison and, if any of these is missing, write it without the number. Every data point needs to answer who measured it, when and how. A link to the original research in the text shows readers the claim was checked.",
+  "body_html": "<p>With AI, producing text got easy. Checking what the text claims still takes work, and that's where content wins or loses the reader's trust.</p>\n<p>I learned this in journalism and use the same rule in content marketing. In this article, I show the checklist I apply before any number goes live.</p>\n\n<h2>Why does a number without a source hurt your content?</h2>\n<p><strong>A number without a source can't be checked, and readers who notice start doubting the rest of the text.</strong> A \"studies show\" without a link compromises the whole article, even if every other piece of information is correct.</p>\n<p>The effect goes beyond the reader. Search engines evaluate a page's trust signals, and AI assistants need to choose which passages to cite. Between two pages that say the same thing, the one that shows where the data came from has a better chance of being used. I wrote about this in <a href=\"como-ser-citado-por-ia-aeo.html\">how to get your page cited by AI</a>.</p>\n\n<h2>What are the 5 points on the checklist?</h2>\n<p>It's the routine of any newsroom, adapted for brand content. It takes a few minutes per data point.</p>\n<h3>1. Primary source</h3>\n<p>Go to the original research, not to the post that cited it. Data often circulates across many sites with the number rounded, the year changed or the meaning altered. If you can't find the origin, don't use it.</p>\n<h3>2. Date</h3>\n<p>Check when the data was collected, which isn't always the year the report was published. Old data presented as current is an error, even if the number is right.</p>\n<h3>3. Method</h3>\n<p>See who was surveyed, how many people and in which country. A survey of a single foreign company's customers doesn't describe your market. If the method isn't available, treat the data with suspicion.</p>\n<h3>4. Context</h3>\n<p>A percentage with no baseline says nothing. \"Grew 40%\" compared with what, over what period? Give readers the starting point so they understand the real size of the change.</p>\n<h3>5. When in doubt, no number</h3>\n<p>If any of the four previous points fails, write the sentence without the statistic. An honest, well-explained statement is worth more than a fragile number.</p>\n\n<h2>How do you cite the source in the text?</h2>\n<p><strong>Say who measured it, when and with whom, and put the link in the sentence itself.</strong> The difference shows when you compare both ways of writing.</p>\n<table>\n<thead><tr><th>Element</th><th>Without checking</th><th>With checking</th></tr></thead>\n<tbody>\n<tr><td>Origin</td><td>\"Studies show that...\"</td><td>\"According to the [name] survey by [institution]...\"</td></tr>\n<tr><td>Date</td><td>Not given</td><td>Year the data was collected</td></tr>\n<tr><td>Sample</td><td>Not given</td><td>Who responded and how many people</td></tr>\n<tr><td>Link</td><td>None, or to a post repeating the data</td><td>To the original report</td></tr>\n<tr><td>Comparison</td><td>A loose percentage</td><td>A percentage with period and baseline</td></tr>\n</tbody>\n</table>\n<p>The same applies to the company's own data. If the number is internal, say so and explain how it was measured.</p>\n\n<h2>Can AI do the fact-checking for me?</h2>\n<p><strong>AI helps find and organize sources, but the final check needs to be done by a person.</strong> AI tools can present numbers and references that look real and don't exist. So every data point in an AI-generated draft should be treated as unverified until someone opens the original source.</p>\n<p>A division of labor that works:</p>\n<ol>\n<li>AI suggests the structure and the draft.</li>\n<li>You mark every claim that depends on external data.</li>\n<li>For each one, you open the primary source and run it through the five points.</li>\n<li>Whatever doesn't pass comes out of the text or gets rewritten without the number.</li>\n</ol>\n\n<h2>What does this routine change in the results?</h2>\n<p>In a newsroom, no number goes live without someone checking its origin. When the data comes from a government agency, for example, it's checked directly in the official record, not in another outlet's story. It's the same discipline I bring to marketing.</p>\n<p>When I worked on content and SEO for a restaurant management SaaS, organic positioning grew 30%. What I took from that work is that content that ranks well is content you can trust, and trust is built one claim at a time. The details are in the <a href=\"../#resultados\">results section of my portfolio</a>.</p>\n<blockquote>The short version: primary source, date, method, context and, when in doubt, no number. The draft can come from AI. Fact-checking is still people's work.</blockquote>",
+  "faq": [
+    {
+      "q": "What is a primary source?",
+      "a": "It's the document where the data was originally published: the research report, the official database or the study. A post or news story that cites the data is a secondary source and may have changed the number or the context."
+    },
+    {
+      "q": "Can I use a data point I only found on another blog?",
+      "a": "Ideally, no. Look for the original research the blog cited. If it doesn't exist or isn't accessible, write the idea without the number."
+    },
+    {
+      "q": "Can old data still be used?",
+      "a": "Yes, as long as you state the year it was collected and there's no more recent data from the same source. The mistake is presenting old data as if it were current."
+    },
+    {
+      "q": "How should you cite the company's internal data?",
+      "a": "Say clearly that the number is internal and explain how it was measured, over what period and against what baseline. That lets readers evaluate the data even without access to the system."
+    },
+    {
+      "q": "Does fact-checking help SEO?",
+      "a": "Indirectly, yes. Clear sources, a named author and current dates are trust signals for readers and search engines, and they make passages easier for AI assistants to cite."
+    }
+  ]
+}

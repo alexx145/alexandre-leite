@@ -1,0 +1,37 @@
+{
+  "slug": "google-business-profile-local-seo",
+  "pt": "perfil-da-empresa-no-google-seo-local",
+  "title": "Google Business Profile: A Local SEO Checklist to Show Up on the Map",
+  "seo_title": "Google Business Profile: Local SEO Checklist for the Map",
+  "description": "What to review in your Google Business Profile to show up on the map and in local search: category, services, photos, reviews, website and consistent data.",
+  "date": "2026-11-13",
+  "category": "SEO e IA",
+  "keywords": [
+    "Google Business Profile",
+    "local SEO",
+    "Google Maps",
+    "Google reviews",
+    "local search",
+    "small businesses"
+  ],
+  "quick_answer": "To show up better in local search, your Google Business Profile needs to be complete and consistent: the right primary category, services described in your customers’ words, up-to-date hours, real photos, answered reviews and a website with the same name, address and phone. Google says local results consider relevance, distance and prominence.",
+  "body_html": "<p>For many local businesses, the first contact with a customer doesn't happen on the website. It happens on the map. Someone searches \"pilates near me\" or \"employment lawyer in Phoenix,\" sees three businesses at the top, compares the stars and calls one of them.</p>\n<p>The businesses that show up there almost always have a well-kept Google Business Profile. Below is the checklist I use to review a profile, from the basics to what usually gets forgotten.</p>\n\n<h2>How does Google decide who shows up in local search?</h2>\n<p>According to Google's own help pages, local ranking considers three factors: <strong>relevance</strong> (how well the profile matches what the person searched), <strong>distance</strong> (how close the business is to the searcher or to the location searched) and <strong>prominence</strong> (how well known the business is, which includes reviews, links and presence on the web).</p>\n<p>You don't control distance. You do control relevance and prominence. That's what the checklist focuses on.</p>\n\n<h2>1. Is the primary category right?</h2>\n<p>It's one of the choices that weighs most on relevance. The primary category should describe the core business, not everything it does. A studio that offers pilates and physical therapy picks the primary one based on what it sells most and uses secondary categories for the rest.</p>\n<p>A simple way to check: search your main service in your city and see which categories the top results use.</p>\n\n<h2>2. Are services described in the customer's words?</h2>\n<p>Fill in the service list and the business description with the terms customers search for, not internal jargon. \"Pilates for back pain\" says more than \"integrative method.\"</p>\n<p>Don't overdo it: stuffing the description with repeated keywords doesn't help and makes the text read oddly.</p>\n\n<h2>3. Are your name, address and phone the same everywhere?</h2>\n<p>The business name, address and phone number need to match across the profile, the website, social media and directories. Mismatches (an old phone number here, another address there) confuse Google and customers.</p>\n<ul>\n<li>Use the business's real name, without adding keywords or a city that aren't part of it.</li>\n<li>Keep hours up to date, including holidays.</li>\n<li>If you serve customers at their location, set a service area instead of showing an address customers shouldn't visit.</li>\n</ul>\n\n<h2>4. Do the photos show the real place?</h2>\n<p>Real photos of the storefront, the space, the team and the service help customers decide and find the location. Stock images don't help. It's worth adding new photos from time to time, especially when something changes.</p>\n\n<h2>5. Do reviews get a response?</h2>\n<p>Reviews count toward prominence and weigh heavily for people comparing options. Two practices make a difference:</p>\n<ul>\n<li><strong>Ask for a review at the right moment</strong>: right after a service that went well, with the direct link to the profile.</li>\n<li><strong>Respond to all of them</strong>, including negative ones, politely and without arguing. The person reading the reply is the next customer.</li>\n</ul>\n<p>Never buy reviews or offer discounts in exchange for ratings. Besides breaking Google's rules, fake reviews can be removed and hurt the profile.</p>\n\n<h2>6. Does the profile link to a page that confirms everything?</h2>\n<p>The website link should go to a page that repeats the profile's data (name, address, phone, services and service area) and has a clear next step, like WhatsApp or booking. If the business has more than one location, each one deserves its own page.</p>\n<p>Marking up that page with LocalBusiness structured data helps machines connect the site to the profile.</p>\n\n<h2>7. Is the profile still alive?</h2>\n<p>An abandoned profile looks like a closed business. Update hours, answer messages, post news and offers when you have them, and check that no one has suggested wrong edits to your data.</p>\n<blockquote>A Business Profile isn't a one-time sign-up. It's a storefront that needs upkeep, just like the shop's front window.</blockquote>\n\n<h2>What about AI answers?</h2>\n<p>When someone asks an AI tool to recommend a service in their city, the answer tends to rely on public, consistent information: a complete profile, a website with clear data and real reviews. The same work that improves your map presence helps AI tools understand your business.</p>\n\n<h2>What's on the quick checklist?</h2>\n<ol>\n<li>Correct primary category and reviewed secondary ones.</li>\n<li>Services and description in the customer's words.</li>\n<li>Name, address, phone and hours the same everywhere.</li>\n<li>Real, up-to-date photos.</li>\n<li>A routine to ask for and respond to reviews.</li>\n<li>A link to a page that confirms the data, with a clear next step.</li>\n<li>A monthly profile review.</li>\n</ol>",
+  "faq": [
+    {
+      "q": "Does adding a keyword to the business name help?",
+      "a": "Don't do it. Google's guidelines ask for the business's real name, and adding search terms can get the profile suspended."
+    },
+    {
+      "q": "How many reviews do I need to show up on the map?",
+      "a": "There's no minimum number. Reviews count toward prominence, but relevance and distance also matter. A steady routine of real reviews is worth more than a one-time spike."
+    },
+    {
+      "q": "Can a business without a physical address have a Business Profile?",
+      "a": "Yes, if it serves customers in person in the area. In that case, set a service area and hide the address."
+    },
+    {
+      "q": "Do I need a website to have a Google Business Profile?",
+      "a": "It's not required, but it helps. A website with the same data as the profile and a clear page for each service or location reinforces relevance and gives customers a next step."
+    }
+  ]
+}

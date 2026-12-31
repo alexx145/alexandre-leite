@@ -1,0 +1,46 @@
+{
+  "slug": "how-to-distribute-leads-among-salespeople-crm",
+  "pt": "como-distribuir-leads-entre-vendedores-no-crm",
+  "title": "How to Distribute Leads Among Salespeople in the CRM: Models, Rules and What to Track",
+  "seo_title": "How to Distribute Leads Among Salespeople in Your CRM",
+  "description": "Simple round robin, weighted or rule-based: how to choose the model, write exception rules and measure response time in lead distribution.",
+  "date": "2026-10-28",
+  "category": "CRM e automação",
+  "keywords": [
+    "how to distribute leads among salespeople",
+    "lead distribution in CRM",
+    "lead rotation",
+    "lead round robin",
+    "lead response time",
+    "CRM",
+    "sales follow-up"
+  ],
+  "quick_answer": "To distribute leads among salespeople, do it in the CRM, not in the ad campaigns or in messaging groups. Choose between simple round robin, weighted round robin or rule-based routing, like language or region. Write down the exceptions and a first-contact deadline that sends the lead back to the queue, and track response time and conversion by salesperson.",
+  "body_html": "<p>When a lead comes in and no one knows whose it is, someone responds late or no one responds. When two salespeople think the lead is theirs, the customer gets two different messages. Both problems have the same root: the distribution rule isn't clear, or it's in the wrong place.</p>\n<p>Below is how I organize lead distribution in the CRM, from the rotation criteria to tracking.</p>\n\n<h2>Why should lead distribution live in the CRM?</h2>\n<p><strong>Because the CRM is the only place that sees every lead, every salesperson and every contact's history at once.</strong> When the split happens in the campaign structure, in someone's inbox or in a messaging group, each channel follows its own rule and no one has the full picture.</p>\n<p>At a vehicle dealership in the U.S. where I worked, each salesperson had their own ad campaign, and leads were split there. We changed the logic: campaigns started being organized by what changes the message for the customer, and distribution among salespeople moved into the CRM. I wrote about the media side in <a href=\"estrutura-de-campanhas-meta-ads.html\">Meta Ads campaign structure</a>.</p>\n\n<h2>What are the most common distribution models?</h2>\n<p><strong>The three most used are simple round robin, weighted round robin and rule-based routing.</strong> The choice depends on lead volume, team size and how much leads differ from each other.</p>\n<table>\n<thead><tr><th>Model</th><th>How it works</th><th>When to use it</th><th>Watch out for</th></tr></thead>\n<tbody>\n<tr><td>Simple round robin</td><td>Each lead goes to the next salesperson in line</td><td>Small team, similar leads</td><td>Skipping people who are off or busy with a customer</td></tr>\n<tr><td>Weighted round robin</td><td>People who convert more or work more hours get a bigger share</td><td>Teams with different workloads or levels</td><td>Reviewing the weights with data, not impressions</td></tr>\n<tr><td>Rule-based</td><td>Language, region, product or customer size decide the owner</td><td>Leads that require specific knowledge</td><td>Having a fallback rule for leads that don't fit</td></tr>\n</tbody>\n</table>\n<p>In practice, many teams combine the last two: first the rule (for example, the customer's language), then round robin within the group that handles that rule.</p>\n\n<h2>How do you set the rule without creating conflict on the team?</h2>\n<p><strong>Write the rule before configuring it and agree with the team on what happens in each exception.</strong> Setting it up in the CRM is the easy part. What causes friction is the case no one anticipated.</p>\n<ol>\n<li><strong>Define what a new lead is.</strong> Does a contact already in the database go back to the salesperson who handled them, or into the rotation? Decide and write it down.</li>\n<li><strong>Agree on hours.</strong> Who gets a lead that comes in at night or on the weekend? The next day's queue, an on-call person or an automated assistant that qualifies and books.</li>\n<li><strong>Set a first-contact deadline.</strong> If the owner doesn't reach the lead within the agreed time, the lead goes back to the queue.</li>\n<li><strong>Handle absences.</strong> Vacation, days off and sick leave need to take the salesperson out of the rotation automatically, not depend on someone remembering.</li>\n<li><strong>Make clear who can transfer leads.</strong> Transfers without a record make the history disappear.</li>\n</ol>\n\n<h2>What should you track once distribution is live?</h2>\n<p><strong>Time to first contact, contact rate and conversion by salesperson and by source.</strong> These three numbers show whether the rule is working or whether leads are going cold in the queue.</p>\n<ul>\n<li><strong>Time to first contact:</strong> the gap between the lead entering the CRM and the first logged attempt. It's the indicator that exposes bottlenecks the most.</li>\n<li><strong>Contact rate:</strong> how many leads were actually reached, not just received.</li>\n<li><strong>Conversion by salesperson and by source:</strong> helps separate a channel problem from a follow-up problem.</li>\n</ul>\n<p>I tracked these numbers in a weekly dashboard built with SQL and Power BI, together with each channel's cost per lead. Seeing both ends together keeps you from blaming media for a lead that went cold in the queue, or blaming the salesperson for a lead that never fit. I showed how to set up a fair comparison in <a href=\"como-medir-campanha-de-crm-grupo-de-controle.html\">how to measure whether a CRM campaign worked</a>.</p>\n\n<h2>Does good distribution fix conversion on its own?</h2>\n<p><strong>No. Distribution makes sure the lead reaches the right person fast; what happens next depends on follow-up and on the page that generated the contact.</strong> At the same dealership, lead-to-sale conversion rose 20% when we rebuilt the landing pages and standardized the salespeople's follow-up sequence. Organized distribution was the foundation for that work, not the whole work.</p>\n<p>A standard follow-up sequence usually has a few touchpoints, across different channels, with a clear next step in each one. It also makes follow-up comparable across salespeople, which makes the dashboard numbers more reliable.</p>\n\n<blockquote><strong>The short version:</strong> put distribution in the CRM, choose the model by lead type, write the exceptions before configuring, set a first-contact deadline with automatic return to the queue and track response time, contact rate and conversion by salesperson and by source.</blockquote>\n\n<p>To see other CRM and automation projects I've worked on, they're in my <a href=\"../#experiencia\">portfolio</a>.</p>",
+  "faq": [
+    {
+      "q": "What is lead rotation?",
+      "a": "It's automatic distribution where each new lead goes to the next salesperson in a queue. It works well for small teams with similar leads."
+    },
+    {
+      "q": "Which lead distribution model should you choose?",
+      "a": "Simple round robin for small teams and similar leads, weighted round robin when salespeople have different workloads or levels and rule-based routing when the lead requires specific knowledge, like language or product."
+    },
+    {
+      "q": "What do you do with a lead that comes in after hours?",
+      "a": "Agree in advance: it can go into the next day's queue, to an on-call person or through an automated assistant that qualifies and books. What matters is that the rule exists and is written down."
+    },
+    {
+      "q": "How do you keep a lead from going cold with one salesperson?",
+      "a": "Set a first-contact deadline. If the owner doesn't log an attempt within that time, the CRM sends the lead back to the queue automatically."
+    },
+    {
+      "q": "Which metrics should you track in lead distribution?",
+      "a": "Time to first contact, contact rate and conversion by salesperson and by source. Together, they show whether the problem is in the channel, the queue or the follow-up."
+    },
+    {
+      "q": "Why not split leads by ad campaign?",
+      "a": "Because budget and learning data get scattered across small campaigns, and each channel ends up following a different rule. In the CRM, there's one rule and the history stays complete."
+    }
+  ]
+}

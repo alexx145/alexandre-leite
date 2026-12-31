@@ -1,0 +1,39 @@
+{
+  "slug": "robots-txt-and-ai-bots",
+  "pt": "robots-txt-e-bots-de-ia",
+  "title": "Is Your Site Blocking AI? How to Check Your robots.txt and AI Crawlers",
+  "seo_title": "Is Your Site Blocking AI? Check robots.txt and AI Crawlers",
+  "description": "How to check whether your robots.txt and firewall block GPTBot, OAI-SearchBot, ClaudeBot and PerplexityBot, and what to allow to get cited by AI.",
+  "date": "2026-12-17",
+  "category": "SEO e IA",
+  "keywords": [
+    "robots.txt",
+    "AI bots",
+    "GPTBot",
+    "OAI-SearchBot",
+    "PerplexityBot",
+    "ClaudeBot",
+    "AEO",
+    "GEO"
+  ],
+  "quick_answer": "To know if your site blocks AI, open yoursite.com/robots.txt and look for Disallow rules for crawlers like GPTBot, OAI-SearchBot, ClaudeBot and PerplexityBot. Then confirm with IT that the firewall or bot protection doesn’t block them. Without access to the site, AI can’t read or cite your content.",
+  "body_html": "<p>A company can do everything right with content and still not show up in ChatGPT, Perplexity or Claude answers. Sometimes the reason is simple and hidden: the site is telling AI crawlers to stay out. That can happen because of a forgotten line in robots.txt or a server security setting no one in marketing knows about.</p>\n<p>Before investing in more content to get cited by AI, it's worth a ten-minute check to make sure these crawlers can read your pages.</p>\n\n<h2>How do AI tools read your site?</h2>\n<p>AI tools use robots, called crawlers or bots, to visit pages. Each company has its own, and they have different jobs. Some collect content to train models. Others build the index used for search inside the tool. And some visit the site at the moment a user asks the AI to read a link.</p>\n<p>In practice, that means blocking a crawler doesn't always have the same effect. Blocking a company's training crawler isn't the same as disappearing from its search. So the first step is knowing which crawlers exist and what each one does.</p>\n\n<h2>What are the main AI crawlers?</h2>\n<p>The names below are the most common in robots.txt files today. Companies change and add crawlers often, so always check each one's official documentation.</p>\n<ul>\n<li><strong>OpenAI:</strong> GPTBot (training), OAI-SearchBot (ChatGPT search) and ChatGPT-User (when a user asks it to read a page).</li>\n<li><strong>Anthropic:</strong> ClaudeBot (training), Claude-SearchBot (search) and Claude-User (user requests).</li>\n<li><strong>Perplexity:</strong> PerplexityBot (search index) and Perplexity-User (user requests).</li>\n<li><strong>Google:</strong> Googlebot is still the search crawler, including for AI summaries. Google-Extended is a separate control that says whether content can be used to train and improve Gemini models.</li>\n<li><strong>Microsoft:</strong> Bingbot powers Bing search, which Copilot also uses.</li>\n</ul>\n\n<h2>How do you check your robots.txt in 5 minutes?</h2>\n<p>robots.txt is a text file at the root of the domain that tells crawlers what they can and can't access. To see yours, just open yoursite.com/robots.txt in the browser.</p>\n<ol>\n<li><strong>Look for site-wide blocks.</strong> A \"User-agent: *\" followed by \"Disallow: /\" blocks every crawler that respects the file, including Google. It's often left over from when the site was under construction.</li>\n<li><strong>Look for AI crawler names.</strong> If you see, for example, \"User-agent: OAI-SearchBot\" with \"Disallow: /\", the site is asking ChatGPT search not to read any page.</li>\n<li><strong>Check whether the block was a decision.</strong> Some companies block training crawlers on purpose and allow search crawlers. That's a legitimate choice. The problem is when no one knows why the rule is there.</li>\n<li><strong>Check the important pages.</strong> Sometimes the block isn't site-wide but on folders like /blog/ or /products/, exactly the ones you want to show up.</li>\n</ol>\n<p>A common setup for companies that want to be cited is to allow search and user-request crawlers and decide separately on training crawlers. That decision involves marketing, legal and IT, and doesn't have to be made alone.</p>\n\n<h2>What about the block that doesn't show up in robots.txt?</h2>\n<p>robots.txt can be perfect and crawlers still can't get in. Firewalls and bot protection services, like those from CDNs, can stop AI crawlers before they reach the site. Some of these services now offer AI crawler blocking as a default option or with one click.</p>\n<p>To find out, talk to whoever manages the infrastructure and ask three things:</p>\n<ul>\n<li>Is there any firewall or bot protection rule that blocks AI crawlers?</li>\n<li>Do the server logs show visits from crawlers like OAI-SearchBot, PerplexityBot or ClaudeBot? Do they get the page or an error?</li>\n<li>Does any important page depend on JavaScript to show its text? Many crawlers only read the HTML that arrives first.</li>\n</ul>\n\n<h2>After allowing access, how do you know it worked?</h2>\n<p>Allowing access doesn't guarantee citations, but it's the condition for them to happen. To track it, use three signals:</p>\n<ul>\n<li><strong>Server logs:</strong> show whether crawlers started visiting the pages and whether they get the content.</li>\n<li><strong>Traffic from AI:</strong> in GA4, you can separate visits that come from ChatGPT, Perplexity and other tools. I explained the step-by-step in <a href=\"trafego-de-ia-no-ga4-chatgpt-perplexity.html\">how to measure AI traffic in GA4</a>.</li>\n<li><strong>Manual tests:</strong> ask AI tools about topics where you have content and see whether your site shows up among the sources.</li>\n</ul>\n<p>With access secured, the work goes back to content: answering directly, using structured data and showing real experience. If you want to keep going down that path, see <a href=\"como-ser-citado-por-ia-aeo.html\">how to get cited by AI</a> and <a href=\"dados-estruturados-schema-seo-e-ia.html\">structured data for SEO and AI</a>.</p>\n\n<h2>What's on the quick checklist?</h2>\n<ul>\n<li>I opened robots.txt and there's no forgotten site-wide block.</li>\n<li>I know which AI crawlers are allowed and which are blocked, and why.</li>\n<li>The site's most important folders are allowed.</li>\n<li>I confirmed with IT that the firewall doesn't block AI search crawlers.</li>\n<li>The main text of each page is in the HTML, not dependent on JavaScript alone.</li>\n<li>I track the logs and AI traffic in GA4.</li>\n</ul>",
+  "faq": [
+    {
+      "q": "Does blocking GPTBot remove my site from ChatGPT?",
+      "a": "Not necessarily. GPTBot is used for training. ChatGPT search uses OAI-SearchBot. So you can block one and allow the other, depending on the company's decision."
+    },
+    {
+      "q": "Does Google-Extended affect my Google rankings?",
+      "a": "No. Google-Extended controls the use of content to train and improve Gemini models. Search, including AI summaries, still uses Googlebot."
+    },
+    {
+      "q": "Do all crawlers respect robots.txt?",
+      "a": "The big companies' crawlers say they do. But the file is a request, not a lock. To actually prevent access, the rule needs to be on the server or the firewall."
+    },
+    {
+      "q": "Do I need an llms.txt file?",
+      "a": "llms.txt is a proposal to point AI tools to a site's most important pages. It can help, but it doesn't replace a correct robots.txt or a site crawlers can access."
+    }
+  ]
+}
