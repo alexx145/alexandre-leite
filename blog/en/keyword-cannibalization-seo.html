@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyword Cannibalization: Find Pages Competing on Your Site</title>
+    <meta name="description" content="How to find pages on the same site competing for the same search in Search Console and decide whether to merge, redirect, differentiate or relink.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/canibalizacao-de-palavras-chave-seo.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/canibalizacao-de-palavras-chave-seo.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Keyword Cannibalization: Find Pages Competing on Your Site">
+    <meta property="og:description" content="How to find pages on the same site competing for the same search in Search Console and decide whether to merge, redirect, differentiate or relink.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html#article", "headline": "Keyword Cannibalization: How to Find Pages on Your Site Competing for the Same Search", "description": "How to find pages on the same site competing for the same search in Search Console and decide whether to merge, redirect, differentiate or relink.", "url": "https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html", "datePublished": "2026-11-11", "dateModified": "2026-11-11", "inLanguage": "en", "wordCount": 766, "articleSection": "SEO and AI", "keywords": "keyword cannibalization, Google Search Console, content consolidation, 301 redirect, search intent, on-page SEO", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/#blog", "name": "Alexandre Leite's blog", "url": "https://alexandreleite-mkt.vercel.app/blog/en/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Digital Marketing Professional and Journalist", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/en/"}, {"@type": "ListItem", "position": 3, "name": "Keyword Cannibalization: How to Find Pages on Your Site Competing for the Same Search", "item": "https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html#faq", "mainEntity": [{"@type": "Question", "name": "Is two pages showing up for the same search always cannibalization?", "acceptedAnswer": {"@type": "Answer", "text": "No. If each page serves a different intent and both stay stable, it can even be positive. It's cannibalization when they take turns and neither settles in."}}, {"@type": "Question", "name": "Can I use a canonical tag instead of redirecting?", "acceptedAnswer": {"@type": "Answer", "text": "A canonical is a suggestion to Google and makes sense when both pages need to keep existing for users. If one of them no longer needs to exist, a 301 redirect is clearer."}}, {"@type": "Question", "name": "How long does it take to see results after merging pages?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how often Google crawls the site. In general, track a few weeks, comparing the same period before and after for the main query."}}, {"@type": "Question", "name": "Do I need a paid tool to find cannibalization?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google Search Console and a site: search on Google handle most cases. Paid tools help on very large sites."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-en.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navigation">
+                <a href="../../index-en.html">Portfolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-en.html#contato" class="nav-cta">Contact</a><span class="lang-sw" aria-label="Language"><a href="../../blog/canibalizacao-de-palavras-chave-seo.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/keyword-cannibalization-seo.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../../blog/es/canibalizacion-de-palabras-clave-seo.html" hreflang="es" lang="es">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="You are here"><a href="../../index-en.html">Portfolio</a> › <a href="./">Blog</a> › <span>SEO and AI</span></nav>
+            <span class="tag c-blue">SEO and AI</span>
+            <h1>Keyword Cannibalization: How to Find Pages on Your Site Competing for the Same Search</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-en.html" rel="author">Alexandre Leite</a><span><time datetime="2026-11-11">November 11, 2026</time> · 4 min read</span></p>
+            </div>
+            <aside class="quick" aria-label="Quick answer">
+                <strong>Quick answer</strong>
+                <p>Cannibalization happens when two or more pages on the same site try to answer the same search and Google keeps switching between them. To find it, filter the query in Search Console and see whether several URLs get impressions. Then pick one main page: merge the content and redirect the other, or separate the intent of each and fix internal links.</p>
+            </aside>
+            <nav class="toc" aria-label="In this article">
+                <strong>In this article</strong>
+                <ol>
+                    <li><a href="#what-is-keyword-cannibalization">What is keyword cannibalization?</a></li>
+                    <li><a href="#how-do-you-find-out-if-it-s-happening">How do you find out if it&#x27;s happening?</a></li>
+                    <li><a href="#how-do-you-decide-what-to-do-with-each-page">How do you decide what to do with each page?</a></li>
+                    <li><a href="#how-do-you-merge-two-pages-without-losing-traffic">How do you merge two pages without losing traffic?</a></li>
+                    <li><a href="#where-do-internal-links-come-in">Where do internal links come in?</a></li>
+                    <li><a href="#does-cannibalization-affect-your-presence-in-ai-answers">Does cannibalization affect your presence in AI answers?</a></li>
+                    <li><a href="#how-do-you-keep-it-from-happening-again">How do you keep it from happening again?</a></li>
+                    <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>A common sign of cannibalization is a query that goes up and down for no apparent reason. One day a blog article shows up, the next a service page, then an old article on the same topic. Google doesn't know which page on your site is the best answer, and none of them settles in.</p>
+<p>This usually happens on sites that have published for years without a topic map. Each person writes about the topic of the month, and over time three or four similar texts pile up. Below is how I find and fix these cases.</p>
+
+<h2 id="what-is-keyword-cannibalization">What is keyword cannibalization?</h2>
+<p>It's when pages on the same site compete for the same search and the same intent. The problem isn't having two pages that mention the same term. It's having two pages trying to deliver the same answer to the same person.</p>
+<p>A page on "what is a CRM" and another on "how to choose a CRM for real estate" can live together fine, because they serve different moments. Two articles called "CRM guide" and "everything about CRM" probably can't.</p>
+
+<h2 id="how-do-you-find-out-if-it-s-happening">How do you find out if it's happening?</h2>
+<p>The most direct way is the performance report in Google Search Console:</p>
+<ol>
+<li>Filter by the query you want to analyze (or use "query contains" to catch variations).</li>
+<li>Open the pages tab.</li>
+<li>If two or more URLs get meaningful impressions for that query, write them down.</li>
+<li>Switch the period to the last 3 to 6 months and see whether the pages take turns in the rankings.</li>
+</ol>
+<p>Another quick check: search Google for <strong>site:yourdomain.com</strong> followed by the topic. If several pages with almost identical titles show up, open them one by one.</p>
+<blockquote>Several pages with impressions for the same search aren't a problem on their own. They become one when they take turns and none gains strength.</blockquote>
+
+<h2 id="how-do-you-decide-what-to-do-with-each-page">How do you decide what to do with each page?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Situation</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Two pages answer the same thing and one is clearly better</td><td>Move what's useful into the better one and redirect the other with a 301</td></tr>
+<tr><td>The pages look alike but could serve different intents</td><td>Rewrite titles, intros and focus to separate the intents</td></tr>
+<tr><td>A service page competes with a blog article</td><td>Have the article point to the service page and remove the sales promise from the article</td></tr>
+<tr><td>Old page with no traffic and no links</td><td>Decide whether to update it, merge it into another or remove it</td></tr>
+</tbody>
+</table></div>
+<p>To pick the main page, I look at four things: which one gets more clicks for the query, which has more links from other sites, which is more aligned with what Google shows on the first page and which matters more to the business.</p>
+
+<h2 id="how-do-you-merge-two-pages-without-losing-traffic">How do you merge two pages without losing traffic?</h2>
+<ul>
+<li><strong>Bring over the useful content:</strong> examples, data and questions that only existed on the page that's going away.</li>
+<li><strong>Redirect with a 301:</strong> the old URL should go straight to the main one, without passing through other redirects.</li>
+<li><strong>Update internal links:</strong> replace links that pointed to the old page. Don't rely on the redirect alone.</li>
+<li><strong>Remove the old URL from the sitemap.</strong></li>
+<li><strong>Track it for a few weeks:</strong> compare clicks and position for the main query before and after.</li>
+</ul>
+
+<h2 id="where-do-internal-links-come-in">Where do internal links come in?</h2>
+<p>Internal links tell Google which page is the reference on a topic. If your menu, homepage and several articles point to different pages using the same anchor text, you reinforce the confusion. Choose the main page and have related content point to it with anchors that describe the topic.</p>
+
+<h2 id="does-cannibalization-affect-your-presence-in-ai-answers">Does cannibalization affect your presence in AI answers?</h2>
+<p>It can, indirectly. AI tools that search the web tend to cite clear, complete pages on a topic. When the content is spread across several thin pages, none of them stands out as a source. One well-organized main page, with the direct answer at the start, has a better chance of being used.</p>
+
+<h2 id="how-do-you-keep-it-from-happening-again">How do you keep it from happening again?</h2>
+<p>Keep a simple spreadsheet with each page, the main search it serves and its intent. Before writing a new text, look up the search in that list. If a page already exists for it, the job is probably to update that page, not to create another.</p>
+                <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+                <h3>Is two pages showing up for the same search always cannibalization?</h3>
+                <p>No. If each page serves a different intent and both stay stable, it can even be positive. It's cannibalization when they take turns and neither settles in.</p>
+                <h3>Can I use a canonical tag instead of redirecting?</h3>
+                <p>A canonical is a suggestion to Google and makes sense when both pages need to keep existing for users. If one of them no longer needs to exist, a 301 redirect is clearer.</p>
+                <h3>How long does it take to see results after merging pages?</h3>
+                <p>It depends on how often Google crawls the site. In general, track a few weeks, comparing the same period before and after for the main query.</p>
+                <h3>Do I need a paid tool to find cannibalization?</h3>
+                <p>No. Google Search Console and a site: search on Google handle most cases. Paid tools help on very large sites.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Digital marketing professional and journalist based in Contagem, Brazil. Five-plus years in SEO, paid media, CRM and content, and covered the 2026 Brazilian elections for Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-en.html#resultados">See results</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html#contato">Contact</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Keep reading</h2>
+            <div class="grid">
+                <a class="card" href="seo-content-brief-template.html"><span class="card-top c-blue">SEO and AI</span><span class="card-body"><strong>SEO Content Brief: What to Include Before Writing Any Article</strong><span>What to put in an SEO content brief: main query, intent, questions to answer, structure, sources and links, with a template you can copy.</span><small><time datetime="2026-11-08">November 8, 2026</time> · 3 min read</small></span></a>
+                <a class="card" href="internal-linking-how-to.html"><span class="card-top c-blue">SEO and AI</span><span class="card-body"><strong>Internal Linking: How to Connect Your Site’s Pages for Google and Readers</strong><span>How to plan internal links: pillar pages, anchor text, orphan pages and a simple routine to review links every time you publish new content.</span><small><time datetime="2026-11-06">November 6, 2026</time> · 4 min read</small></span></a>
+                <a class="card" href="improve-organic-ctr-title-meta-description.html"><span class="card-top c-blue">SEO and AI</span><span class="card-body"><strong>How to Improve Organic CTR: Titles and Meta Descriptions That Win the Click</strong><span>How to find pages with many impressions and few clicks in Search Console and rewrite the title and meta description to win the click.</span><small><time datetime="2026-11-05">November 5, 2026</time> · 5 min read</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">Let's talk</p>
+            <p>I'm open to marketing and content roles, remote or in the Belo Horizonte area.</p>
+            <p class="foot-links"><a href="../../index-en.html#contato">Contact</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html">Portfolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

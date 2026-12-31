@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entregabilidad de email: sal del spam con SPF, DKIM y DMARC</title>
+    <meta name="description" content="Qué es la entregabilidad de email, cómo funcionan SPF, DKIM y DMARC, las reglas de Gmail para remitentes y un checklist para no caer en spam.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/entregabilidade-de-email-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/entregabilidade-de-email-spf-dkim-dmarc.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Entregabilidad de email: sal del spam con SPF, DKIM y DMARC">
+    <meta property="og:description" content="Qué es la entregabilidad de email, cómo funcionan SPF, DKIM y DMARC, las reglas de Gmail para remitentes y un checklist para no caer en spam.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html#article", "headline": "Entregabilidad de email: cómo salir del spam con SPF, DKIM y DMARC", "description": "Qué es la entregabilidad de email, cómo funcionan SPF, DKIM y DMARC, las reglas de Gmail para remitentes y un checklist para no caer en spam.", "url": "https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "es", "wordCount": 987, "articleSection": "CRM y automatización", "keywords": "entregabilidad de email, SPF DKIM DMARC, email marketing, correos que caen en spam, Google Postmaster Tools, reputación del remitente", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/#blog", "name": "Blog de Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/blog/es/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Profesional de Marketing Digital y Periodista", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portafolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/es/"}, {"@type": "ListItem", "position": 3, "name": "Entregabilidad de email: cómo salir del spam con SPF, DKIM y DMARC", "item": "https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html#faq", "mainEntity": [{"@type": "Question", "name": "¿SPF, DKIM y DMARC son obligatorios?", "acceptedAnswer": {"@type": "Answer", "text": "Para quien envía más de 5.000 correos al día a Gmail, sí, desde 2024. Para los demás, son muy recomendables, porque los proveedores usan la autenticación para decidir si un correo es confiable."}}, {"@type": "Question", "name": "¿Cuál es la diferencia entre tasa de entrega y entregabilidad?", "acceptedAnswer": {"@type": "Answer", "text": "La tasa de entrega muestra cuántos correos aceptó el servidor. La entregabilidad muestra cuántos llegaron a la bandeja de entrada. Un mensaje puede entregarse e ir directo a spam."}}, {"@type": "Question", "name": "¿Comprar una lista de correos perjudica la entregabilidad?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Las listas compradas traen direcciones inválidas, trampas de spam y personas que no pidieron recibir correos, lo que aumenta los rebotes y las denuncias y hunde la reputación del dominio."}}, {"@type": "Question", "name": "¿Cómo veo la reputación de mi dominio en Gmail?", "acceptedAnswer": {"@type": "Answer", "text": "Con Google Postmaster Tools. Después de verificar el dominio, muestra la tasa de spam, la reputación y los resultados de autenticación de tus envíos."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-es.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navegación">
+                <a href="../../index-es.html">Portafolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-es.html#contato" class="nav-cta">Contacto</a><span class="lang-sw" aria-label="Idioma"><a href="../../blog/entregabilidade-de-email-spf-dkim-dmarc.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/email-deliverability-spf-dkim-dmarc.html" hreflang="en" lang="en">EN</a><a href="../../blog/es/entregabilidad-de-email-spf-dkim-dmarc.html" hreflang="es" lang="es" aria-current="true">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="Estás en"><a href="../../index-es.html">Portafolio</a> › <a href="./">Blog</a> › <span>CRM y automatización</span></nav>
+            <span class="tag c-navy">CRM y automatización</span>
+            <h1>Entregabilidad de email: cómo salir del spam con SPF, DKIM y DMARC</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-es.html" rel="author">Alexandre Leite</a><span><time datetime="2026-12-21">21 de diciembre de 2026</time> · 5 min de lectura</span></p>
+            </div>
+            <aside class="quick" aria-label="Respuesta rápida">
+                <strong>Respuesta rápida</strong>
+                <p>La entregabilidad es la capacidad de que el correo llegue a la bandeja de entrada y no al spam. Para mejorarla, configura SPF, DKIM y DMARC en el dominio, envía solo a quien lo pidió, facilita la baja, limpia direcciones inválidas e inactivas y mantén las denuncias de spam por debajo del 0,3%, siguiéndolas en Google Postmaster Tools.</p>
+            </aside>
+            <nav class="toc" aria-label="En este artículo">
+                <strong>En este artículo</strong>
+                <ol>
+                    <li><a href="#entrega-y-entregabilidad-son-lo-mismo">¿Entrega y entregabilidad son lo mismo?</a></li>
+                    <li><a href="#que-son-spf-dkim-y-dmarc">¿Qué son SPF, DKIM y DMARC?</a></li>
+                    <li><a href="#por-que-se-volvio-obligatorio">¿Por qué se volvió obligatorio?</a></li>
+                    <li><a href="#que-perjudica-la-reputacion-del-remitente">¿Qué perjudica la reputación del remitente?</a></li>
+                    <li><a href="#que-incluye-el-checklist-de-entregabilidad">¿Qué incluye el checklist de entregabilidad?</a></li>
+                    <li><a href="#como-saber-si-el-problema-es-la-entregabilidad">¿Cómo saber si el problema es la entregabilidad?</a></li>
+                    <li><a href="#como-lo-aplico-en-el-dia-a-dia">¿Cómo lo aplico en el día a día?</a></li>
+                    <li><a href="#cual-es-el-resumen">¿Cuál es el resumen?</a></li>
+                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>Escribes un buen correo, segmentas la base, eliges el mejor horario y lo envías. La tasa de apertura llega baja y nadie entiende por qué. Muchas veces el problema ocurrió antes de que alguien leyera el asunto: el mensaje cayó en spam o ni siquiera se entregó.</p>
+<p>La entregabilidad es la capacidad de que tu correo llegue a la bandeja de entrada y no a la carpeta de spam. Depende de tres cosas: la autenticación del dominio, la reputación de quien envía y el comportamiento de quien recibe. Esta guía explica cada una sin complicar.</p>
+
+<h2 id="entrega-y-entregabilidad-son-lo-mismo">¿Entrega y entregabilidad son lo mismo?</h2>
+<p>No. La tasa de entrega muestra cuántos correos aceptó el servidor del destinatario. La entregabilidad muestra cuántos llegaron de verdad a la bandeja de entrada. Una campaña puede tener un 98% de entrega y, aun así, tener buena parte de los mensajes en spam. La mayoría de las herramientas muestra solo el primer número.</p>
+
+<h2 id="que-son-spf-dkim-y-dmarc">¿Qué son SPF, DKIM y DMARC?</h2>
+<p>Son tres registros que configuras en el DNS del dominio para probar que el correo es tuyo de verdad. Piensa en ellos como los documentos de identidad del remitente.</p>
+<div class="table-wrap"><table>
+<tr><th>Registro</th><th>Qué hace</th><th>En la práctica</th></tr>
+<tr><td>SPF</td><td>Lista qué servidores pueden enviar correos en nombre de tu dominio</td><td>Incluye en la lista autorizada la herramienta de email marketing que usas</td></tr>
+<tr><td>DKIM</td><td>Pone una firma digital en cada mensaje</td><td>Muestra que el contenido no se alteró en el camino y que vino de tu dominio</td></tr>
+<tr><td>DMARC</td><td>Le dice al proveedor qué hacer cuando falla el SPF o el DKIM</td><td>Puede solo monitorear (p=none), mandar a spam (quarantine) o rechazar (reject), y te envía informes</td></tr>
+</table></div>
+<p>La configuración suele tomar poco tiempo: la herramienta de envío muestra los registros y quien administra el dominio los agrega al DNS. El cuidado es no crear dos registros SPF en el mismo dominio, porque eso hace que la verificación falle.</p>
+
+<h2 id="por-que-se-volvio-obligatorio">¿Por qué se volvió obligatorio?</h2>
+<p>Desde febrero de 2024, Google y Yahoo exigen más a quienes envían muchos correos. Para quien manda más de 5.000 mensajes al día a cuentas de Gmail, las reglas incluyen:</p>
+<ul>
+<li>SPF y DKIM configurados, además de un registro DMARC (puede empezar con p=none);</li>
+<li>el dominio del remitente alineado con el dominio autenticado;</li>
+<li>baja con un clic, atendida en un plazo de dos días;</li>
+<li>una tasa de denuncias de spam por debajo del 0,3%, medida en Google Postmaster Tools.</li>
+</ul>
+<p>Microsoft anunció reglas parecidas para Outlook en 2025. Incluso quien envía poco se beneficia de seguir estas prácticas, porque los filtros usan las mismas señales para todos.</p>
+
+<h2 id="que-perjudica-la-reputacion-del-remitente">¿Qué perjudica la reputación del remitente?</h2>
+<h3>1. Base comprada o antigua</h3>
+<p>Las listas compradas y los contactos que no abren nada desde hace mucho traen direcciones inválidas y trampas de spam, que son correos creados solo para atrapar a remitentes sin permiso. Unos pocos golpes en esas trampas ya perjudican al dominio entero.</p>
+<h3>2. Muchas denuncias de spam</h3>
+<p>Cuando la persona no recuerda haberse registrado o no encuentra el enlace para darse de baja, hace clic en "marcar como spam". Cada denuncia pesa más que una baja.</p>
+<h3>3. Un volumen que cambia de golpe</h3>
+<p>Un dominio nuevo o inactivo que empieza a mandar miles de correos de repente parece sospechoso. Lo correcto es calentarlo: empezar con los contactos más activos y aumentar el volumen de a poco.</p>
+<h3>4. Contenido con cara de estafa</h3>
+<p>Asuntos en mayúsculas, muchos signos de exclamación, correos hechos solo de imágenes y enlaces acortados aumentan la probabilidad de filtro. Un texto claro, con equilibrio entre texto e imagen, ayuda.</p>
+
+<h2 id="que-incluye-el-checklist-de-entregabilidad">¿Qué incluye el checklist de entregabilidad?</h2>
+<ol>
+<li>Configura SPF, DKIM y DMARC en el dominio de envío y revisa que sean válidos.</li>
+<li>Envía desde una dirección de tu dominio, nunca desde un Gmail o Hotmail personal.</li>
+<li>Usa confirmación de registro (doble opt-in) en los formularios cuando sea posible.</li>
+<li>Deja el enlace de baja visible y activa la baja con un clic.</li>
+<li>Elimina las direcciones que dan error permanente (hard bounce) justo después del envío.</li>
+<li>Arma un flujo de reactivación para quien no abre desde hace meses y, si no responde, sácalo de la base.</li>
+<li>Sigue las denuncias y la reputación en Google Postmaster Tools.</li>
+<li>Mantén una frecuencia estable y acorde con lo que la persona aceptó recibir al registrarse.</li>
+</ol>
+
+<h2 id="como-saber-si-el-problema-es-la-entregabilidad">¿Cómo saber si el problema es la entregabilidad?</h2>
+<p>Algunas señales aparecen en los números: caída de la apertura en un proveedor específico (por ejemplo, solo en direcciones de Gmail), aumento de rebotes, denuncias de spam en alza o clientes que dicen haber encontrado el correo en spam. Una prueba simple es enviar la campaña a cuentas de prueba en distintos proveedores y ver dónde llega. Recuerda que la apertura se volvió menos confiable después de que algunas aplicaciones empezaron a cargar las imágenes automáticamente, así que mira también los clics y las respuestas.</p>
+
+<h2 id="como-lo-aplico-en-el-dia-a-dia">¿Cómo lo aplico en el día a día?</h2>
+<p>Antes de cualquier campaña, reviso la autenticación del dominio y la salud de la base. En los flujos de reactivación que armé en el CRM, quien no reaccionaba después de algunos intentos salía de la lista activa, en lugar de seguir recibiendo todo. En la comunicación interna, los correos se seguían en Mailchimp, y una base pequeña y activa, con contenido útil para quien lo recibe, siempre rindió más que listas grandes y frías.</p>
+
+<h2 id="cual-es-el-resumen">¿Cuál es el resumen?</h2>
+<p>La entregabilidad es lo que garantiza que el correo llegue a la bandeja de entrada. Configura SPF, DKIM y DMARC, cuida la base, facilita la baja y sigue las denuncias. Hecho eso, el trabajo de asunto, texto y segmentación por fin aparece en los resultados.</p>
+                <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                <h3>¿SPF, DKIM y DMARC son obligatorios?</h3>
+                <p>Para quien envía más de 5.000 correos al día a Gmail, sí, desde 2024. Para los demás, son muy recomendables, porque los proveedores usan la autenticación para decidir si un correo es confiable.</p>
+                <h3>¿Cuál es la diferencia entre tasa de entrega y entregabilidad?</h3>
+                <p>La tasa de entrega muestra cuántos correos aceptó el servidor. La entregabilidad muestra cuántos llegaron a la bandeja de entrada. Un mensaje puede entregarse e ir directo a spam.</p>
+                <h3>¿Comprar una lista de correos perjudica la entregabilidad?</h3>
+                <p>Sí. Las listas compradas traen direcciones inválidas, trampas de spam y personas que no pidieron recibir correos, lo que aumenta los rebotes y las denuncias y hunde la reputación del dominio.</p>
+                <h3>¿Cómo veo la reputación de mi dominio en Gmail?</h3>
+                <p>Con Google Postmaster Tools. Después de verificar el dominio, muestra la tasa de spam, la reputación y los resultados de autenticación de tus envíos.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Profesional de marketing digital y periodista en Contagem, Brasil. Más de 5 años en SEO, medios pagados, CRM y contenido, y cubrió las elecciones de 2026 en Brasil para Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-es.html#resultados">Ver resultados</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html#contato">Contacto</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Sigue leyendo</h2>
+            <div class="grid">
+                <a class="card" href="cadencia-de-sms-para-nutrir-leads.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Cadencia de SMS para nutrir leads: cómo armar un flujo que ayude y no moleste</strong><span>Cómo armar una cadencia de SMS para el seguimiento y la reactivación de leads: disparadores, intervalos, texto corto, consentimiento, baja y CRM.</span><small><time datetime="2026-11-16">16 de noviembre de 2026</time> · 4 min de lectura</small></span></a>
+                <a class="card" href="como-distribuir-leads-entre-vendedores-en-el-crm.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Cómo distribuir leads entre vendedores en el CRM: modelos, reglas y qué seguir</strong><span>Rotación simple, con peso o por criterio: cómo elegir el modelo, escribir las reglas de excepción y medir el tiempo de respuesta al distribuir leads.</span><small><time datetime="2026-10-28">28 de octubre de 2026</time> · 5 min de lectura</small></span></a>
+                <a class="card" href="segmentacion-en-el-crm-por-ciclo-de-vida.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Segmentación en el CRM: cómo dividir clientes por ciclo de vida</strong><span>Segmentar solo por datos de registro genera mensajes genéricos. Mira cómo dividir la base del CRM por ciclo de vida y qué comunicar en cada etapa.</span><small><time datetime="2026-10-22">22 de octubre de 2026</time> · 3 min de lectura</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">¿Hablamos?</p>
+            <p>Estoy abierto a oportunidades en marketing y contenido, remotas o en la región de Belo Horizonte.</p>
+            <p class="foot-links"><a href="../../index-es.html#contato">Contacto</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html">Portafolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

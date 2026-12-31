@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medir una campaña de CRM: línea de base y grupo de control</title>
+    <meta name="description" content="La tasa de apertura no prueba resultados. Usa una línea de base, un grupo de control y un plazo definido para medir el efecto real de una campaña de CRM.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/como-medir-campanha-de-crm-grupo-de-controle.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/measure-crm-campaign-control-group.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/como-medir-campanha-de-crm-grupo-de-controle.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Medir una campaña de CRM: línea de base y grupo de control">
+    <meta property="og:description" content="La tasa de apertura no prueba resultados. Usa una línea de base, un grupo de control y un plazo definido para medir el efecto real de una campaña de CRM.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html#article", "headline": "Cómo medir si una campaña de CRM funcionó: línea de base y grupo de control", "description": "La tasa de apertura no prueba resultados. Usa una línea de base, un grupo de control y un plazo definido para medir el efecto real de una campaña de CRM.", "url": "https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html", "datePublished": "2026-10-20", "dateModified": "2026-10-20", "inLanguage": "es", "wordCount": 714, "articleSection": "CRM y automatización", "keywords": "medir campaña de CRM, grupo de control, línea de base, incrementalidad, métricas de CRM, retención, churn", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/#blog", "name": "Blog de Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/blog/es/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Profesional de Marketing Digital y Periodista", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portafolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/es/"}, {"@type": "ListItem", "position": 3, "name": "Cómo medir si una campaña de CRM funcionó: línea de base y grupo de control", "item": "https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/como-medir-campana-de-crm-grupo-de-control.html#faq", "mainEntity": [{"@type": "Question", "name": "¿Qué es un grupo de control en marketing?", "acceptedAnswer": {"@type": "Answer", "text": "Es una parte del público, elegida por sorteo, que no recibe la acción. Comparar ese grupo con quienes la recibieron muestra el efecto real de la campaña."}}, {"@type": "Question", "name": "¿Cuál es el tamaño ideal del grupo de control?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del tamaño de la base. En bases pequeñas, del 10% al 20% del segmento suele bastar para una lectura útil. En bases grandes, una porción menor ya alcanza."}}, {"@type": "Question", "name": "¿Dejar clientes sin la campaña no es perder ventas?", "acceptedAnswer": {"@type": "Answer", "text": "Es un costo pequeño y temporal. A cambio, descubres qué acciones funcionan y dejas de invertir en las que no, lo que vale más a largo plazo."}}, {"@type": "Question", "name": "¿Qué indicadores seguir en una campaña de retención?", "acceptedAnswer": {"@type": "Answer", "text": "El principal es el churn del segmento comparado con el control. Junto con él, sigue los ingresos retenidos, las bajas y las quejas, para no cambiar retención por desgaste de la base."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-es.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navegación">
+                <a href="../../index-es.html">Portafolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-es.html#contato" class="nav-cta">Contacto</a><span class="lang-sw" aria-label="Idioma"><a href="../../blog/como-medir-campanha-de-crm-grupo-de-controle.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/measure-crm-campaign-control-group.html" hreflang="en" lang="en">EN</a><a href="../../blog/es/como-medir-campana-de-crm-grupo-de-control.html" hreflang="es" lang="es" aria-current="true">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="Estás en"><a href="../../index-es.html">Portafolio</a> › <a href="./">Blog</a> › <span>CRM y automatización</span></nav>
+            <span class="tag c-navy">CRM y automatización</span>
+            <h1>Cómo medir si una campaña de CRM funcionó: línea de base y grupo de control</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-es.html" rel="author">Alexandre Leite</a><span><time datetime="2026-10-20">20 de octubre de 2026</time> · 4 min de lectura</span></p>
+            </div>
+            <aside class="quick" aria-label="Respuesta rápida">
+                <strong>Respuesta rápida</strong>
+                <p>Para medir una campaña de CRM, registra el número de partida (la línea de base), separa al azar un grupo de control que no recibe la acción, define el plazo de análisis y compara el resultado de los dos grupos al final. La diferencia entre ellos muestra el efecto real de la campaña, y no solo quién abrió el correo.</p>
+            </aside>
+            <nav class="toc" aria-label="En este artículo">
+                <strong>En este artículo</strong>
+                <ol>
+                    <li><a href="#por-que-la-tasa-de-apertura-no-prueba-resultados">¿Por qué la tasa de apertura no prueba resultados?</a></li>
+                    <li><a href="#cuales-son-las-3-piezas-de-una-medicion-confiable">¿Cuáles son las 3 piezas de una medición confiable?</a></li>
+                    <li><a href="#como-leer-el-resultado">¿Cómo leer el resultado?</a></li>
+                    <li><a href="#que-errores-complican-mas-la-medicion">¿Qué errores complican más la medición?</a></li>
+                    <li><a href="#que-hacer-con-el-resultado">¿Qué hacer con el resultado?</a></li>
+                    <li><a href="#como-lo-uso-en-el-dia-a-dia">¿Cómo lo uso en el día a día?</a></li>
+                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>Los informes de CRM suelen mostrar la tasa de apertura, los clics y las ventas de los contactos que recibieron la campaña. El problema es que parte de esas personas habría comprado de todos modos. Sin un punto de comparación, la campaña se lleva el mérito de algo que no generó.</p>
+<p>En este texto explico las tres piezas que uso para saber si una acción de CRM funcionó de verdad.</p>
+
+<h2 id="por-que-la-tasa-de-apertura-no-prueba-resultados">¿Por qué la tasa de apertura no prueba resultados?</h2>
+<p><strong>La apertura y el clic miden atención, no un cambio de comportamiento.</strong> Un cliente fiel abre todos los correos y compra todos los meses. Si recibió la campaña, la venta entra en su cuenta, aunque la campaña no haya cambiado nada.</p>
+<p>Lo que le interesa al negocio es la diferencia: cuántas personas más compraron, renovaron o volvieron gracias a la acción. Ese número tiene un nombre técnico, incrementalidad, y solo aparece cuando hay comparación.</p>
+
+<h2 id="cuales-son-las-3-piezas-de-una-medicion-confiable">¿Cuáles son las 3 piezas de una medición confiable?</h2>
+<h3>1. Línea de base</h3>
+<p>Antes de enviar, anota el valor actual del indicador que la campaña quiere cambiar. Si el objetivo es reducir cancelaciones, registra el churn del segmento en los meses anteriores. Sin el número de antes, no hay con qué comparar después.</p>
+<h3>2. Grupo de control</h3>
+<p>Separa por sorteo una parte del segmento que no recibe la acción. Los dos grupos tienen que ser parecidos, por eso el sorteo es mejor que elegir a dedo. En bases pequeñas, un control del 10% al 20% suele dar una lectura útil.</p>
+<h3>3. Plazo definido</h3>
+<p>Decide de antemano cuándo vas a mirar el resultado: 30, 60 o 90 días, según el ciclo del producto. Mirar todos los días y parar cuando el número se ve bien lleva a conclusiones equivocadas.</p>
+
+<h2 id="como-leer-el-resultado">¿Cómo leer el resultado?</h2>
+<p><strong>Compara la tasa del grupo que recibió la campaña con la del grupo de control en el mismo período.</strong> La diferencia entre las dos es el efecto de la campaña.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Grupo</th><th>Contactos</th><th>Volvieron a comprar</th><th>Tasa</th></tr></thead>
+<tbody>
+<tr><td>Recibió el flujo</td><td>900</td><td>81</td><td>9%</td></tr>
+<tr><td>Control</td><td>100</td><td>5</td><td>5%</td></tr>
+</tbody>
+</table></div>
+<p>En el ejemplo de arriba, que es ilustrativo, la campaña generó 4 puntos porcentuales más. Sin el control, el informe diría que trajo de vuelta a 81 clientes, cuando parte de ellos habría vuelto solo.</p>
+
+<h2 id="que-errores-complican-mas-la-medicion">¿Qué errores complican más la medición?</h2>
+<ul>
+<li><strong>Elegir el control a dedo.</strong> Si dejas fuera solo a los clientes más fieles, la comparación nace torcida. Usa un sorteo.</li>
+<li><strong>Cambiar la campaña a mitad de la prueba.</strong> Cambiar mensaje, público y oferta al mismo tiempo impide saber qué causó la diferencia.</li>
+<li><strong>Contaminar el control.</strong> Si el grupo de control recibe la misma oferta por otro canal, deja de ser control.</li>
+<li><strong>Medir solo la venta inmediata.</strong> En retención, el efecto puede aparecer recién en la siguiente renovación. Define el plazo según el ciclo del producto.</li>
+</ul>
+
+<h2 id="que-hacer-con-el-resultado">¿Qué hacer con el resultado?</h2>
+<p>La medición termina en una decisión. Si la diferencia es consistente, la acción va a toda la base. Si es pequeña, ajusta el mensaje o el segmento antes de descartar el formato. Si el grupo que recibió la campaña quedó peor que el control, detén la campaña: está molestando más de lo que ayuda.</p>
+<p>También conviene mirar los efectos secundarios, como las bajas y las quejas. Una campaña que reactiva el 4% y hace que el 10% de la base pida salir no compensa.</p>
+
+<h2 id="como-lo-uso-en-el-dia-a-dia">¿Cómo lo uso en el día a día?</h2>
+<p>Cuando trabajé en una concesionaria de vehículos en EE. UU., cruzaba los datos del CRM y de las plataformas de anuncios en SQL y seguía el embudo en un tablero semanal en Power BI. Tener el número de antes y el recorte por canal fue lo que permitió decidir, con datos, dónde poner el presupuesto. La misma lógica vale para cualquier acción de relación: antes de ejecutarla, defino qué indicador va a decir si funcionó, cuál es la línea de base y en cuánto tiempo espero ver el resultado.</p>
+                <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                <h3>¿Qué es un grupo de control en marketing?</h3>
+                <p>Es una parte del público, elegida por sorteo, que no recibe la acción. Comparar ese grupo con quienes la recibieron muestra el efecto real de la campaña.</p>
+                <h3>¿Cuál es el tamaño ideal del grupo de control?</h3>
+                <p>Depende del tamaño de la base. En bases pequeñas, del 10% al 20% del segmento suele bastar para una lectura útil. En bases grandes, una porción menor ya alcanza.</p>
+                <h3>¿Dejar clientes sin la campaña no es perder ventas?</h3>
+                <p>Es un costo pequeño y temporal. A cambio, descubres qué acciones funcionan y dejas de invertir en las que no, lo que vale más a largo plazo.</p>
+                <h3>¿Qué indicadores seguir en una campaña de retención?</h3>
+                <p>El principal es el churn del segmento comparado con el control. Junto con él, sigue los ingresos retenidos, las bajas y las quejas, para no cambiar retención por desgaste de la base.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Profesional de marketing digital y periodista en Contagem, Brasil. Más de 5 años en SEO, medios pagados, CRM y contenido, y cubrió las elecciones de 2026 en Brasil para Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-es.html#resultados">Ver resultados</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html#contato">Contacto</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Sigue leyendo</h2>
+            <div class="grid">
+                <a class="card" href="como-reactivar-clientes-inactivos-crm.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Cómo reactivar clientes inactivos en el CRM: flujo de win-back en 5 pasos</strong><span>Mira cómo armar un flujo de win-back para reactivar clientes y leads inactivos en el CRM: segmentación, mensaje, canales, salida fácil y medición.</span><small><time datetime="2026-10-19">19 de octubre de 2026</time> · 3 min de lectura</small></span></a>
+                <a class="card" href="agente-de-ia-para-calificar-leads.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Agente de IA para calificar leads: qué definir antes de activarlo</strong><span>La IA aplica el criterio que tú escribiste. Mira las 6 definiciones que deben existir antes de poner un agente de IA a calificar leads.</span><small><time datetime="2026-10-09">9 de octubre de 2026</time> · 4 min de lectura</small></span></a>
+                <a class="card" href="estructura-de-campanas-meta-ads.html"><span class="card-top c-green">Marketing</span><span class="card-body"><strong>Estructura de campañas en Meta Ads: cuándo consolidar da mejores resultados</strong><span>Muchas campañas pequeñas dividen el presupuesto y retrasan el aprendizaje del algoritmo. Mira cómo organizar Meta Ads según lo que cambia el mensaje.</span><small><time datetime="2026-10-18">18 de octubre de 2026</time> · 5 min de lectura</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">¿Hablamos?</p>
+            <p>Estoy abierto a oportunidades en marketing y contenido, remotas o en la región de Belo Horizonte.</p>
+            <p class="foot-links"><a href="../../index-es.html#contato">Contacto</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html">Portafolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

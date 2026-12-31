@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Deliverability: Get Out of Spam With SPF, DKIM, DMARC</title>
+    <meta name="description" content="What email deliverability is, how SPF, DKIM and DMARC work, Gmail’s sender rules and a checklist to keep your emails out of spam.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/entregabilidade-de-email-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/entregabilidad-de-email-spf-dkim-dmarc.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/entregabilidade-de-email-spf-dkim-dmarc.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Email Deliverability: Get Out of Spam With SPF, DKIM, DMARC">
+    <meta property="og:description" content="What email deliverability is, how SPF, DKIM and DMARC work, Gmail’s sender rules and a checklist to keep your emails out of spam.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html#article", "headline": "Email Deliverability: How to Get Out of Spam With SPF, DKIM and DMARC", "description": "What email deliverability is, how SPF, DKIM and DMARC work, Gmail’s sender rules and a checklist to keep your emails out of spam.", "url": "https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "en", "wordCount": 887, "articleSection": "CRM and automation", "keywords": "email deliverability, SPF DKIM DMARC, email marketing, emails going to spam, Google Postmaster Tools, sender reputation", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/#blog", "name": "Alexandre Leite's blog", "url": "https://alexandreleite-mkt.vercel.app/blog/en/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Digital Marketing Professional and Journalist", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/en/"}, {"@type": "ListItem", "position": 3, "name": "Email Deliverability: How to Get Out of Spam With SPF, DKIM and DMARC", "item": "https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/email-deliverability-spf-dkim-dmarc.html#faq", "mainEntity": [{"@type": "Question", "name": "Are SPF, DKIM and DMARC mandatory?", "acceptedAnswer": {"@type": "Answer", "text": "For anyone sending more than 5,000 emails a day to Gmail, yes, since 2024. For everyone else, they're strongly recommended, because providers use authentication to decide whether an email is trustworthy."}}, {"@type": "Question", "name": "What's the difference between delivery rate and deliverability?", "acceptedAnswer": {"@type": "Answer", "text": "Delivery rate shows how many emails the server accepted. Deliverability shows how many reached the inbox. A message can be delivered and go straight to spam."}}, {"@type": "Question", "name": "Does buying an email list hurt deliverability?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Bought lists bring invalid addresses, spam traps and people who didn't ask to receive email, which increases bounces and complaints and drags down the domain's reputation."}}, {"@type": "Question", "name": "How can I see my domain's reputation in Gmail?", "acceptedAnswer": {"@type": "Answer", "text": "Through Google Postmaster Tools. Once you verify the domain, it shows the spam rate, reputation and authentication results for your sends."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-en.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navigation">
+                <a href="../../index-en.html">Portfolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-en.html#contato" class="nav-cta">Contact</a><span class="lang-sw" aria-label="Language"><a href="../../blog/entregabilidade-de-email-spf-dkim-dmarc.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/email-deliverability-spf-dkim-dmarc.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../../blog/es/entregabilidad-de-email-spf-dkim-dmarc.html" hreflang="es" lang="es">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="You are here"><a href="../../index-en.html">Portfolio</a> › <a href="./">Blog</a> › <span>CRM and automation</span></nav>
+            <span class="tag c-navy">CRM and automation</span>
+            <h1>Email Deliverability: How to Get Out of Spam With SPF, DKIM and DMARC</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-en.html" rel="author">Alexandre Leite</a><span><time datetime="2026-12-21">December 21, 2026</time> · 4 min read</span></p>
+            </div>
+            <aside class="quick" aria-label="Quick answer">
+                <strong>Quick answer</strong>
+                <p>Deliverability is an email’s ability to reach the inbox, not the spam folder. To improve it, set up SPF, DKIM and DMARC on your domain, send only to people who asked, make unsubscribing easy, clean invalid and inactive addresses and keep spam complaints below 0.3%, tracked in Google Postmaster Tools.</p>
+            </aside>
+            <nav class="toc" aria-label="In this article">
+                <strong>In this article</strong>
+                <ol>
+                    <li><a href="#are-delivery-and-deliverability-the-same-thing">Are delivery and deliverability the same thing?</a></li>
+                    <li><a href="#what-are-spf-dkim-and-dmarc">What are SPF, DKIM and DMARC?</a></li>
+                    <li><a href="#why-did-this-become-mandatory">Why did this become mandatory?</a></li>
+                    <li><a href="#what-hurts-sender-reputation">What hurts sender reputation?</a></li>
+                    <li><a href="#what-s-on-the-deliverability-checklist">What&#x27;s on the deliverability checklist?</a></li>
+                    <li><a href="#how-do-you-know-the-problem-is-deliverability">How do you know the problem is deliverability?</a></li>
+                    <li><a href="#how-do-i-apply-this-day-to-day">How do I apply this day to day?</a></li>
+                    <li><a href="#what-s-the-short-version">What&#x27;s the short version?</a></li>
+                    <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>You write a good email, segment the list, pick the best time and send it. The open rate comes in low and no one knows why. Often, the problem happened before anyone read the subject line: the message landed in spam or wasn't delivered at all.</p>
+<p>Deliverability is your email's ability to reach the inbox, not the spam folder. It depends on three things: domain authentication, sender reputation and recipient behavior. This guide explains each one without overcomplicating it.</p>
+
+<h2 id="are-delivery-and-deliverability-the-same-thing">Are delivery and deliverability the same thing?</h2>
+<p>No. The delivery rate shows how many emails the recipient's server accepted. Deliverability shows how many actually reached the inbox. A campaign can have a 98% delivery rate and still have a good share of messages in spam. Most tools only show the first number.</p>
+
+<h2 id="what-are-spf-dkim-and-dmarc">What are SPF, DKIM and DMARC?</h2>
+<p>They're three records you set up in your domain's DNS to prove the email really comes from you. Think of them as the sender's ID documents.</p>
+<div class="table-wrap"><table>
+<tr><th>Record</th><th>What it does</th><th>In practice</th></tr>
+<tr><td>SPF</td><td>Lists which servers can send email on behalf of your domain</td><td>Add the email marketing tool you use to the authorized list</td></tr>
+<tr><td>DKIM</td><td>Adds a digital signature to each message</td><td>Shows the content wasn't altered on the way and came from your domain</td></tr>
+<tr><td>DMARC</td><td>Tells the provider what to do when SPF or DKIM fails</td><td>Can just monitor (p=none), send to spam (quarantine) or reject, and sends you reports</td></tr>
+</table></div>
+<p>Setup usually doesn't take long: the sending tool shows the records, and whoever manages the domain adds them to the DNS. The one thing to watch is not creating two SPF records on the same domain, because that makes the check fail.</p>
+
+<h2 id="why-did-this-become-mandatory">Why did this become mandatory?</h2>
+<p>Since February 2024, Google and Yahoo have required more from bulk senders. For anyone sending more than 5,000 messages a day to Gmail accounts, the rules include:</p>
+<ul>
+<li>SPF and DKIM set up, plus a DMARC record (it can start with p=none);</li>
+<li>the sender's domain aligned with the authenticated domain;</li>
+<li>one-click unsubscribe, honored within two days;</li>
+<li>a spam complaint rate below 0.3%, measured in Google Postmaster Tools.</li>
+</ul>
+<p>Microsoft announced similar rules for Outlook in 2025. Even small senders benefit from following these practices, because filters use the same signals for everyone.</p>
+
+<h2 id="what-hurts-sender-reputation">What hurts sender reputation?</h2>
+<h3>1. Bought or old lists</h3>
+<p>Bought lists and contacts who haven't opened anything in a long time bring invalid addresses and spam traps, which are email addresses created just to catch senders without permission. A few hits on those traps can hurt the whole domain.</p>
+<h3>2. Too many spam complaints</h3>
+<p>When people don't remember signing up or can't find the unsubscribe link, they click "report spam." Each complaint weighs more than an unsubscribe.</p>
+<h3>3. Volume that changes overnight</h3>
+<p>A new or dormant domain that suddenly sends thousands of emails looks suspicious. The right approach is to warm up: start with your most engaged contacts and increase volume gradually.</p>
+<h3>4. Content that looks like a scam</h3>
+<p>All-caps subject lines, lots of exclamation points, image-only emails and shortened links raise the chance of being filtered. Clear text, with a balance between text and images, helps.</p>
+
+<h2 id="what-s-on-the-deliverability-checklist">What's on the deliverability checklist?</h2>
+<ol>
+<li>Set up SPF, DKIM and DMARC on your sending domain and check that they're valid.</li>
+<li>Send from an address on your own domain, never from a personal Gmail or Hotmail account.</li>
+<li>Use signup confirmation (double opt-in) on forms when possible.</li>
+<li>Keep the unsubscribe link visible and turn on one-click unsubscribe.</li>
+<li>Remove addresses that return a permanent error (hard bounce) right after sending.</li>
+<li>Run a re-engagement flow for people who haven't opened in months and, if they don't respond, remove them from the list.</li>
+<li>Track complaints and reputation in Google Postmaster Tools.</li>
+<li>Keep a steady frequency that matches what people agreed to receive when they signed up.</li>
+</ol>
+
+<h2 id="how-do-you-know-the-problem-is-deliverability">How do you know the problem is deliverability?</h2>
+<p>Some signs show up in the numbers: open rates dropping at one specific provider (for example, only on Gmail addresses), more bounces, rising spam complaints or customers saying they found the email in spam. A simple test is to send the campaign to test accounts at different providers and see where it lands. Keep in mind that open rates became less reliable after some apps started loading images automatically, so also look at clicks and replies.</p>
+
+<h2 id="how-do-i-apply-this-day-to-day">How do I apply this day to day?</h2>
+<p>Before any campaign, I check domain authentication and list health. In the reactivation flows I built in the CRM, people who didn't respond after a few attempts left the active list instead of continuing to receive everything. In internal communications, emails were tracked in Mailchimp, and a small, engaged list with content useful to the reader always performed better than large, cold lists.</p>
+
+<h2 id="what-s-the-short-version">What's the short version?</h2>
+<p>Deliverability is what makes sure your email reaches the inbox. Set up SPF, DKIM and DMARC, take care of your list, make unsubscribing easy and track complaints. Once that's done, your work on subject lines, copy and segmentation finally shows up in the results.</p>
+                <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+                <h3>Are SPF, DKIM and DMARC mandatory?</h3>
+                <p>For anyone sending more than 5,000 emails a day to Gmail, yes, since 2024. For everyone else, they're strongly recommended, because providers use authentication to decide whether an email is trustworthy.</p>
+                <h3>What&#x27;s the difference between delivery rate and deliverability?</h3>
+                <p>Delivery rate shows how many emails the server accepted. Deliverability shows how many reached the inbox. A message can be delivered and go straight to spam.</p>
+                <h3>Does buying an email list hurt deliverability?</h3>
+                <p>Yes. Bought lists bring invalid addresses, spam traps and people who didn't ask to receive email, which increases bounces and complaints and drags down the domain's reputation.</p>
+                <h3>How can I see my domain&#x27;s reputation in Gmail?</h3>
+                <p>Through Google Postmaster Tools. Once you verify the domain, it shows the spam rate, reputation and authentication results for your sends.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Digital marketing professional and journalist based in Contagem, Brazil. Five-plus years in SEO, paid media, CRM and content, and covered the 2026 Brazilian elections for Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-en.html#resultados">See results</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html#contato">Contact</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Keep reading</h2>
+            <div class="grid">
+                <a class="card" href="sms-cadence-lead-nurturing.html"><span class="card-top c-navy">CRM and automation</span><span class="card-body"><strong>SMS Cadence for Lead Nurturing: How to Build a Flow That Helps Instead of Annoys</strong><span>How to build an SMS cadence for lead follow-up and reactivation: triggers, intervals, short copy, consent, opt-out and CRM integration.</span><small><time datetime="2026-11-16">November 16, 2026</time> · 4 min read</small></span></a>
+                <a class="card" href="how-to-distribute-leads-among-salespeople-crm.html"><span class="card-top c-navy">CRM and automation</span><span class="card-body"><strong>How to Distribute Leads Among Salespeople in the CRM: Models, Rules and What to Track</strong><span>Simple round robin, weighted or rule-based: how to choose the model, write exception rules and measure response time in lead distribution.</span><small><time datetime="2026-10-28">October 28, 2026</time> · 4 min read</small></span></a>
+                <a class="card" href="crm-lifecycle-segmentation.html"><span class="card-top c-navy">CRM and automation</span><span class="card-body"><strong>CRM Segmentation: How to Group Customers by Lifecycle Stage</strong><span>Segmenting only by profile data leads to generic messages. Here is how to split your CRM by lifecycle stage and what to say at each one.</span><small><time datetime="2026-10-22">October 22, 2026</time> · 3 min read</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">Let's talk</p>
+            <p>I'm open to marketing and content roles, remote or in the Belo Horizonte area.</p>
+            <p class="foot-links"><a href="../../index-en.html#contato">Contact</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html">Portfolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

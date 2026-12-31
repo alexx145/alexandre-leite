@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo distribuir leads entre vendedores en el CRM</title>
+    <meta name="description" content="Rotación simple, con peso o por criterio: cómo elegir el modelo, escribir las reglas de excepción y medir el tiempo de respuesta al distribuir leads.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/como-distribuir-leads-entre-vendedores-no-crm.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/como-distribuir-leads-entre-vendedores-no-crm.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Cómo distribuir leads entre vendedores en el CRM">
+    <meta property="og:description" content="Rotación simple, con peso o por criterio: cómo elegir el modelo, escribir las reglas de excepción y medir el tiempo de respuesta al distribuir leads.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html#article", "headline": "Cómo distribuir leads entre vendedores en el CRM: modelos, reglas y qué seguir", "description": "Rotación simple, con peso o por criterio: cómo elegir el modelo, escribir las reglas de excepción y medir el tiempo de respuesta al distribuir leads.", "url": "https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html", "datePublished": "2026-10-28", "dateModified": "2026-10-28", "inLanguage": "es", "wordCount": 958, "articleSection": "CRM y automatización", "keywords": "cómo distribuir leads entre vendedores, distribución de leads en el CRM, rotación de leads, round robin de leads, tiempo de respuesta al lead, CRM, seguimiento de ventas", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/#blog", "name": "Blog de Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/blog/es/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Profesional de Marketing Digital y Periodista", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portafolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/es/"}, {"@type": "ListItem", "position": 3, "name": "Cómo distribuir leads entre vendedores en el CRM: modelos, reglas y qué seguir", "item": "https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html#faq", "mainEntity": [{"@type": "Question", "name": "¿Qué es la rotación de leads?", "acceptedAnswer": {"@type": "Answer", "text": "Es la distribución automática en la que cada lead nuevo va al siguiente vendedor de una fila. Funciona bien en equipos pequeños, con leads parecidos entre sí."}}, {"@type": "Question", "name": "¿Qué modelo de distribución de leads elegir?", "acceptedAnswer": {"@type": "Answer", "text": "Rotación simple para equipos pequeños y leads parecidos, rotación con peso cuando los vendedores tienen cargas o niveles distintos y distribución por criterio cuando el lead exige un conocimiento específico, como idioma o producto."}}, {"@type": "Question", "name": "¿Qué hacer con el lead que llega fuera de horario?", "acceptedAnswer": {"@type": "Answer", "text": "Acuérdalo antes: puede entrar en la fila del día siguiente, ir a una guardia o pasar por una atención automática que califica y agenda. Lo importante es que la regla exista y esté escrita."}}, {"@type": "Question", "name": "¿Cómo evitar que el lead se enfríe en manos de un vendedor?", "acceptedAnswer": {"@type": "Answer", "text": "Define un plazo de primer contacto. Si el responsable no registra el intento dentro de ese plazo, el CRM devuelve el lead a la fila automáticamente."}}, {"@type": "Question", "name": "¿Qué métricas seguir en la distribución de leads?", "acceptedAnswer": {"@type": "Answer", "text": "El tiempo hasta el primer contacto, la tasa de contacto y la conversión por vendedor y por origen. Juntas muestran si el problema está en el canal, en la fila o en la atención."}}, {"@type": "Question", "name": "¿Por qué no dividir los leads por campañas de anuncios?", "acceptedAnswer": {"@type": "Answer", "text": "Porque el presupuesto y los datos de aprendizaje quedan repartidos en campañas pequeñas, y cada canal termina siguiendo una regla distinta. En el CRM, la regla es una sola y el historial queda completo."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-es.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navegación">
+                <a href="../../index-es.html">Portafolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-es.html#contato" class="nav-cta">Contacto</a><span class="lang-sw" aria-label="Idioma"><a href="../../blog/como-distribuir-leads-entre-vendedores-no-crm.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/how-to-distribute-leads-among-salespeople-crm.html" hreflang="en" lang="en">EN</a><a href="../../blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html" hreflang="es" lang="es" aria-current="true">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="Estás en"><a href="../../index-es.html">Portafolio</a> › <a href="./">Blog</a> › <span>CRM y automatización</span></nav>
+            <span class="tag c-navy">CRM y automatización</span>
+            <h1>Cómo distribuir leads entre vendedores en el CRM: modelos, reglas y qué seguir</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-es.html" rel="author">Alexandre Leite</a><span><time datetime="2026-10-28">28 de octubre de 2026</time> · 5 min de lectura</span></p>
+            </div>
+            <aside class="quick" aria-label="Respuesta rápida">
+                <strong>Respuesta rápida</strong>
+                <p>Para distribuir leads entre vendedores, haz la división en el CRM, no en las campañas ni en grupos de mensajes. Elige entre rotación simple, rotación con peso o distribución por criterio, como idioma o región. Define por escrito las excepciones y un plazo de primer contacto que devuelve el lead a la fila, y sigue el tiempo de respuesta y la conversión por vendedor.</p>
+            </aside>
+            <nav class="toc" aria-label="En este artículo">
+                <strong>En este artículo</strong>
+                <ol>
+                    <li><a href="#por-que-la-distribucion-de-leads-debe-estar-en-el-crm">¿Por qué la distribución de leads debe estar en el CRM?</a></li>
+                    <li><a href="#cuales-son-los-modelos-de-distribucion-mas-comunes">¿Cuáles son los modelos de distribución más comunes?</a></li>
+                    <li><a href="#como-definir-la-regla-sin-crear-conflictos-en-el-equipo">¿Cómo definir la regla sin crear conflictos en el equipo?</a></li>
+                    <li><a href="#que-seguir-una-vez-que-la-distribucion-esta-activa">¿Qué seguir una vez que la distribución está activa?</a></li>
+                    <li><a href="#distribuir-bien-resuelve-la-conversion-por-si-solo">¿Distribuir bien resuelve la conversión por sí solo?</a></li>
+                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>Cuando llega un lead y nadie sabe de quién es, alguien responde tarde o nadie responde. Cuando dos vendedores creen que el lead es suyo, el cliente recibe dos mensajes distintos. Los dos problemas tienen el mismo origen: la regla de distribución no está clara o está en el lugar equivocado.</p>
+<p>Abajo está cómo organizo la distribución de leads en el CRM, desde el criterio de rotación hasta el seguimiento.</p>
+
+<h2 id="por-que-la-distribucion-de-leads-debe-estar-en-el-crm">¿Por qué la distribución de leads debe estar en el CRM?</h2>
+<p><strong>Porque el CRM es el único lugar que ve todos los leads, todos los vendedores y el historial de cada contacto al mismo tiempo.</strong> Cuando la división se hace en la estructura de las campañas, en la bandeja de entrada de alguien o en el grupo de mensajes, cada canal sigue una regla y nadie tiene la visión completa.</p>
+<p>En una concesionaria de vehículos en EE. UU. donde trabajé, cada vendedor tenía su propia campaña de anuncios, y la división de leads ocurría ahí. Cambiamos la lógica: las campañas pasaron a organizarse según lo que cambia el mensaje para el cliente, y la distribución entre vendedores pasó al CRM. Escribí sobre la parte de medios en <a href="estructura-de-campanas-meta-ads.html">estructura de campañas en Meta Ads</a>.</p>
+
+<h2 id="cuales-son-los-modelos-de-distribucion-mas-comunes">¿Cuáles son los modelos de distribución más comunes?</h2>
+<p><strong>Los tres más usados son la rotación simple, la rotación con peso y la distribución por criterio.</strong> La elección depende del volumen de leads, del tamaño del equipo y de cuánto se diferencian los leads entre sí.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Modelo</th><th>Cómo funciona</th><th>Cuándo usarlo</th><th>Cuidado</th></tr></thead>
+<tbody>
+<tr><td>Rotación simple</td><td>Cada lead va al siguiente vendedor de la fila</td><td>Equipo pequeño, leads parecidos</td><td>Saltar a quien está de franco o atendiendo</td></tr>
+<tr><td>Rotación con peso</td><td>Quien convierte más o trabaja más horas recibe una parte mayor</td><td>Equipos con cargas o niveles distintos</td><td>Revisar los pesos con datos, no con impresiones</td></tr>
+<tr><td>Por criterio</td><td>El idioma, la región, el producto o el tamaño del cliente definen al responsable</td><td>Leads que exigen conocimiento específico</td><td>Tener una regla de respaldo para el lead que no encaja</td></tr>
+</tbody>
+</table></div>
+<p>En la práctica, muchos equipos combinan los dos últimos: primero el criterio (por ejemplo, el idioma del cliente) y después la rotación dentro del grupo que atiende ese criterio.</p>
+
+<h2 id="como-definir-la-regla-sin-crear-conflictos-en-el-equipo">¿Cómo definir la regla sin crear conflictos en el equipo?</h2>
+<p><strong>Escribe la regla antes de configurarla y acuerda con el equipo qué pasa en cada excepción.</strong> La configuración en el CRM es la parte fácil. Lo que genera roces es el caso que nadie previó.</p>
+<ol>
+<li><strong>Define qué es un lead nuevo.</strong> ¿Un contacto que ya existe en la base vuelve al vendedor que lo atendió o entra en la rotación? Decídelo y regístralo.</li>
+<li><strong>Acuerda el horario.</strong> ¿Para quién va el lead que llega de noche o el fin de semana? A la fila del día siguiente, a una guardia o a una atención automática que califica y agenda.</li>
+<li><strong>Establece un plazo de primer contacto.</strong> Si el responsable no habla con el lead dentro del plazo acordado, el lead vuelve a la fila.</li>
+<li><strong>Resuelve las ausencias.</strong> Vacaciones, francos y licencias tienen que sacar al vendedor de la rotación automáticamente, sin depender de que alguien se acuerde.</li>
+<li><strong>Deja claro quién puede transferir.</strong> Una transferencia sin registro hace que se pierda el historial.</li>
+</ol>
+
+<h2 id="que-seguir-una-vez-que-la-distribucion-esta-activa">¿Qué seguir una vez que la distribución está activa?</h2>
+<p><strong>El tiempo hasta el primer contacto, la tasa de contacto y la conversión por vendedor y por origen.</strong> Esos tres números muestran si la regla funciona o si el lead se está enfriando en la fila.</p>
+<ul>
+<li><strong>Tiempo hasta el primer contacto:</strong> el intervalo entre la entrada del lead al CRM y el primer intento registrado. Es el indicador que más deja ver los cuellos de botella.</li>
+<li><strong>Tasa de contacto:</strong> cuántos leads se atendieron de verdad, no solo cuántos se recibieron.</li>
+<li><strong>Conversión por vendedor y por origen:</strong> ayuda a separar un problema del canal de un problema de atención.</li>
+</ul>
+<p>Yo seguía estos números en un tablero semanal en SQL y Power BI, junto con el costo por lead de cada canal. Ver las dos puntas juntas evita culpar a los medios por un lead que se enfrió en la fila, o culpar al vendedor por un lead que nunca tuvo perfil. Mostré cómo armar una comparación justa en <a href="como-medir-campana-de-crm-grupo-de-control.html">cómo medir si una campaña de CRM funcionó</a>.</p>
+
+<h2 id="distribuir-bien-resuelve-la-conversion-por-si-solo">¿Distribuir bien resuelve la conversión por sí solo?</h2>
+<p><strong>No. La distribución garantiza que el lead llegue rápido a la persona correcta; lo que pasa después depende del seguimiento y de la página que generó el contacto.</strong> En la misma concesionaria, la conversión de lead en venta subió 20% cuando rehicimos las landing pages y estandarizamos la secuencia de seguimiento de los vendedores. La distribución organizada fue la base de ese trabajo, no el trabajo entero.</p>
+<p>Una secuencia de seguimiento estándar suele tener pocos contactos, en canales distintos y con un siguiente paso claro en cada uno. También vuelve comparable la atención entre vendedores, lo que hace más confiables los números del tablero.</p>
+
+<blockquote><strong>En resumen:</strong> pon la distribución en el CRM, elige el modelo según el tipo de lead, escribe las excepciones antes de configurar, define un plazo de primer contacto con devolución automática a la fila y sigue el tiempo de respuesta, la tasa de contacto y la conversión por vendedor y por origen.</blockquote>
+
+<p>Si quieres ver otros proyectos de CRM y automatización en los que trabajé, están en mi <a href="../../index-es.html#experiencia">portafolio</a>.</p>
+                <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                <h3>¿Qué es la rotación de leads?</h3>
+                <p>Es la distribución automática en la que cada lead nuevo va al siguiente vendedor de una fila. Funciona bien en equipos pequeños, con leads parecidos entre sí.</p>
+                <h3>¿Qué modelo de distribución de leads elegir?</h3>
+                <p>Rotación simple para equipos pequeños y leads parecidos, rotación con peso cuando los vendedores tienen cargas o niveles distintos y distribución por criterio cuando el lead exige un conocimiento específico, como idioma o producto.</p>
+                <h3>¿Qué hacer con el lead que llega fuera de horario?</h3>
+                <p>Acuérdalo antes: puede entrar en la fila del día siguiente, ir a una guardia o pasar por una atención automática que califica y agenda. Lo importante es que la regla exista y esté escrita.</p>
+                <h3>¿Cómo evitar que el lead se enfríe en manos de un vendedor?</h3>
+                <p>Define un plazo de primer contacto. Si el responsable no registra el intento dentro de ese plazo, el CRM devuelve el lead a la fila automáticamente.</p>
+                <h3>¿Qué métricas seguir en la distribución de leads?</h3>
+                <p>El tiempo hasta el primer contacto, la tasa de contacto y la conversión por vendedor y por origen. Juntas muestran si el problema está en el canal, en la fila o en la atención.</p>
+                <h3>¿Por qué no dividir los leads por campañas de anuncios?</h3>
+                <p>Porque el presupuesto y los datos de aprendizaje quedan repartidos en campañas pequeñas, y cada canal termina siguiendo una regla distinta. En el CRM, la regla es una sola y el historial queda completo.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Profesional de marketing digital y periodista en Contagem, Brasil. Más de 5 años en SEO, medios pagados, CRM y contenido, y cubrió las elecciones de 2026 en Brasil para Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-es.html#resultados">Ver resultados</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html#contato">Contacto</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Sigue leyendo</h2>
+            <div class="grid">
+                <a class="card" href="segmentacion-en-el-crm-por-ciclo-de-vida.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Segmentación en el CRM: cómo dividir clientes por ciclo de vida</strong><span>Segmentar solo por datos de registro genera mensajes genéricos. Mira cómo dividir la base del CRM por ciclo de vida y qué comunicar en cada etapa.</span><small><time datetime="2026-10-22">22 de octubre de 2026</time> · 3 min de lectura</small></span></a>
+                <a class="card" href="como-medir-campana-de-crm-grupo-de-control.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Cómo medir si una campaña de CRM funcionó: línea de base y grupo de control</strong><span>La tasa de apertura no prueba resultados. Usa una línea de base, un grupo de control y un plazo definido para medir el efecto real de una campaña de CRM.</span><small><time datetime="2026-10-20">20 de octubre de 2026</time> · 4 min de lectura</small></span></a>
+                <a class="card" href="como-reactivar-clientes-inactivos-crm.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Cómo reactivar clientes inactivos en el CRM: flujo de win-back en 5 pasos</strong><span>Mira cómo armar un flujo de win-back para reactivar clientes y leads inactivos en el CRM: segmentación, mensaje, canales, salida fácil y medición.</span><small><time datetime="2026-10-19">19 de octubre de 2026</time> · 3 min de lectura</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">¿Hablamos?</p>
+            <p>Estoy abierto a oportunidades en marketing y contenido, remotas o en la región de Belo Horizonte.</p>
+            <p class="foot-links"><a href="../../index-es.html#contato">Contacto</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html">Portafolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

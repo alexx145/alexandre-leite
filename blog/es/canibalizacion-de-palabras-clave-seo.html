@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canibalización de palabras clave: cómo detectarla en tu web</title>
+    <meta name="description" content="Cómo encontrar en Search Console páginas del mismo sitio que compiten por la misma búsqueda y decidir entre unir, redirigir, diferenciar o ajustar enlaces.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/canibalizacao-de-palavras-chave-seo.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/keyword-cannibalization-seo.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/canibalizacao-de-palavras-chave-seo.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Canibalización de palabras clave: cómo detectarla en tu web">
+    <meta property="og:description" content="Cómo encontrar en Search Console páginas del mismo sitio que compiten por la misma búsqueda y decidir entre unir, redirigir, diferenciar o ajustar enlaces.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html#article", "headline": "Canibalización de palabras clave: cómo descubrir páginas de tu sitio que compiten por la misma búsqueda", "description": "Cómo encontrar en Search Console páginas del mismo sitio que compiten por la misma búsqueda y decidir entre unir, redirigir, diferenciar o ajustar enlaces.", "url": "https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html", "datePublished": "2026-11-11", "dateModified": "2026-11-11", "inLanguage": "es", "wordCount": 745, "articleSection": "SEO e IA", "keywords": "canibalización de palabras clave, keyword cannibalization, Google Search Console, consolidación de contenido, redirección 301, intención de búsqueda, SEO on-page", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/#blog", "name": "Blog de Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/blog/es/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Profesional de Marketing Digital y Periodista", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portafolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/es/"}, {"@type": "ListItem", "position": 3, "name": "Canibalización de palabras clave: cómo descubrir páginas de tu sitio que compiten por la misma búsqueda", "item": "https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/canibalizacion-de-palabras-clave-seo.html#faq", "mainEntity": [{"@type": "Question", "name": "¿Dos páginas que aparecen para la misma búsqueda siempre son canibalización?", "acceptedAnswer": {"@type": "Answer", "text": "No. Si cada página atiende una intención distinta y las dos se mantienen estables, hasta puede ser positivo. Es canibalización cuando se turnan y ninguna se afianza."}}, {"@type": "Question", "name": "¿Puedo usar canonical en lugar de redirigir?", "acceptedAnswer": {"@type": "Answer", "text": "El canonical es una sugerencia para Google y tiene sentido cuando las dos páginas deben seguir existiendo para el usuario. Si una ya no necesita existir, la redirección 301 es más clara."}}, {"@type": "Question", "name": "¿Cuánto tarda en verse el resultado después de unir páginas?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de la frecuencia con que Google rastrea el sitio. En general, conviene seguirlo algunas semanas, comparando el mismo período antes y después en la consulta principal."}}, {"@type": "Question", "name": "¿Necesito una herramienta paga para encontrar canibalización?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google Search Console y la búsqueda site: en Google resuelven la mayoría de los casos. Las herramientas pagas ayudan en sitios muy grandes."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-es.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navegación">
+                <a href="../../index-es.html">Portafolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-es.html#contato" class="nav-cta">Contacto</a><span class="lang-sw" aria-label="Idioma"><a href="../../blog/canibalizacao-de-palavras-chave-seo.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/keyword-cannibalization-seo.html" hreflang="en" lang="en">EN</a><a href="../../blog/es/canibalizacion-de-palabras-clave-seo.html" hreflang="es" lang="es" aria-current="true">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="Estás en"><a href="../../index-es.html">Portafolio</a> › <a href="./">Blog</a> › <span>SEO e IA</span></nav>
+            <span class="tag c-blue">SEO e IA</span>
+            <h1>Canibalización de palabras clave: cómo descubrir páginas de tu sitio que compiten por la misma búsqueda</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-es.html" rel="author">Alexandre Leite</a><span><time datetime="2026-11-11">11 de noviembre de 2026</time> · 4 min de lectura</span></p>
+            </div>
+            <aside class="quick" aria-label="Respuesta rápida">
+                <strong>Respuesta rápida</strong>
+                <p>La canibalización ocurre cuando dos o más páginas del mismo sitio intentan responder a la misma búsqueda y Google alterna entre ellas. Para encontrarla, filtra la consulta en Search Console y mira si varias URL reciben impresiones. Después elige una página principal: une el contenido y redirige la otra, o diferencia la intención de cada una y ajusta los enlaces internos.</p>
+            </aside>
+            <nav class="toc" aria-label="En este artículo">
+                <strong>En este artículo</strong>
+                <ol>
+                    <li><a href="#que-es-la-canibalizacion-de-palabras-clave">¿Qué es la canibalización de palabras clave?</a></li>
+                    <li><a href="#como-descubrir-si-esta-pasando">¿Cómo descubrir si está pasando?</a></li>
+                    <li><a href="#como-decidir-que-hacer-con-cada-pagina">¿Cómo decidir qué hacer con cada página?</a></li>
+                    <li><a href="#como-unir-dos-paginas-sin-perder-trafico">¿Cómo unir dos páginas sin perder tráfico?</a></li>
+                    <li><a href="#y-donde-entran-los-enlaces-internos">¿Y dónde entran los enlaces internos?</a></li>
+                    <li><a href="#la-canibalizacion-afecta-la-presencia-en-respuestas-de-ia">¿La canibalización afecta la presencia en respuestas de IA?</a></li>
+                    <li><a href="#como-evitar-que-vuelva-a-pasar">¿Cómo evitar que vuelva a pasar?</a></li>
+                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>Una señal común de canibalización es una consulta que sube y baja sin motivo aparente. Un día aparece un artículo del blog, al otro una página de servicio y después un artículo antiguo sobre el mismo tema. Google no sabe qué página de tu sitio es la mejor respuesta, y ninguna se afianza.</p>
+<p>Suele pasar en sitios que publican desde hace años sin un mapa de temas. Cada persona escribe sobre el tema del mes y, con el tiempo, aparecen tres o cuatro textos parecidos. Abajo está cómo encuentro y resuelvo estos casos.</p>
+
+<h2 id="que-es-la-canibalizacion-de-palabras-clave">¿Qué es la canibalización de palabras clave?</h2>
+<p>Es cuando páginas del mismo sitio compiten por la misma búsqueda y la misma intención. El problema no es tener dos páginas que mencionan el mismo término. Es tener dos páginas que intentan dar la misma respuesta a la misma persona.</p>
+<p>Una página sobre "qué es un CRM" y otra sobre "cómo elegir un CRM para inmobiliarias" pueden convivir bien, porque atienden momentos distintos. Dos artículos llamados "guía de CRM" y "todo sobre CRM" probablemente no.</p>
+
+<h2 id="como-descubrir-si-esta-pasando">¿Cómo descubrir si está pasando?</h2>
+<p>La forma más directa es el informe de rendimiento de Google Search Console:</p>
+<ol>
+<li>Filtra por la consulta que quieres analizar (o usa "la consulta contiene" para captar variaciones).</li>
+<li>Abre la pestaña de páginas.</li>
+<li>Si dos o más URL reciben impresiones relevantes para esa consulta, anótalas.</li>
+<li>Cambia el período a los últimos 3 a 6 meses y mira si las páginas se turnan en las posiciones.</li>
+</ol>
+<p>Otra revisión rápida: busca en Google <strong>site:tudominio.com</strong> seguido del tema. Si aparecen varias páginas con títulos casi iguales, conviene abrirlas una por una.</p>
+<blockquote>Varias páginas con impresiones para la misma búsqueda no son un problema por sí solas. Lo son cuando se turnan y ninguna gana fuerza.</blockquote>
+
+<h2 id="como-decidir-que-hacer-con-cada-pagina">¿Cómo decidir qué hacer con cada página?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Situación</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr><td>Dos páginas responden lo mismo y una es claramente mejor</td><td>Pasar lo útil a la mejor y redirigir la otra con 301</td></tr>
+<tr><td>Las páginas parecen iguales, pero podrían atender intenciones distintas</td><td>Reescribir títulos, introducción y enfoque para separar las intenciones</td></tr>
+<tr><td>Una página de servicio compite con un artículo del blog</td><td>Hacer que el artículo apunte a la página de servicio y quitarle la promesa comercial</td></tr>
+<tr><td>Página antigua sin tráfico y sin enlaces</td><td>Evaluar si conviene actualizarla, unirla a otra o eliminarla</td></tr>
+</tbody>
+</table></div>
+<p>Para elegir la página principal, miro cuatro cosas: cuál recibe más clics en la consulta, cuál tiene más enlaces de otros sitios, cuál está más alineada con lo que Google muestra en la primera página y cuál es más importante para el negocio.</p>
+
+<h2 id="como-unir-dos-paginas-sin-perder-trafico">¿Cómo unir dos páginas sin perder tráfico?</h2>
+<ul>
+<li><strong>Lleva el contenido útil:</strong> ejemplos, datos y preguntas que solo existían en la página que se va.</li>
+<li><strong>Redirige con 301:</strong> la URL antigua debe llevar directo a la principal, sin pasar por otras redirecciones.</li>
+<li><strong>Actualiza los enlaces internos:</strong> cambia los enlaces que apuntaban a la página antigua. No dependas solo de la redirección.</li>
+<li><strong>Saca la URL antigua del sitemap.</strong></li>
+<li><strong>Síguela durante algunas semanas:</strong> compara clics y posición de la consulta principal antes y después.</li>
+</ul>
+
+<h2 id="y-donde-entran-los-enlaces-internos">¿Y dónde entran los enlaces internos?</h2>
+<p>Los enlaces internos le dicen a Google qué página es la referencia del tema. Si tu menú, la página de inicio y varios artículos apuntan a páginas distintas usando el mismo texto ancla, refuerzas la confusión. Elige la página principal y haz que los textos relacionados apunten a ella con anclas que describan el tema.</p>
+
+<h2 id="la-canibalizacion-afecta-la-presencia-en-respuestas-de-ia">¿La canibalización afecta la presencia en respuestas de IA?</h2>
+<p>Puede afectarla de forma indirecta. Las herramientas de IA que buscan en la web tienden a citar páginas claras y completas sobre un tema. Cuando el contenido está repartido en varias páginas superficiales, ninguna se destaca como fuente. Una página principal bien organizada, con la respuesta directa al inicio, tiene más chances de usarse.</p>
+
+<h2 id="como-evitar-que-vuelva-a-pasar">¿Cómo evitar que vuelva a pasar?</h2>
+<p>Mantén una hoja de cálculo simple con cada página, la búsqueda principal que atiende y su intención. Antes de escribir un texto nuevo, busca esa consulta en la lista. Si ya existe una página para ella, el trabajo probablemente sea actualizar esa página, no crear otra.</p>
+                <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                <h3>¿Dos páginas que aparecen para la misma búsqueda siempre son canibalización?</h3>
+                <p>No. Si cada página atiende una intención distinta y las dos se mantienen estables, hasta puede ser positivo. Es canibalización cuando se turnan y ninguna se afianza.</p>
+                <h3>¿Puedo usar canonical en lugar de redirigir?</h3>
+                <p>El canonical es una sugerencia para Google y tiene sentido cuando las dos páginas deben seguir existiendo para el usuario. Si una ya no necesita existir, la redirección 301 es más clara.</p>
+                <h3>¿Cuánto tarda en verse el resultado después de unir páginas?</h3>
+                <p>Depende de la frecuencia con que Google rastrea el sitio. En general, conviene seguirlo algunas semanas, comparando el mismo período antes y después en la consulta principal.</p>
+                <h3>¿Necesito una herramienta paga para encontrar canibalización?</h3>
+                <p>No. Google Search Console y la búsqueda site: en Google resuelven la mayoría de los casos. Las herramientas pagas ayudan en sitios muy grandes.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Profesional de marketing digital y periodista en Contagem, Brasil. Más de 5 años en SEO, medios pagados, CRM y contenido, y cubrió las elecciones de 2026 en Brasil para Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-es.html#resultados">Ver resultados</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html#contato">Contacto</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Sigue leyendo</h2>
+            <div class="grid">
+                <a class="card" href="brief-de-contenido-seo-modelo.html"><span class="card-top c-blue">SEO e IA</span><span class="card-body"><strong>Brief de contenido para SEO: qué incluir antes de escribir cualquier artículo</strong><span>Qué poner en un brief de contenido para SEO: búsqueda principal, intención, preguntas, estructura, fuentes y enlaces, con un modelo para copiar.</span><small><time datetime="2026-11-08">8 de noviembre de 2026</time> · 3 min de lectura</small></span></a>
+                <a class="card" href="enlazado-interno-como-hacerlo.html"><span class="card-top c-blue">SEO e IA</span><span class="card-body"><strong>Enlazado interno: cómo conectar las páginas del sitio para Google y para el lector</strong><span>Cómo planificar enlaces internos: páginas pilar, texto ancla, páginas huérfanas y una rutina simple para revisar los enlaces con cada contenido nuevo.</span><small><time datetime="2026-11-06">6 de noviembre de 2026</time> · 4 min de lectura</small></span></a>
+                <a class="card" href="mejorar-ctr-organico-titulo-meta-description.html"><span class="card-top c-blue">SEO e IA</span><span class="card-body"><strong>Cómo mejorar el CTR orgánico: títulos y meta descriptions que ganan el clic</strong><span>Cómo encontrar páginas con muchas impresiones y pocos clics en Search Console y reescribir el título y la meta description para ganar el clic.</span><small><time datetime="2026-11-05">5 de noviembre de 2026</time> · 5 min de lectura</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">¿Hablamos?</p>
+            <p>Estoy abierto a oportunidades en marketing y contenido, remotas o en la región de Belo Horizonte.</p>
+            <p class="foot-links"><a href="../../index-es.html#contato">Contacto</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html">Portafolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

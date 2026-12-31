@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Distribute Leads Among Salespeople in Your CRM</title>
+    <meta name="description" content="Simple round robin, weighted or rule-based: how to choose the model, write exception rules and measure response time in lead distribution.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/como-distribuir-leads-entre-vendedores-no-crm.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/como-distribuir-leads-entre-vendedores-no-crm.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Distribute Leads Among Salespeople in Your CRM">
+    <meta property="og:description" content="Simple round robin, weighted or rule-based: how to choose the model, write exception rules and measure response time in lead distribution.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html#article", "headline": "How to Distribute Leads Among Salespeople in the CRM: Models, Rules and What to Track", "description": "Simple round robin, weighted or rule-based: how to choose the model, write exception rules and measure response time in lead distribution.", "url": "https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html", "datePublished": "2026-10-28", "dateModified": "2026-10-28", "inLanguage": "en", "wordCount": 872, "articleSection": "CRM and automation", "keywords": "how to distribute leads among salespeople, lead distribution in CRM, lead rotation, lead round robin, lead response time, CRM, sales follow-up", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/#blog", "name": "Alexandre Leite's blog", "url": "https://alexandreleite-mkt.vercel.app/blog/en/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Digital Marketing Professional and Journalist", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/en/"}, {"@type": "ListItem", "position": 3, "name": "How to Distribute Leads Among Salespeople in the CRM: Models, Rules and What to Track", "item": "https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/how-to-distribute-leads-among-salespeople-crm.html#faq", "mainEntity": [{"@type": "Question", "name": "What is lead rotation?", "acceptedAnswer": {"@type": "Answer", "text": "It's automatic distribution where each new lead goes to the next salesperson in a queue. It works well for small teams with similar leads."}}, {"@type": "Question", "name": "Which lead distribution model should you choose?", "acceptedAnswer": {"@type": "Answer", "text": "Simple round robin for small teams and similar leads, weighted round robin when salespeople have different workloads or levels and rule-based routing when the lead requires specific knowledge, like language or product."}}, {"@type": "Question", "name": "What do you do with a lead that comes in after hours?", "acceptedAnswer": {"@type": "Answer", "text": "Agree in advance: it can go into the next day's queue, to an on-call person or through an automated assistant that qualifies and books. What matters is that the rule exists and is written down."}}, {"@type": "Question", "name": "How do you keep a lead from going cold with one salesperson?", "acceptedAnswer": {"@type": "Answer", "text": "Set a first-contact deadline. If the owner doesn't log an attempt within that time, the CRM sends the lead back to the queue automatically."}}, {"@type": "Question", "name": "Which metrics should you track in lead distribution?", "acceptedAnswer": {"@type": "Answer", "text": "Time to first contact, contact rate and conversion by salesperson and by source. Together, they show whether the problem is in the channel, the queue or the follow-up."}}, {"@type": "Question", "name": "Why not split leads by ad campaign?", "acceptedAnswer": {"@type": "Answer", "text": "Because budget and learning data get scattered across small campaigns, and each channel ends up following a different rule. In the CRM, there's one rule and the history stays complete."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-en.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navigation">
+                <a href="../../index-en.html">Portfolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-en.html#contato" class="nav-cta">Contact</a><span class="lang-sw" aria-label="Language"><a href="../../blog/como-distribuir-leads-entre-vendedores-no-crm.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/how-to-distribute-leads-among-salespeople-crm.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../../blog/es/como-distribuir-leads-entre-vendedores-en-el-crm.html" hreflang="es" lang="es">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="You are here"><a href="../../index-en.html">Portfolio</a> › <a href="./">Blog</a> › <span>CRM and automation</span></nav>
+            <span class="tag c-navy">CRM and automation</span>
+            <h1>How to Distribute Leads Among Salespeople in the CRM: Models, Rules and What to Track</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-en.html" rel="author">Alexandre Leite</a><span><time datetime="2026-10-28">October 28, 2026</time> · 4 min read</span></p>
+            </div>
+            <aside class="quick" aria-label="Quick answer">
+                <strong>Quick answer</strong>
+                <p>To distribute leads among salespeople, do it in the CRM, not in the ad campaigns or in messaging groups. Choose between simple round robin, weighted round robin or rule-based routing, like language or region. Write down the exceptions and a first-contact deadline that sends the lead back to the queue, and track response time and conversion by salesperson.</p>
+            </aside>
+            <nav class="toc" aria-label="In this article">
+                <strong>In this article</strong>
+                <ol>
+                    <li><a href="#why-should-lead-distribution-live-in-the-crm">Why should lead distribution live in the CRM?</a></li>
+                    <li><a href="#what-are-the-most-common-distribution-models">What are the most common distribution models?</a></li>
+                    <li><a href="#how-do-you-set-the-rule-without-creating-conflict-on-the-tea">How do you set the rule without creating conflict on the team?</a></li>
+                    <li><a href="#what-should-you-track-once-distribution-is-live">What should you track once distribution is live?</a></li>
+                    <li><a href="#does-good-distribution-fix-conversion-on-its-own">Does good distribution fix conversion on its own?</a></li>
+                    <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>When a lead comes in and no one knows whose it is, someone responds late or no one responds. When two salespeople think the lead is theirs, the customer gets two different messages. Both problems have the same root: the distribution rule isn't clear, or it's in the wrong place.</p>
+<p>Below is how I organize lead distribution in the CRM, from the rotation criteria to tracking.</p>
+
+<h2 id="why-should-lead-distribution-live-in-the-crm">Why should lead distribution live in the CRM?</h2>
+<p><strong>Because the CRM is the only place that sees every lead, every salesperson and every contact's history at once.</strong> When the split happens in the campaign structure, in someone's inbox or in a messaging group, each channel follows its own rule and no one has the full picture.</p>
+<p>At a vehicle dealership in the U.S. where I worked, each salesperson had their own ad campaign, and leads were split there. We changed the logic: campaigns started being organized by what changes the message for the customer, and distribution among salespeople moved into the CRM. I wrote about the media side in <a href="meta-ads-campaign-structure-consolidation.html">Meta Ads campaign structure</a>.</p>
+
+<h2 id="what-are-the-most-common-distribution-models">What are the most common distribution models?</h2>
+<p><strong>The three most used are simple round robin, weighted round robin and rule-based routing.</strong> The choice depends on lead volume, team size and how much leads differ from each other.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Model</th><th>How it works</th><th>When to use it</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Simple round robin</td><td>Each lead goes to the next salesperson in line</td><td>Small team, similar leads</td><td>Skipping people who are off or busy with a customer</td></tr>
+<tr><td>Weighted round robin</td><td>People who convert more or work more hours get a bigger share</td><td>Teams with different workloads or levels</td><td>Reviewing the weights with data, not impressions</td></tr>
+<tr><td>Rule-based</td><td>Language, region, product or customer size decide the owner</td><td>Leads that require specific knowledge</td><td>Having a fallback rule for leads that don't fit</td></tr>
+</tbody>
+</table></div>
+<p>In practice, many teams combine the last two: first the rule (for example, the customer's language), then round robin within the group that handles that rule.</p>
+
+<h2 id="how-do-you-set-the-rule-without-creating-conflict-on-the-tea">How do you set the rule without creating conflict on the team?</h2>
+<p><strong>Write the rule before configuring it and agree with the team on what happens in each exception.</strong> Setting it up in the CRM is the easy part. What causes friction is the case no one anticipated.</p>
+<ol>
+<li><strong>Define what a new lead is.</strong> Does a contact already in the database go back to the salesperson who handled them, or into the rotation? Decide and write it down.</li>
+<li><strong>Agree on hours.</strong> Who gets a lead that comes in at night or on the weekend? The next day's queue, an on-call person or an automated assistant that qualifies and books.</li>
+<li><strong>Set a first-contact deadline.</strong> If the owner doesn't reach the lead within the agreed time, the lead goes back to the queue.</li>
+<li><strong>Handle absences.</strong> Vacation, days off and sick leave need to take the salesperson out of the rotation automatically, not depend on someone remembering.</li>
+<li><strong>Make clear who can transfer leads.</strong> Transfers without a record make the history disappear.</li>
+</ol>
+
+<h2 id="what-should-you-track-once-distribution-is-live">What should you track once distribution is live?</h2>
+<p><strong>Time to first contact, contact rate and conversion by salesperson and by source.</strong> These three numbers show whether the rule is working or whether leads are going cold in the queue.</p>
+<ul>
+<li><strong>Time to first contact:</strong> the gap between the lead entering the CRM and the first logged attempt. It's the indicator that exposes bottlenecks the most.</li>
+<li><strong>Contact rate:</strong> how many leads were actually reached, not just received.</li>
+<li><strong>Conversion by salesperson and by source:</strong> helps separate a channel problem from a follow-up problem.</li>
+</ul>
+<p>I tracked these numbers in a weekly dashboard built with SQL and Power BI, together with each channel's cost per lead. Seeing both ends together keeps you from blaming media for a lead that went cold in the queue, or blaming the salesperson for a lead that never fit. I showed how to set up a fair comparison in <a href="measure-crm-campaign-control-group.html">how to measure whether a CRM campaign worked</a>.</p>
+
+<h2 id="does-good-distribution-fix-conversion-on-its-own">Does good distribution fix conversion on its own?</h2>
+<p><strong>No. Distribution makes sure the lead reaches the right person fast; what happens next depends on follow-up and on the page that generated the contact.</strong> At the same dealership, lead-to-sale conversion rose 20% when we rebuilt the landing pages and standardized the salespeople's follow-up sequence. Organized distribution was the foundation for that work, not the whole work.</p>
+<p>A standard follow-up sequence usually has a few touchpoints, across different channels, with a clear next step in each one. It also makes follow-up comparable across salespeople, which makes the dashboard numbers more reliable.</p>
+
+<blockquote><strong>The short version:</strong> put distribution in the CRM, choose the model by lead type, write the exceptions before configuring, set a first-contact deadline with automatic return to the queue and track response time, contact rate and conversion by salesperson and by source.</blockquote>
+
+<p>To see other CRM and automation projects I've worked on, they're in my <a href="../../index-en.html#experiencia">portfolio</a>.</p>
+                <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+                <h3>What is lead rotation?</h3>
+                <p>It's automatic distribution where each new lead goes to the next salesperson in a queue. It works well for small teams with similar leads.</p>
+                <h3>Which lead distribution model should you choose?</h3>
+                <p>Simple round robin for small teams and similar leads, weighted round robin when salespeople have different workloads or levels and rule-based routing when the lead requires specific knowledge, like language or product.</p>
+                <h3>What do you do with a lead that comes in after hours?</h3>
+                <p>Agree in advance: it can go into the next day's queue, to an on-call person or through an automated assistant that qualifies and books. What matters is that the rule exists and is written down.</p>
+                <h3>How do you keep a lead from going cold with one salesperson?</h3>
+                <p>Set a first-contact deadline. If the owner doesn't log an attempt within that time, the CRM sends the lead back to the queue automatically.</p>
+                <h3>Which metrics should you track in lead distribution?</h3>
+                <p>Time to first contact, contact rate and conversion by salesperson and by source. Together, they show whether the problem is in the channel, the queue or the follow-up.</p>
+                <h3>Why not split leads by ad campaign?</h3>
+                <p>Because budget and learning data get scattered across small campaigns, and each channel ends up following a different rule. In the CRM, there's one rule and the history stays complete.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Digital marketing professional and journalist based in Contagem, Brazil. Five-plus years in SEO, paid media, CRM and content, and covered the 2026 Brazilian elections for Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-en.html#resultados">See results</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html#contato">Contact</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Keep reading</h2>
+            <div class="grid">
+                <a class="card" href="crm-lifecycle-segmentation.html"><span class="card-top c-navy">CRM and automation</span><span class="card-body"><strong>CRM Segmentation: How to Group Customers by Lifecycle Stage</strong><span>Segmenting only by profile data leads to generic messages. Here is how to split your CRM by lifecycle stage and what to say at each one.</span><small><time datetime="2026-10-22">October 22, 2026</time> · 3 min read</small></span></a>
+                <a class="card" href="measure-crm-campaign-control-group.html"><span class="card-top c-navy">CRM and automation</span><span class="card-body"><strong>How to Measure Whether a CRM Campaign Worked: Baseline and Control Group</strong><span>Open rate doesn’t prove results. Here is how to use a baseline, a control group and a set deadline to measure the real effect of a CRM campaign.</span><small><time datetime="2026-10-20">October 20, 2026</time> · 3 min read</small></span></a>
+                <a class="card" href="reactivate-inactive-customers-crm.html"><span class="card-top c-navy">CRM and automation</span><span class="card-body"><strong>How to Reactivate Inactive Customers in Your CRM: A 5-Step Win-Back Flow</strong><span>How to build a win-back flow to reactivate inactive customers and leads in your CRM: segmentation, message, channels, easy opt-out and measurement.</span><small><time datetime="2026-10-19">October 19, 2026</time> · 3 min read</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">Let's talk</p>
+            <p>I'm open to marketing and content roles, remote or in the Belo Horizonte area.</p>
+            <p class="foot-links"><a href="../../index-en.html#contato">Contact</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html">Portfolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>
