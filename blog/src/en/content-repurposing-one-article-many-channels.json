@@ -1,0 +1,34 @@
+{
+  "slug": "content-repurposing-one-article-many-channels",
+  "pt": "reaproveitamento-de-conteudo-um-artigo-varios-canais",
+  "title": "Content Repurposing: How to Turn One Article Into Many Channels",
+  "seo_title": "Content Repurposing: Turn One Article Into Many Channels",
+  "description": "How to turn one blog article into posts, carousels, emails and sales material without losing quality, and measure results by channel.",
+  "date": "2026-11-26",
+  "category": "Marketing",
+  "keywords": [
+    "content repurposing",
+    "repurposing",
+    "content marketing"
+  ],
+  "quick_answer": "Content repurposing means turning one core piece, like a well-researched article, into smaller formats for each channel: a LinkedIn post, an Instagram carousel, a newsletter, an FAQ and sales material. Adapt the format to each channel, link everything back to the full piece and track results with UTMs.",
+  "body_html": "<p>Many small marketing teams live in the same race: coming up with a new topic for every channel, every day. Blog, LinkedIn, Instagram, email and sales material, each with a different idea. By the end of the week, there's plenty of fatigue and little consistency.</p>\n<p>Content repurposing flips that logic. You invest time in one well-researched core piece and break it into smaller formats for each channel. The message stays consistent, the work goes further and each channel gets the format that works there.</p>\n\n<h2>What is content repurposing?</h2>\n<p>It's turning one core piece of content into several derived pieces, adapted to each channel and audience. It's not copying and pasting the same text everywhere. It's taking the same central idea and rewriting it in the format, length and tone each channel calls for.</p>\n\n<h2>Which content should be the core piece?</h2>\n<p>The core piece needs enough substance to yield several parts. Good candidates:</p>\n<ul>\n<li><strong>A complete blog article</strong>, built for a search with clear intent.</li>\n<li><strong>An interview with an expert</strong> from the company or the market.</li>\n<li><strong>A real case</strong>, with context, what was done and the result.</li>\n<li><strong>A webinar or presentation</strong>, which already has a script and data.</li>\n</ul>\n<p>A blog article is usually the best starting point, because it also works for SEO and can be cited in AI answers.</p>\n\n<h2>How do you break one article into several formats?</h2>\n<table>\n<tr><th>Channel</th><th>Format</th><th>What to take from the article</th></tr>\n<tr><td>LinkedIn</td><td>Short post or carousel</td><td>The main idea and a summarized step-by-step</td></tr>\n<tr><td>Instagram</td><td>Carousel or Reels</td><td>The steps on short slides or a 30 to 60 second script</td></tr>\n<tr><td>Email</td><td>Newsletter</td><td>The problem, one useful excerpt and the link to the full article</td></tr>\n<tr><td>Sales</td><td>Enablement material</td><td>Answers to questions and objections that come up in meetings</td></tr>\n<tr><td>Website</td><td>FAQ or service page</td><td>The frequently asked questions and the direct answer from the start of the text</td></tr>\n</table>\n\n<h2>What is the step-by-step to repurpose without losing quality?</h2>\n<ol>\n<li><strong>Write the core piece first.</strong> Research, examples and data live there. The other pieces come out of it.</li>\n<li><strong>List the ideas that stand on their own.</strong> Each step, data point or strong example can become a post.</li>\n<li><strong>Adapt the format, not just the length.</strong> On LinkedIn, a hook in the first line. On Instagram, short text per slide. In email, a reason to click.</li>\n<li><strong>Link the pieces back to the core content.</strong> A link in the comments, the bio or the email takes readers to the full version.</li>\n<li><strong>Spread it out over days or weeks.</strong> One article can feed several posts without feeling repetitive.</li>\n<li><strong>Track results by channel.</strong> Use UTMs on links to know where visits and leads come from.</li>\n</ol>\n\n<h2>Does AI help with repurposing?</h2>\n<p>A lot, especially for drafting different formats from the article. But review is still human: checking that the data is right, adjusting the brand tone and making sure each piece makes sense on its own. AI speeds up the breakdown; deciding what's worth publishing is up to you.</p>\n\n<h2>What mistakes should you avoid?</h2>\n<ul>\n<li><strong>Posting the same text on every channel:</strong> each platform has its own format and audience.</li>\n<li><strong>Repurposing shallow content:</strong> if the core piece is weak, every derived piece will be too.</li>\n<li><strong>Forgetting the link back:</strong> without it, the core piece loses visits and SEO loses strength.</li>\n<li><strong>Not measuring:</strong> without UTMs and tracking, you don't know which format brings results.</li>\n</ul>\n<p>One good core piece, broken down with judgment, goes further than five rushed pieces of content. That's how a lean team stays consistent without burning out.</p>",
+  "faq": [
+    {
+      "q": "Is content repurposing the same as reposting?",
+      "a": "No. Reposting is publishing the same text again. Repurposing is rewriting the same idea in the format, length and tone of each channel."
+    },
+    {
+      "q": "How many pieces can you get from one article?",
+      "a": "It depends on how deep the article is. A text with a step-by-step, examples and FAQs usually yields several posts, a carousel, a newsletter and excerpts for an FAQ or sales material."
+    },
+    {
+      "q": "Does repurposing content hurt SEO?",
+      "a": "No, as long as the derived pieces are adapted and link back to the main article. Avoid publishing identical texts on several pages of your own site."
+    },
+    {
+      "q": "How do you measure whether repurposing worked?",
+      "a": "Use UTMs on the links for each channel and track visits, time on page and leads from each format in GA4."
+    }
+  ]
+}

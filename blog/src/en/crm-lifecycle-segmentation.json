@@ -1,0 +1,38 @@
+{
+  "slug": "crm-lifecycle-segmentation",
+  "pt": "segmentacao-de-base-no-crm-ciclo-de-vida",
+  "title": "CRM Segmentation: How to Group Customers by Lifecycle Stage",
+  "seo_title": "CRM Lifecycle Segmentation: Group Customers by Stage",
+  "description": "Segmenting only by profile data leads to generic messages. Here is how to split your CRM by lifecycle stage and what to say at each one.",
+  "date": "2026-10-22",
+  "category": "CRM e automação",
+  "keywords": [
+    "CRM segmentation",
+    "customer segmentation",
+    "customer lifecycle",
+    "lifecycle marketing",
+    "nurture flows",
+    "retention",
+    "onboarding"
+  ],
+  "quick_answer": "Lifecycle segmentation groups contacts by where they are in their relationship with the company, such as new, active, at risk, inactive and lost, not just by profile data. Each stage gets its own goal and flow: teach at the start, add value in the middle and win back those who went quiet.",
+  "body_html": "<p>Many CRM databases are segmented by city, job title or price range. That data helps, but it says little about what the person needs to hear right now. A customer who bought yesterday and one who hasn't shown up in six months may share the same profile and need opposite messages.</p>\n<p>In this article, I show how I organize a database by lifecycle stage and what goes into each one.</p>\n\n<h2>What is lifecycle segmentation?</h2>\n<p><strong>It's splitting the database by where people are in their relationship with the company, using behavior: last purchase date, product usage, message opens and late payments.</strong> Profile data is still useful for personalization, but the stage defines the goal of the message.</p>\n\n<h2>What are the stages, and what should you say at each one?</h2>\n<table>\n<thead><tr><th>Stage</th><th>Signal in the CRM</th><th>Goal</th><th>Example action</th></tr></thead>\n<tbody>\n<tr><td>New</td><td>Recent first purchase or sign-up</td><td>Teach them to use it and confirm the choice</td><td>Welcome and onboarding in the first 90 days</td></tr>\n<tr><td>Active</td><td>Frequent purchases or usage</td><td>Add more value</td><td>Useful content, benefits, an upgrade at the right time</td></tr>\n<tr><td>At risk</td><td>Usage drop, first late payment, not opening messages</td><td>Prevent churn</td><td>A preventive flow built on recognition, not promotions</td></tr>\n<tr><td>Inactive</td><td>Months with no purchase or usage</td><td>Restart the conversation</td><td>A short win-back flow, starting from why they were interested</td></tr>\n<tr><td>Lost</td><td>Canceled or asked to leave</td><td>Respect and learn</td><td>An exit survey and, if allowed, spaced-out future contact</td></tr>\n</tbody>\n</table>\n\n<h2>How do you define the criteria for each stage?</h2>\n<p><strong>Use rules anyone on the team can apply the same way and the CRM can calculate on its own.</strong> \"Disengaged customer\" is vague. \"No purchase in the last 90 days and no email opens in the last 60\" is usable.</p>\n<ul>\n<li><strong>Pick a few signals.</strong> Recency, frequency and one usage indicator are usually enough to start.</li>\n<li><strong>Match the product cycle.</strong> For a monthly subscription, 30 days without usage is already a warning. For a car purchase, the interval is years.</li>\n<li><strong>Make stage changes automatic.</strong> Contacts move to a new stage on their own when their behavior changes, and enter the right flow.</li>\n</ul>\n\n<h2>How do you start with the database you already have?</h2>\n<ol>\n<li><strong>Export the database with three columns:</strong> last purchase or usage date, number of purchases and last message interaction date.</li>\n<li><strong>Assign each contact to a stage</strong> using the rules you wrote. A spreadsheet works at first.</li>\n<li><strong>Pick one stage to start with.</strong> At-risk contacts usually bring the fastest return, because they still remember the company.</li>\n<li><strong>Build a short flow for that stage</strong> and measure it against a control group before expanding to the others.</li>\n</ol>\n\n<h2>What mistakes should you avoid?</h2>\n<ul>\n<li><strong>Creating too many segments.</strong> Ten segments with no flow of their own are just filters. Start with five and one clear action for each.</li>\n<li><strong>Sending promotions to at-risk contacts.</strong> For people drifting away, recognition and usefulness usually work better than a discount.</li>\n<li><strong>Forgetting consent.</strong> Segmenting doesn't change privacy rules, like LGPD in Brazil or CAN-SPAM in the U.S. Every contact needs a legal basis and an easy way out.</li>\n<li><strong>Not measuring by stage.</strong> Track how many contacts move from one stage to another each month. That flow shows whether the strategy works.</li>\n</ul>\n\n<h2>Where does this view come from?</h2>\n<p>At a subscription SaaS company, I worked on retention, churn reduction, reactivation and win-back actions, with communication for each lifecycle stage. Later, at a vehicle dealership in the U.S., I set up the CRM as the central base, structured the journey from lead to sale and built segmented email and SMS flows, with reactivation flows for leads who went cold. In both models, segmenting by stage is what let us send fewer, more relevant messages.</p>",
+  "faq": [
+    {
+      "q": "What's the difference between profile segmentation and lifecycle segmentation?",
+      "a": "Profile segmentation groups people by who they are, like city or job title. Lifecycle segmentation groups them by where they are in the relationship, like new, active or at risk. The second defines the goal of the message; the first helps personalize it."
+    },
+    {
+      "q": "How many segments should you create in the CRM?",
+      "a": "Start with about five stages, each with its own goal and flow. Create new segments only when you have a different action for them."
+    },
+    {
+      "q": "What data should you use for lifecycle segmentation?",
+      "a": "Recency of the last purchase or usage, frequency and engagement signals, like message opens and late payments, are usually enough to start."
+    },
+    {
+      "q": "Does lifecycle segmentation work for small companies?",
+      "a": "Yes. Even a spreadsheet or a simple CRM can separate new, active and inactive customers by last purchase date, and that already makes messages more relevant."
+    }
+  ]
+}

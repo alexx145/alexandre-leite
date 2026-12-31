@@ -1,0 +1,36 @@
+{
+  "slug": "search-intent-seo",
+  "pt": "intencao-de-busca-seo",
+  "title": "Search Intent: How to Find What Users Want Before You Write",
+  "seo_title": "Search Intent: Find What Users Want Before You Write",
+  "description": "What search intent is, the four types and how to find the intent before writing, so your content ranks on Google and gets cited by AI.",
+  "date": "2026-12-14",
+  "category": "SEO e IA",
+  "keywords": [
+    "search intent",
+    "user intent",
+    "SEO",
+    "keyword research",
+    "AEO"
+  ],
+  "quick_answer": "Search intent is the goal behind a search: understand a topic, reach a website, compare options or buy. To find the intent, search the keyword and look at the type and format of pages on Google’s first page. Then write the content in the format that solves that goal.",
+  "body_html": "<p>Many blog topics start like this: someone finds a keyword with good search volume and asks for an article about it. The article is well written, with the keyword in the title and subheadings, and still doesn't rank. Most of the time, the problem isn't the writing. The text answers a question the person didn't ask.</p>\n<p>Search intent is what people want to solve when they type something into Google or ask an AI tool. Understanding it before writing is what separates content that shows up from content that just exists.</p>\n\n<h2>What is search intent?</h2>\n<p>It's the goal behind a search. Two people can type almost the same thing and want different results. Someone searching \"CRM\" may want to know what it is. Someone searching \"best CRM for real estate\" is already comparing options. Someone searching \"CRM pricing\" is close to deciding.</p>\n<p>Google tries to show the page that best solves that goal, not the one that repeats the keyword most. AI tools do something similar: they look for the passage that answers the question directly.</p>\n\n<h2>What are the types of search intent?</h2>\n<p>The most common split has four types:</p>\n<table>\n<tr><th>Type</th><th>What the person wants</th><th>Example</th><th>Format that usually works</th></tr>\n<tr><td>Informational</td><td>Understand a topic</td><td>what is lead scoring</td><td>Guide, explainer, step-by-step</td></tr>\n<tr><td>Navigational</td><td>Reach a website or brand</td><td>HubSpot login</td><td>The brand's own page</td></tr>\n<tr><td>Commercial</td><td>Compare before deciding</td><td>best email marketing tool</td><td>Comparison, list, review</td></tr>\n<tr><td>Transactional</td><td>Buy, hire or download</td><td>hire an SEO consultant</td><td>Service or product page</td></tr>\n</table>\n<p>Many searches mix types. What matters is finding which intent dominates.</p>\n\n<h2>How do you find the intent before writing?</h2>\n<h3>1. Search the keyword and look at the first page</h3>\n<p>This is the most reliable method. If the top results are guides, the search is informational. If they're product pages, it's transactional. If they're \"best of\" lists, it's commercial. Google has already tested what people prefer; the first page shows it.</p>\n<h3>2. Notice the format of the results</h3>\n<p>Beyond the type of page, look at the format: long text, video, short list, table, tool. If every result is a video, a 3,000-word article will hardly compete there.</p>\n<h3>3. Read the features on the results page</h3>\n<p>Boxes like \"People also ask,\" featured snippets and local results show the questions that come with the search. They become subheadings and FAQ questions.</p>\n<h3>4. Ask an AI tool and see what it answers</h3>\n<p>Asking the same question in ChatGPT, Gemini or Perplexity shows what kind of answer they consider useful and which sources they cite. That helps you see the angle your text is missing.</p>\n<h3>5. Cross-check with what sales and support hear</h3>\n<p>The questions that reach the sales team say a lot about your audience's real intent, including low-volume searches that tools don't even show. Combine that with <a href=\"pesquisa-de-palavras-chave-para-blog.html\">keyword research</a> and your topics get much sharper.</p>\n\n<h2>How do you match the content to the intent?</h2>\n<ul>\n<li><strong>Informational:</strong> start with a direct answer of two or three paragraphs and go deeper after. Use question-style subheadings.</li>\n<li><strong>Commercial:</strong> show selection criteria, compare honestly and say who each option is for.</li>\n<li><strong>Transactional:</strong> go straight to what people need to decide: what's included, how it works, timing, proof and the next step.</li>\n<li><strong>Navigational:</strong> in most cases, it isn't worth competing for another company's brand search.</li>\n</ul>\n\n<h2>What are common search intent mistakes?</h2>\n<ul>\n<li><strong>Picking topics by volume alone:</strong> the number is high, but the intent has nothing to do with what the company sells.</li>\n<li><strong>Selling too early:</strong> turning an informational article into a sales page makes people leave before they finish.</li>\n<li><strong>Ignoring format:</strong> writing an article when the search calls for a tool, a table or a video.</li>\n<li><strong>Mixing intents in one text:</strong> trying to explain, compare and sell on one page usually makes it weak at all three.</li>\n</ul>\n\n<h2>How do I apply this day to day?</h2>\n<p>Before any topic, I search the keyword on Google in an incognito window and note the type and format of the top results. If the intent doesn't match what the company offers, I change the keyword or the angle before writing a single line. That's how I worked on blog content for a B2B SaaS company: every article started from a real audience question and a funnel stage, not just a volume number.</p>\n\n<h2>What's the short version?</h2>\n<p>Volume tells you how many people search. Intent tells you what they want. Look at Google's first page, the format of the results, related questions and AI answers, and only then decide what to write. A text that answers the right question has a better chance of ranking and of <a href=\"como-ser-citado-por-ia-aeo.html\">being cited by AI</a>.</p>",
+  "faq": [
+    {
+      "q": "What's the difference between a keyword and search intent?",
+      "a": "The keyword is what the person types. The intent is what they want to solve with that search. Two similar keywords can have different intents, and the intent defines the format of the content."
+    },
+    {
+      "q": "How can you tell the intent of a search without a paid tool?",
+      "a": "Search the keyword on Google in an incognito window and look at the top results: the type of page, the format and the questions under \"People also ask.\" That already shows the dominant intent."
+    },
+    {
+      "q": "Can one page serve more than one intent?",
+      "a": "It can serve close intents, like explaining and comparing. But trying to explain, compare and sell on the same page usually makes the text weak. When in doubt, create separate pages and link them together."
+    },
+    {
+      "q": "Does search intent matter for AI answers too?",
+      "a": "Yes. AI tools look for the passage that answers the question directly. A text that starts with the answer and follows the right format for that question has a better chance of being cited."
+    }
+  ]
+}

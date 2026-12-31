@@ -1,0 +1,46 @@
+{
+  "slug": "how-to-get-cited-by-ai-aeo",
+  "pt": "como-ser-citado-por-ia-aeo",
+  "title": "How to Get Your Page Cited by AI: 6 Structure Fixes",
+  "seo_title": "How to Get Cited by AI: 6 AEO Fixes for Your Page",
+  "description": "AI cites the page that answers first, not the longest one. Here are 6 structure fixes (AEO) to get your content into AI-generated answers.",
+  "date": "2026-10-09",
+  "category": "SEO e IA",
+  "keywords": [
+    "AEO",
+    "GEO",
+    "SEO for AI",
+    "Answer Engine Optimization",
+    "get cited by AI",
+    "inverted pyramid",
+    "content marketing"
+  ],
+  "quick_answer": "To get a page cited by AI, put the answer right after a question-style subheading, in two or three sentences that make sense on their own. Cover one topic per section, use exact terms, show the source and date of your data and name the author. AI uses passages, not whole pages.",
+  "body_html": "<p>In AI search, the answer people see is usually stitched together from passages of several pages. ChatGPT, Gemini, Perplexity and Google's AI summaries read pages, pull out pieces and rewrite or cite the ones that solve the question. A piece only gets used when it makes sense on its own, outside the article it came from.</p>\n<p>That's why so many good pages get left out. The content is right, but the answer only shows up in the sixth paragraph, after a long intro. For a reader in a hurry, for a search engine and for AI, it might as well not exist.</p>\n\n<h2>What is AEO and why does structure matter so much?</h2>\n<p><strong>AEO (Answer Engine Optimization) is the work of preparing content to be used as an answer by AI assistants and search engines.</strong> You'll also see the term GEO (Generative Engine Optimization) for the same idea. It doesn't replace SEO: the page still needs to be found, crawled and trusted. What changes is how carefully each passage is written.</p>\n<p>In traditional SEO, the competition is for the position of the whole page. In an AI-generated answer, the competition is for a passage. A page can rank well and still not get cited, because none of its paragraphs answers the question directly and completely.</p>\n\n<h2>What are the 6 fixes I check on a page?</h2>\n<p>This is the list I use when I review content for SEO and AEO at the same time. None of it requires a paid tool.</p>\n<h3>1. A question in the subheading</h3>\n<p>Write the subheading the way a person would ask it. \"How does online ordering work?\" works better than \"How it works.\" A question in the subheading tells both the reader and the machine which doubt that section solves.</p>\n<h3>2. The answer right below it</h3>\n<p>Deliver the answer in the first two or three sentences after the subheading. Details, context and examples come next. If someone reads only that opening, they should already have their answer.</p>\n<h3>3. One topic per section</h3>\n<p>Each section covers one thing and stands on its own. Avoid phrases like \"as we saw above\" or \"as explained earlier.\" Outside the page, they mean nothing.</p>\n<h3>4. Exact terms</h3>\n<p>Use the name of the product, the category and the concept. Swap \"this solution\" and \"the tool\" for the real name. Pronouns and nicknames force AI to guess what you mean, and it may prefer a page that made it clear.</p>\n<h3>5. Source and date</h3>\n<p>Say where each data point came from and when the page was last updated. A number without a source hurts the reader's trust and gives AI a reason to skip the passage. If you don't have the source, write it without the number.</p>\n<h3>6. A named author</h3>\n<p>Show who wrote it and why that person knows the subject. A name, a role, one line of experience and a link to a professional profile are enough. Content without an author looks like content from nobody.</p>\n\n<h2>What does a section look like before and after?</h2>\n<p>The example below uses a common question on a restaurant software website. The content is the same in both versions. Only the order and the form change.</p>\n<table>\n<thead><tr><th>Element</th><th>Before</th><th>After</th></tr></thead>\n<tbody>\n<tr><td>Subheading</td><td>How it works</td><td>How does online ordering work?</td></tr>\n<tr><td>First sentence</td><td>Context about the delivery market</td><td>Customers pick their items, pay and track delivery on their phone</td></tr>\n<tr><td>Where the answer is</td><td>In the sixth paragraph</td><td>In the first two sentences</td></tr>\n<tr><td>How the product is named</td><td>\"This solution\"</td><td>Product and category name</td></tr>\n<tr><td>Data</td><td>Number with no source</td><td>Number with source and date</td></tr>\n<tr><td>Authorship</td><td>No byline</td><td>Name, role and author link</td></tr>\n</tbody>\n</table>\n\n<h2>Is it better to restructure a page or write a new one?</h2>\n<p><strong>In most cases, restructuring a page you already have pays off more than writing a new one from scratch.</strong> The old page has already been crawled, may have links pointing to it and usually has search history in Google Search Console. It just needs the answer in the right place.</p>\n<p>When I worked on content for a restaurant management SaaS, the site's organic positioning grew 30% with technical and content SEO. What I took from that work is that reviewing what was already published was a big part of the result. You can find this and other cases in the <a href=\"../#resultados\">results section of my portfolio</a>.</p>\n<p>A work order that works well:</p>\n<ol>\n<li>List the pages that already get impressions in Google Search Console.</li>\n<li>For each one, write down the main question it should answer.</li>\n<li>Check that the answer sits in the first sentences of the right section.</li>\n<li>Apply the 6 fixes and update the page date.</li>\n<li>Track it for a few weeks before changing it again.</li>\n</ol>\n\n<h2>What does journalism have to do with this?</h2>\n<p>Journalism calls this technique the inverted pyramid: the most important information comes first, and details follow in decreasing order of importance. It exists because readers can stop at any paragraph and still need to leave informed.</p>\n<p>I have a degree in journalism and use the same logic in content marketing. The question I ask when I review a text is simple: if someone reads only this section, will they get it? If the answer is yes, the passage works for the reader in a hurry, for the search engine and for AI.</p>\n<blockquote>The short version: a question in the subheading, the answer in the first sentences, one topic per section, exact terms, a dated source and a named author.</blockquote>",
+  "faq": [
+    {
+      "q": "What is AEO?",
+      "a": "AEO (Answer Engine Optimization) is preparing content to be used as an answer by AI assistants and search engines. In practice, it means writing direct, complete answers that are easy to extract, right below question-style subheadings."
+    },
+    {
+      "q": "Does AEO replace SEO?",
+      "a": "No. The page still needs to be crawled, indexed and trusted, which is SEO's job. AEO adds care for how each passage is written, so it can be cited outside the page."
+    },
+    {
+      "q": "What's the difference between AEO and GEO?",
+      "a": "Both terms describe the same idea: optimizing content for AI-generated answers. GEO stands for Generative Engine Optimization. The name varies among professionals, but the practices are the same."
+    },
+    {
+      "q": "Does long content help you get cited by AI?",
+      "a": "Length alone doesn't help. What counts is having a passage that answers the question directly and makes sense on its own. A long text with the answer buried in the middle tends to lose to a shorter one that answers first."
+    },
+    {
+      "q": "Do I need to rewrite my whole site?",
+      "a": "No. Start with the pages that already get impressions in Google Search Console and restructure each one: a question in the subheading, the answer in the first sentences, source, date and author. Restructuring usually pays off more than creating new pages."
+    },
+    {
+      "q": "How can I tell if an AI tool is citing my page?",
+      "a": "Ask AI tools the questions your audience would ask and see which sources show up. It's also worth tracking question-style queries in Google Search Console and referral traffic from AI assistants in your analytics tool."
+    }
+  ]
+}

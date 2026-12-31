@@ -1,0 +1,42 @@
+{
+  "slug": "ai-agent-for-lead-qualification",
+  "pt": "agente-de-ia-para-qualificar-leads",
+  "title": "AI Agent for Lead Qualification: What to Define Before You Turn It On",
+  "seo_title": "AI Agent for Lead Qualification: What to Define First",
+  "description": "AI applies the criteria you wrote. Here are the 6 things you need to define before putting an AI agent in charge of qualifying leads.",
+  "date": "2026-10-09",
+  "category": "CRM e automação",
+  "keywords": [
+    "AI agent",
+    "lead qualification",
+    "lead scoring",
+    "CRM",
+    "conversational AI",
+    "marketing and sales",
+    "BANT"
+  ],
+  "quick_answer": "Before putting an AI agent on lead qualification, write down six things: the sales-ready criteria agreed with sales, the few questions that change the next step, the handoff rule to a salesperson, the limits of what AI won’t answer, a notice that the person is talking to AI and a weekly review of conversations.",
+  "body_html": "<p>An AI agent to qualify leads has become a common request in marketing. The risk is turning the tool on before defining what a good lead is. In that case, AI just repeats the confusion, faster.</p>\n<p>In this article, I show what I define before putting an agent in conversation with real contacts.</p>\n\n<h2>What does an AI agent do in lead qualification?</h2>\n<p><strong>A lead qualification AI agent talks to the contact, asks the agreed questions, classifies the lead against a set of criteria and routes the ready ones to a salesperson.</strong> It doesn't decide on its own what a good lead is. It applies the rule the team wrote.</p>\n<p>The main gain is response time. Someone who fills out a form at night or on the weekend gets an answer right away, and the salesperson starts the day with the conversations already summarized.</p>\n\n<h2>What are the 6 definitions that come before the tool?</h2>\n<h3>1. Written criteria</h3>\n<p>Profile, need and buying timeline, agreed with sales. If marketing and sales disagree on what a ready lead is, AI will inherit that disagreement. Known models, like BANT (budget, authority, need and timeline), are a good starting point.</p>\n<h3>2. Few questions</h3>\n<p>Only the ones that change the next step. If the answer doesn't change where the lead goes, the question doesn't need to exist.</p>\n<h3>3. Handoff rule</h3>\n<p>Define when the lead goes to a salesperson and with what summary of the conversation. The salesperson shouldn't have to ask again what the person already answered.</p>\n<h3>4. Limits</h3>\n<p>List what AI won't answer, like final pricing, contract terms and delivery dates. In those cases, it says a specialist will continue the conversation.</p>\n<h3>5. Transparency</h3>\n<p>The person knows they're talking to AI and can ask for a human at any time. Hiding it hurts trust when the contact notices.</p>\n<h3>6. Weekly review</h3>\n<p>Read real conversations and compare AI's classification with what sales found. That review is where you discover badly worded questions and criteria that need adjusting.</p>\n\n<h2>How do you write sales-ready lead criteria?</h2>\n<p><strong>Write the criteria in sentences anyone on the team can apply the same way.</strong> Terms like \"hot lead\" don't work, because every salesperson reads them differently.</p>\n<table>\n<thead><tr><th>Dimension</th><th>Vague</th><th>Usable</th></tr></thead>\n<tbody>\n<tr><td>Profile</td><td>Customer with potential</td><td>Company in a segment we serve, in our service area</td></tr>\n<tr><td>Need</td><td>Showed interest</td><td>Described a problem the product solves</td></tr>\n<tr><td>Timing</td><td>Wants to buy soon</td><td>Plans to decide within 30 days</td></tr>\n<tr><td>Next step</td><td>Pass to sales</td><td>Book a visit or meeting with a date and time</td></tr>\n</tbody>\n</table>\n\n<h2>How do you know the agent is working?</h2>\n<p>Look at what happens after the handoff, not just at the volume of conversations. Three numbers help:</p>\n<ul>\n<li>Time to first response to the lead.</li>\n<li>Share of handed-off leads that sales accepts as ready.</li>\n<li>Lead-to-sale conversion, compared with the previous period.</li>\n</ul>\n<p>If sales rejects many leads AI marked as ready, the problem is in the criteria or the questions, not the tool.</p>\n\n<h2>What did I learn using an AI agent in sales?</h2>\n<p>I worked with a vehicle dealership in the U.S. where I set up and trained a conversational AI agent to qualify contacts after hours and book store visits. Together with rebuilt landing pages and a standardized follow-up sequence for the salespeople, lead-to-sale conversion rose 20%. The case is in my <a href=\"../#resultados\">portfolio results</a>.</p>\n<p>What I took from that work is that marketing and sales need to use the same definition of a ready lead, and that comes before any tool. The page that captures the contact matters too: I wrote about it in <a href=\"custo-por-lead-alto-landing-page.html\">6 landing page checks before you raise the budget</a>.</p>\n<blockquote>The short version: AI scales the process. The criteria are still the team's decision.</blockquote>",
+  "faq": [
+    {
+      "q": "What is lead qualification?",
+      "a": "It's the process of checking whether a contact has the profile, need and buying timeline to be handled by a salesperson. It keeps the sales team from spending time on contacts who aren't ready yet."
+    },
+    {
+      "q": "Does AI replace the salesperson in qualification?",
+      "a": "No. AI handles the first contact, collects the agreed information and routes the ready leads. Negotiation, exceptions and decisions about the criteria stay with people."
+    },
+    {
+      "q": "Do I need to say the conversation is handled by AI?",
+      "a": "It's the practice I recommend. Telling people they're talking to AI and offering the option of a human agent preserves trust and avoids frustration."
+    },
+    {
+      "q": "What is BANT?",
+      "a": "It's a qualification model that checks four points: Budget, Authority to decide, Need and Timeline. It can be adapted to each company's sales cycle."
+    },
+    {
+      "q": "How often should I review the agent's conversations?",
+      "a": "Every week, at least at the start. Reading real conversations and comparing AI's classification with feedback from sales quickly shows what to adjust in the questions and criteria."
+    }
+  ]
+}

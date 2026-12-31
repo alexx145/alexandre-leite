@@ -1,0 +1,38 @@
+{
+  "slug": "structured-data-schema-seo-ai",
+  "pt": "dados-estruturados-schema-seo-e-ia",
+  "title": "Structured Data for SEO and AI: What to Mark Up First on Your Site",
+  "seo_title": "Structured Data for SEO and AI: What to Mark Up First",
+  "description": "Schema is no magic, but it helps Google and AI understand who you are. Here is which structured data to mark up first and how to validate it.",
+  "date": "2026-10-21",
+  "category": "SEO e IA",
+  "keywords": [
+    "structured data",
+    "schema markup",
+    "schema.org",
+    "SEO for AI",
+    "GEO",
+    "AEO",
+    "JSON-LD"
+  ],
+  "quick_answer": "Start with the structured data that describes who is behind the site: Organization or Person on the homepage, Article on posts with author and date, and BreadcrumbList for navigation. Use JSON-LD, mark up only what appears on the page and validate it with Google’s tools before publishing.",
+  "body_html": "<p>Structured data is a block of code that describes a page's content in a language search engines and AI systems understand without ambiguity. It won't put anyone at the top on its own, but it lowers the chance of your site being misread.</p>\n<p>In this article, I show where I start when I mark up a site.</p>\n\n<h2>What is structured data?</h2>\n<p><strong>Structured data is information about the page organized in the Schema.org vocabulary, usually in JSON-LD format.</strong> Instead of the search engine inferring that a text is an article, that a name is the author and that a date is the publication date, you state it explicitly.</p>\n<p>JSON-LD sits in a script block separate from the visible HTML. That makes maintenance easier, because you don't need to touch the layout to mark up the content.</p>\n\n<h2>Why does it matter for AI search?</h2>\n<p><strong>AI-generated answers depend on understanding entities: who the company is, who wrote it, what the page is about.</strong> Structured data makes those relationships clear and consistent across the site's pages.</p>\n<p>It doesn't guarantee a citation in tools like Google AI Overviews, ChatGPT or Perplexity. What makes it into an answer still depends on content being useful, direct and trustworthy. Markup helps the machine connect that content to the right person or company.</p>\n\n<h2>What should you mark up first?</h2>\n<table>\n<thead><tr><th>Type</th><th>Where to use it</th><th>What it declares</th></tr></thead>\n<tbody>\n<tr><td>Organization or Person</td><td>Homepage</td><td>Name, logo or photo, website, official profiles (sameAs)</td></tr>\n<tr><td>Article or BlogPosting</td><td>Each post</td><td>Title, author, publication and update dates</td></tr>\n<tr><td>BreadcrumbList</td><td>Inner pages</td><td>Where the page sits in the site structure</td></tr>\n<tr><td>Product or Service</td><td>Commercial pages</td><td>What is sold and by whom</td></tr>\n<tr><td>LocalBusiness</td><td>Business with a physical address</td><td>Address, hours, service area</td></tr>\n</tbody>\n</table>\n<h3>Start with the main entity</h3>\n<p>Organization or Person on the homepage is the foundation. The sameAs field links the site to official profiles, like LinkedIn and Instagram, and helps separate you from people with the same name.</p>\n<h3>Then author and date on every article</h3>\n<p>A named author and an update date are simple trust signals. Link the article's author to the same Person entity on the homepage, so everything points to the same person.</p>\n\n<h2>What mistakes should you avoid?</h2>\n<ul>\n<li><strong>Marking up what isn't on the page.</strong> Reviews, prices or questions visitors can't see may be treated as spam.</li>\n<li><strong>Different information across pages.</strong> A company name written three ways confuses more than it helps.</li>\n<li><strong>Expecting a guaranteed visual result.</strong> Google decides when to show rich results and has already limited some types, like FAQ results, to a few sites.</li>\n<li><strong>Publishing without validating.</strong> One syntax error makes the whole block get ignored.</li>\n</ul>\n\n<h2>How long does it take to see an effect?</h2>\n<p><strong>The search engine needs to crawl the page again to read the markup, which can take from days to a few weeks.</strong> So it makes no sense to judge the result the next day.</p>\n<p>The most practical signals to track are three: the markup shows up without errors in Search Console, the important pages are indexed and the way your site is described in search and in AI answers gets more accurate over time. If an AI tool describes your company with the wrong name or a service you don't offer, review the main entity and the profiles linked to it.</p>\n\n<h2>How do you validate the markup?</h2>\n<p><strong>Test each page type in Google's Rich Results Test and in the Schema.org validator before publishing.</strong> Then follow the enhancement reports in Google Search Console to catch errors that show up over time.</p>\n<p>On my portfolio, every page has the Person entity linked to official profiles, and every blog article declares author, dates, breadcrumb trail and FAQs. It's work done once in the site template that applies to every new page.</p>",
+  "faq": [
+    {
+      "q": "Does structured data improve rankings?",
+      "a": "Not directly. It helps the search engine understand the page and can enable rich results, which tend to improve click-through rate. Rankings still depend on the content and the site's authority."
+    },
+    {
+      "q": "Which structured data format should you use?",
+      "a": "JSON-LD is the format Google recommends and the easiest to maintain, because it sits apart from the page's visible HTML."
+    },
+    {
+      "q": "Does schema help you show up in ChatGPT and AI Overviews?",
+      "a": "It helps the machine understand who the author is and what the page is about, but it doesn't guarantee a citation. Direct, useful and trustworthy content is still the main factor."
+    },
+    {
+      "q": "How do you know if your schema is working?",
+      "a": "Validate each page template with Google's and Schema.org's tools and follow the enhancement reports in Google Search Console."
+    }
+  ]
+}

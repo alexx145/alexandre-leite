@@ -1,0 +1,38 @@
+{
+  "slug": "ai-traffic-in-ga4-chatgpt-perplexity",
+  "pt": "trafego-de-ia-no-ga4-chatgpt-perplexity",
+  "title": "AI Traffic in GA4: How to Separate Visits From ChatGPT, Perplexity and Gemini",
+  "seo_title": "AI Traffic in GA4: Track ChatGPT, Perplexity and Gemini",
+  "description": "How to create an AI assistants channel in GA4, what goes into it, what stays out and why part of those visits shows up as direct traffic.",
+  "date": "2026-10-27",
+  "category": "SEO e IA",
+  "keywords": [
+    "AI traffic in GA4",
+    "ChatGPT traffic in Google Analytics",
+    "GA4 custom channel group",
+    "Perplexity",
+    "SEO for AI",
+    "GEO",
+    "AEO"
+  ],
+  "quick_answer": "In GA4, create a custom channel group with an \"AI assistants\" channel where the source matches a regex with chatgpt.com, perplexity.ai and gemini.google.com, and place it above Referral. The number is a floor: clicks without a referrer land in Direct, and AI Overviews stay in Google organic.",
+  "body_html": "<p>Anyone working in SEO today hears the same question from leadership: how much of our traffic already comes from ChatGPT, Perplexity and other assistants? In GA4's default report, the answer is hidden inside Referral, mixed with any site that links to you.</p>\n<p>You can fix that in a few minutes with a custom channel group. Below is the step-by-step, the list of sources I use as a starting point and the limits of that number, which matter as much as the number itself.</p>\n\n<h2>Where does AI traffic show up in GA4 today?</h2>\n<p><strong>By default, most of it lands in Referral, and some of it lands in Direct.</strong> When someone clicks a link inside an assistant's answer, the browser usually passes the source site (the referrer), and GA4 classifies the session as a referral from chatgpt.com, perplexity.ai and so on.</p>\n<p>To see what's already in your account, open Reports &gt; Acquisition &gt; Traffic acquisition, switch the primary dimension to Session source/medium and look for those domains. Write down the exact sources that appear: they go into the new channel's rule.</p>\n\n<h2>How do you create an AI assistants channel in GA4?</h2>\n<p>The path is Admin &gt; Data display &gt; Channel groups &gt; Create new channel group. Google explains the classification rules in its help article on <a href=\"https://support.google.com/analytics/answer/9756891?hl=en\" target=\"_blank\" rel=\"noopener\">default and custom channel groups</a>.</p>\n<ol>\n<li><strong>Start from the default group.</strong> The new group already comes with GA4's channels (Organic Search, Referral, Direct and so on). You'll only add one.</li>\n<li><strong>Add a new channel.</strong> Give it a clear name, like \"AI assistants.\"</li>\n<li><strong>Set the condition.</strong> Dimension Source, match type \"matches regex\" and an expression with the domains separated by a vertical bar. A starting point: <code>chatgpt\\.com|chat\\.openai\\.com|perplexity\\.ai|gemini\\.google\\.com|copilot\\.microsoft\\.com|claude\\.ai</code>.</li>\n<li><strong>Place the channel above Referral.</strong> GA4 assigns each session to the first channel whose rule it meets. If Referral comes first, it keeps those visits. Use Reorder, drag the channel up and save the group.</li>\n<li><strong>Use the group in reports.</strong> In the Traffic acquisition report, switch the dimension to your custom group. It also works in Explorations.</li>\n</ol>\n<p>Review the source list from time to time. Assistants change domains and new ones appear, and a forgotten rule starts counting less than it should.</p>\n\n<h2>What doesn't this number show?</h2>\n<p><strong>It shows the minimum, not the total.</strong> Three things stay out:</p>\n<ul>\n<li><strong>Clicks without a referrer.</strong> Mobile apps and some browsers don't pass the source. Those sessions land in Direct, with no sign that they came from AI.</li>\n<li><strong>Google's AI Overviews and AI Mode.</strong> Clicks from AI summaries in search arrive as Google organic search. GA4 has no way to separate them from the rest of organic.</li>\n<li><strong>People who read the answer and didn't click.</strong> Often the assistant answers the question and mentions your brand, but the person only visits later by searching your name. That effect shows up as more branded search and direct traffic, not as AI referrals.</li>\n</ul>\n\n<h2>Why can ChatGPT traffic drop overnight in the report?</h2>\n<p><strong>Because the classification depends on how the assistant builds the link, and that changes without notice.</strong> Since 2025, ChatGPT adds the parameter utm_source=chatgpt.com to many of the links it shows, which helps GA4 recognize the source.</p>\n<p>In October 2026, during the GPT-6 launch, those links went a few days without the tag and without a referrer, and the visits ended up in Direct. <a href=\"https://seroundtable.com/utm-parameters-missing-chatgpt-42299.html\" target=\"_blank\" rel=\"noopener\">Search Engine Roundtable</a> reported the change, which was later treated as a bug, and the tag came back. Anyone watching only the AI channel saw a drop that didn't really happen.</p>\n<p>The practical lesson: track the AI channel together with Direct. If one falls and the other rises in the same period, it's most likely a tracking issue, not a real loss of visits.</p>\n\n<h2>How do you report AI traffic to leadership?</h2>\n<p>I split the report into three parts, so no one mistakes one part for the whole:</p>\n<ul>\n<li><strong>Measured visits:</strong> sessions, engagement and conversions from the AI assistants channel, with the caveat that it's a floor.</li>\n<li><strong>Indirect signals:</strong> the trend in branded search in Search Console and in direct traffic to the pages that usually get cited.</li>\n<li><strong>Presence in answers:</strong> a fixed set of questions from your market, tested every month in the main assistants, noting whether the brand shows up and which page is cited.</li>\n</ul>\n<p>To improve your chances of being cited, page structure matters a lot. I wrote about it in <a href=\"como-ser-citado-por-ia-aeo.html\">how to get your page cited by AI</a> and about <a href=\"dados-estruturados-schema-seo-e-ia.html\">structured data for SEO and AI</a>.</p>\n\n<h2>What's the short version?</h2>\n<p>A custom channel group pulls AI assistant traffic out of Referral and gives you a number to track. It takes a few minutes to set up, but it needs to be read carefully: it's a floor, it doesn't include AI Overviews and it depends on how each assistant builds links. Measured together with Direct and branded search, it already answers most of leadership's question.</p>",
+  "faq": [
+    {
+      "q": "Where is ChatGPT traffic in Google Analytics 4?",
+      "a": "By default, in the Referral channel, with chatgpt.com as the source. Clicks without a referrer, common in apps, show up as Direct."
+    },
+    {
+      "q": "Can you measure clicks from AI Overviews in GA4?",
+      "a": "Not separately. Those clicks arrive as Google organic search and stay mixed with the rest of organic."
+    },
+    {
+      "q": "Why does the AI channel need to sit above Referral?",
+      "a": "Because GA4 assigns each session to the first channel whose rule it meets. If Referral comes first, it keeps the assistants' visits."
+    },
+    {
+      "q": "Which sources should you include in the rule?",
+      "a": "Start with the ones already showing in your acquisition report, like chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com and claude.ai, and review the list periodically."
+    }
+  ]
+}

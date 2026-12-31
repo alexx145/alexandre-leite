@@ -1,0 +1,38 @@
+{
+  "slug": "seo-content-brief-template",
+  "pt": "briefing-de-conteudo-seo-modelo",
+  "title": "SEO Content Brief: What to Include Before Writing Any Article",
+  "seo_title": "SEO Content Brief: What to Include, With a Template",
+  "description": "What to put in an SEO content brief: main query, intent, questions to answer, structure, sources and links, with a template you can copy.",
+  "date": "2026-11-08",
+  "category": "SEO e IA",
+  "keywords": [
+    "content brief",
+    "SEO content brief",
+    "SEO brief",
+    "search intent",
+    "content assignment",
+    "SEO for AI",
+    "content production"
+  ],
+  "quick_answer": "An SEO content brief defines, before writing, the main query, the searcher’s intent, the questions the text must answer, the subheading structure, the sources and the internal links. It prevents generic articles, cuts rework in review and makes clear to the writer what the page must deliver to compete.",
+  "body_html": "<p>Many articles that don't rank share the same problem: they were written without anyone deciding first what the page needed to solve. The writer gets only a topic, like \"write about email marketing,\" and delivers a correct text that looks like a hundred others that already exist.</p>\n<p>The brief is the step that fixes this. It works like the assignment in journalism: before reporting and writing, someone defines the angle, what needs to be answered and with which sources. Below is what I put in an SEO brief.</p>\n\n<h2>What does a content brief need to include?</h2>\n<table>\n<thead><tr><th>Field</th><th>What to define</th></tr></thead>\n<tbody>\n<tr><td>Main query</td><td>The search the page wants to answer, the way people type it</td></tr>\n<tr><td>Intent</td><td>Learn, compare, choose a vendor or solve a problem right now</td></tr>\n<tr><td>Reader</td><td>Who searches and what they already know about the topic</td></tr>\n<tr><td>Direct answer</td><td>The answer in two or three sentences, which will open the text</td></tr>\n<tr><td>Questions</td><td>The related questions the text needs to cover</td></tr>\n<tr><td>Structure</td><td>The subheadings, ideally written as questions</td></tr>\n<tr><td>Sources</td><td>Data, studies, experts or official documentation to use</td></tr>\n<tr><td>Links</td><td>Internal pages the text points to and pages that will point to it</td></tr>\n<tr><td>Call to action</td><td>The next step the reader should take</td></tr>\n</tbody>\n</table>\n\n<h2>How do you find the search intent?</h2>\n<p>Search the main query on Google and look closely at the first page. If guides and articles show up, the intent is to learn. If comparisons and tool lists show up, the person is choosing. If service pages and stores show up, they want to hire or buy.</p>\n<p>Writing a guide for a search where Google shows service pages rarely works, no matter how good the text is. The brief should record that reading, so the writer doesn't head in the wrong direction.</p>\n\n<h2>Where do you get the questions the text needs to answer?</h2>\n<ul>\n<li><strong>Google Search Console:</strong> queries that already bring impressions to similar pages on your site.</li>\n<li><strong>\"People also ask\":</strong> the question box on the results page.</li>\n<li><strong>Sales and support teams:</strong> the questions customers ask before buying are often the best topics.</li>\n<li><strong>AI tools:</strong> ask ChatGPT or Perplexity about the topic and see which subtopics show up. Use it as a starting point, not as a source.</li>\n</ul>\n\n<h2>Why does the direct answer go in the brief?</h2>\n<p>Because it's the most important part of the text and the easiest to get wrong. When the planner writes the answer in two or three sentences, it becomes clear whether the topic is well understood. That answer opens the article, helps readers in a hurry and increases the chance of the page being used as a source in AI summaries.</p>\n<blockquote>If you can't write the answer in three sentences in the brief, the article isn't ready to be written.</blockquote>\n\n<h2>How much detail should the structure have?</h2>\n<p>Enough for the writer to know what to cover, without boxing in the text. A list of subheadings with one line explaining what each section should answer is usually enough. Also note what stays out, to avoid detours: if the article is about an email flow for inactive customers, it doesn't need to explain what email marketing is.</p>\n\n<h2>What does a brief template look like?</h2>\n<ol>\n<li><strong>Main query:</strong> ...</li>\n<li><strong>Secondary queries:</strong> ...</li>\n<li><strong>Intent:</strong> learn / compare / hire / solve now</li>\n<li><strong>Reader:</strong> who they are and what they already know</li>\n<li><strong>Direct answer (up to 60 words):</strong> ...</li>\n<li><strong>Subheadings and what each one answers:</strong> ...</li>\n<li><strong>What stays out:</strong> ...</li>\n<li><strong>Required sources:</strong> ...</li>\n<li><strong>Internal links (outgoing and incoming):</strong> ...</li>\n<li><strong>Call to action:</strong> ...</li>\n<li><strong>How we'll measure it:</strong> main query, clicks and conversions for the page</li>\n</ol>\n<p>A brief like this takes 20 to 40 minutes to put together. That time comes back in review: the text arrives closer to what it needed to be, and the conversation between planner and writer gets more focused.</p>",
+  "faq": [
+    {
+      "q": "Who should write the content brief?",
+      "a": "Someone who knows the SEO strategy and the business, usually the SEO analyst or the content lead. The writer can suggest changes, but the main query and the intent should be set beforehand."
+    },
+    {
+      "q": "Is a content brief useful for AI-written content?",
+      "a": "Even more so. Without a clear brief, AI tends to produce generic text. With the query, intent, questions, sources and structure defined, the draft comes out closer to what the page needs."
+    },
+    {
+      "q": "Should the brief set the article length?",
+      "a": "It's better to define what needs to be answered than a word count. The right length is whatever it takes to cover the questions clearly."
+    },
+    {
+      "q": "Do I need a paid tool to build a brief?",
+      "a": "No. Google Search Console, Google's own results page and conversations with the sales team already provide enough material for most briefs."
+    }
+  ]
+}

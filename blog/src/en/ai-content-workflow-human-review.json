@@ -1,0 +1,38 @@
+{
+  "slug": "ai-content-workflow-human-review",
+  "pt": "fluxo-de-conteudo-com-ia-revisao-humana",
+  "title": "AI Content Workflow: How to Use AI Without Losing Quality",
+  "seo_title": "AI Content Workflow With Human Review: A 6-Step Guide",
+  "description": "How to build an AI content workflow in 6 steps, from context to human review, so you move faster without publishing generic copy or wrong data.",
+  "date": "2026-12-30",
+  "category": "SEO e IA",
+  "keywords": [
+    "AI content workflow",
+    "AI in content marketing",
+    "human review",
+    "AI-assisted content",
+    "Claude",
+    "Perplexity",
+    "E-E-A-T"
+  ],
+  "quick_answer": "To use AI in content without losing quality, split the work into steps: give context before the request, research with sources, write the brief, draft section by section, have a person review and fact-check, and only then adapt it for other channels. AI brings speed; human review keeps it accurate, experienced and on brand.",
+  "body_html": "<p>AI is already part of almost every content team's routine. The problem is that many people use it in the fastest and least useful way: ask for a finished text, copy it and publish. The result is usually generic, similar to everyone else's, and sometimes wrong. Google and AI search tools reward the opposite: content with real experience, checked data and direct answers.</p>\n<p>The way out isn't using less AI. It's using AI at the right steps of a workflow, with a person responsible for quality at the end of each one.</p>\n\n<h2>Why doesn't asking for a finished text work?</h2>\n<p>When AI gets only a topic, it fills the gaps with what's most likely, not with what's true for your company. It doesn't know your customers, your numbers, your case studies or how your brand talks. That's why the text comes out right in form and empty in substance.</p>\n<p>AI can also invent data, dates and sources with a lot of confidence. Publishing without checking is a risk to the brand's reputation, especially in topics like health, finance and law.</p>\n\n<h2>How do you build an AI content workflow in 6 steps?</h2>\n<h3>1. Context before the request</h3>\n<p>Before asking for anything, give AI what it doesn't know: who the audience is, which funnel stage they're in, the goal of the piece, the brand's tone of voice and examples of texts that worked. The better the context, the less generic the answer. It's worth keeping a standing document with this information and reusing it every time.</p>\n<h3>2. Research with sources</h3>\n<p>Use tools that show where each piece of information came from, like Perplexity, to gather audience questions, competitors and data. The rule is simple: no source, no data in the text. The questions that reach the sales and support teams are gold for this step too.</p>\n<h3>3. Brief</h3>\n<p>With the research in hand, ask AI to propose a structure: title, search intent, subheadings, questions to answer and the first-hand experience points that need to show up. Review the brief before moving on. Fixing the direction here is much cheaper than after the text is done. If you want a template, see <a href=\"briefing-de-conteudo-seo-modelo.html\">how to build an SEO content brief</a>.</p>\n<h3>4. Draft section by section</h3>\n<p>Ask for the draft one section at a time, not the whole article at once. That way you control the pace, cut what's generic and add what only you have: a real case, a lesson learned, a number from the operation. That's what turns an ordinary text into content that shows experience.</p>\n<h3>5. Human review and fact-checking</h3>\n<p>This is the step you can't skip. A person reads everything with three questions: is it correct, is it clear and does it sound like the brand? Every number, name and date has to be checked against the original source. In regulated industries, this step includes compliance review before publishing. I explain this process in <a href=\"como-checar-dados-antes-de-publicar.html\">how to fact-check before you publish</a>.</p>\n<h3>6. Repurposing and learning</h3>\n<p>Once the main piece is approved, AI helps adapt it into other formats: a LinkedIn post, a carousel, a short video script, an email. Each adaptation gets reviewed too. Then track the results and write down what worked and what AI got wrong. Those notes become better instructions in the context next time. See more in <a href=\"reaproveitamento-de-conteudo-um-artigo-varios-canais.html\">how to turn one article into content for several channels</a>.</p>\n\n<h2>What does AI do well, and what stays with the person?</h2>\n<table>\n<tr><th>Step</th><th>AI helps to</th><th>The person makes sure</th></tr>\n<tr><td>Research</td><td>Gather questions, topics and sources</td><td>The sources are reliable</td></tr>\n<tr><td>Brief</td><td>Propose structure and subheadings</td><td>The angle serves the goal</td></tr>\n<tr><td>Draft</td><td>Write faster</td><td>Real experience and brand voice</td></tr>\n<tr><td>Review</td><td>Flag confusing or repeated passages</td><td>Accurate data and compliance</td></tr>\n<tr><td>Distribution</td><td>Adapt to other formats</td><td>Each channel gets the right format</td></tr>\n</table>\n\n<h2>What are the most common mistakes when using AI for content?</h2>\n<ul>\n<li><strong>Asking without context:</strong> without audience, goal and tone of voice, the answer will be generic.</li>\n<li><strong>Trusting data without a source:</strong> AI can invent numbers with confidence. Always check.</li>\n<li><strong>Skipping the review:</strong> that's where quality and accountability for the information live.</li>\n<li><strong>Hiding your experience:</strong> what sets your content apart is what only you lived. AI doesn't have that.</li>\n<li><strong>Not logging mistakes:</strong> if you don't write down what you fixed, you'll fix the same things every week.</li>\n</ul>\n\n<h2>How do I apply this day to day?</h2>\n<p>I use Claude to organize research, propose briefs, speed up drafts and adapt content for other channels, and Perplexity for research with sources. But no text goes out without my review: I check every data point, adjust the tone and add what comes from my experience. AI gives me speed. Quality and accountability stay with me.</p>",
+  "faq": [
+    {
+      "q": "Does Google penalize AI-generated content?",
+      "a": "Google says it evaluates the quality and usefulness of content, not the tool used to make it. The risk is publishing generic text, without real experience or with wrong data, which is what happens when AI is used without review."
+    },
+    {
+      "q": "What's the best AI for creating content?",
+      "a": "It depends on the step. Tools that show sources, like Perplexity, help with research. Assistants like Claude and ChatGPT help with the brief, the draft and adapting to other formats. Either way, human review is still needed."
+    },
+    {
+      "q": "How much time does AI save in content production?",
+      "a": "It varies a lot with the type of content and each team's process. The biggest gains usually come in research, structure and repurposing. Review and fact-checking still take time, and they should."
+    },
+    {
+      "q": "How do you keep the brand voice when using AI?",
+      "a": "Build a context document with audience, tone of voice and examples of texts that worked, and use it in every request. During review, adjust what doesn't sound like the brand and note those changes to improve the next instructions."
+    }
+  ]
+}

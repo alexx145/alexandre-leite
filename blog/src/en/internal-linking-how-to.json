@@ -1,0 +1,38 @@
+{
+  "slug": "internal-linking-how-to",
+  "pt": "linkagem-interna-como-fazer",
+  "title": "Internal Linking: How to Connect Your Site’s Pages for Google and Readers",
+  "seo_title": "Internal Linking: How to Connect Pages for Google and Readers",
+  "description": "How to plan internal links: pillar pages, anchor text, orphan pages and a simple routine to review links every time you publish new content.",
+  "date": "2026-11-06",
+  "category": "SEO e IA",
+  "keywords": [
+    "internal linking",
+    "internal links",
+    "anchor text",
+    "pillar page",
+    "orphan pages",
+    "on-page SEO",
+    "site architecture"
+  ],
+  "quick_answer": "Internal linking means connecting your own site’s pages with links in the body text. Choose the most important pages, have related content point to them with anchor text that describes the destination and make sure no page is left without incoming links. With every new article, add links both ways.",
+  "body_html": "<p>Many people publish a good article and expect it to show up on Google on its own. But Google discovers and understands pages largely through links. If new content gets no links from other pages on the site, it takes longer to be found and looks less important than it is.</p>\n<p>Internal linking is one of the cheapest SEO tasks: it doesn't depend on anyone outside and can be done in any CMS. Below is the process I use.</p>\n\n<h2>Why do internal links matter?</h2>\n<p>Internal links do three things at once:</p>\n<ul>\n<li><strong>They help Google find pages:</strong> the crawler follows links. A page with no incoming links is harder to crawl.</li>\n<li><strong>They show what matters most:</strong> pages that get many links from the site itself tend to be seen as central.</li>\n<li><strong>They explain what each page is about:</strong> the link text (anchor text) gives context about the destination.</li>\n</ul>\n<p>For readers, the effect is simple: they find the next step without going back to search.</p>\n\n<h2>Where should you start?</h2>\n<p>Before adding links everywhere, decide which pages you want to strengthen. They're usually the ones that drive business: service, product or demo pages, or the most complete guides on each topic. I call these pillar pages.</p>\n<p>Then group your content by topic. Each group should have one pillar page and several supporting articles that answer more specific questions. The rule: supporting articles point to the pillar, and the pillar points to the supporting articles.</p>\n<table>\n<thead><tr><th>Page type</th><th>Gets links from</th><th>Points to</th></tr></thead>\n<tbody>\n<tr><td>Pillar page</td><td>Supporting articles on the same topic, menu and homepage</td><td>Supporting articles and the conversion page</td></tr>\n<tr><td>Supporting article</td><td>Pillar page and neighboring articles</td><td>Pillar page and one or two related articles</td></tr>\n<tr><td>Conversion page</td><td>Pillar and articles with buying intent</td><td>Few links, so it doesn't distract</td></tr>\n</tbody>\n</table>\n\n<h2>How do you write anchor text?</h2>\n<p>Anchor text should say what people will find when they click. \"Click here\" and \"learn more\" say nothing. \"How to build an email flow for inactive customers\" does.</p>\n<p>A few things to watch:</p>\n<ol>\n<li>Vary the text. Don't use the exact same phrase in every link to the same page.</li>\n<li>Place the link in the body, where it makes sense for the reader.</li>\n<li>Avoid too many links in one paragraph. If everything is a link, nothing stands out.</li>\n<li>Don't point two identical anchors to different pages. It confuses readers and Google.</li>\n</ol>\n\n<h2>What are orphan pages and how do you find them?</h2>\n<p>An orphan page is one that no other page on the site links to. It may be in the sitemap, but with no incoming links it's isolated.</p>\n<p>To find them, compare the list of URLs in the sitemap with the pages that get internal links. Crawling tools like Screaming Frog or the links report in Google Search Console help. On a small site, a spreadsheet works: list the pages and note how many internal links each one gets.</p>\n<blockquote>If you can't reach a page by clicking from the homepage, Google will have a harder time too.</blockquote>\n\n<h2>What routine should you follow with each new piece of content?</h2>\n<p>The easiest way to keep linking up to date is to make it a habit with every post:</p>\n<ul>\n<li><strong>Outgoing links:</strong> the new article points to the topic's pillar page and to one or two related articles.</li>\n<li><strong>Incoming links:</strong> go back to two or three older pieces on the same topic and add a link to the new one. This is the step most people forget.</li>\n<li><strong>Quarterly review:</strong> look for broken links, links that go through redirects and orphan pages.</li>\n</ul>\n<p>To find the right older pieces, search Google for site:yourdomain.com followed by the topic. The top results are usually the best places to add the link.</p>\n\n<h2>Does internal linking help you show up in AI answers?</h2>\n<p>Indirectly, yes. AI tools that search the web also rely on pages that are easy to crawl and understand. A site organized by topic, with clear pillar pages and descriptive links, makes it more obvious what you cover in depth. It doesn't guarantee a citation, but it clears obstacles out of the way.</p>",
+  "faq": [
+    {
+      "q": "How many internal links should an article have?",
+      "a": "There's no fixed number. Add the links that help readers with the next step: usually the topic's pillar page and one or two related articles are enough."
+    },
+    {
+      "q": "Do menu and footer links count as internal links?",
+      "a": "Yes, but links in the body text usually pass more context, because they come with the surrounding topic. Use both."
+    },
+    {
+      "q": "Should I use the same keyword in every anchor text?",
+      "a": "No. Vary the text while keeping the meaning. Repeating the exact same anchor in every link sounds artificial to readers."
+    },
+    {
+      "q": "How often should I review internal links?",
+      "a": "Add links with every new piece of content and do a full review every three months, looking for broken links, redirects and orphan pages."
+    }
+  ]
+}

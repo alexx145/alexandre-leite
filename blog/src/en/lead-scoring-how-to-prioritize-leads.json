@@ -1,0 +1,37 @@
+{
+  "slug": "lead-scoring-how-to-prioritize-leads",
+  "pt": "lead-scoring-como-priorizar-leads",
+  "title": "Lead Scoring: How to Prioritize Leads Without an Expensive Tool",
+  "seo_title": "Lead Scoring: Prioritize Leads Without an Expensive Tool",
+  "description": "What lead scoring is, how to build a simple score with fit and interest, where BANT comes in and how to validate the weights in your CRM.",
+  "date": "2026-12-22",
+  "category": "CRM e automação",
+  "keywords": [
+    "lead scoring",
+    "lead qualification",
+    "BANT",
+    "CRM",
+    "prioritize leads",
+    "marketing and sales"
+  ],
+  "quick_answer": "Lead scoring means giving each lead points based on fit, which shows whether they look like the people who buy from you, and on interest, which shows how close they are to buying. Add up the points, set priority bands and put the score in the CRM. Then compare conversion by band and adjust the weights every month.",
+  "body_html": "<p>When more leads come in than the sales team can handle, someone ends up choosing who to call first. Without criteria, that choice becomes a guess: the most recent lead, a familiar name, whoever sent the longest message. And the lead who was ready to buy waits until they go cold.</p>\n<p>Lead scoring means giving each lead a score, based on signals of interest and fit, so the team knows where to start. You can build a simple version without an expensive tool and improve it over time.</p>\n\n<h2>What is lead scoring?</h2>\n<p>It's a points system. Each trait or action of the lead adds points, and the total shows the priority. A lead who asked for a quote, fits your ideal customer profile and replied quickly goes to the top. One who only downloaded a guide and doesn't fit the profile goes into nurturing.</p>\n<p>The goal isn't to be right every time. It's to make the team spend more time with the people most likely to become customers.</p>\n\n<h2>What are the two kinds of signals: fit and interest?</h2>\n<ul>\n<li><strong>Fit (profile):</strong> tells you whether the lead looks like the people who buy from you. Examples: industry, company size, job title, service area, budget range.</li>\n<li><strong>Interest (behavior):</strong> tells you how close they are to buying. Examples: asked for a quote, visited the pricing page, replied to an email, booked a call.</li>\n</ul>\n<p>A lead with high fit and low interest needs nurturing. One with high interest and low fit deserves a quick conversation to see if it makes sense. Both high means priority.</p>\n\n<h2>How do you build a simple lead scoring model in 5 steps?</h2>\n<ol>\n<li><strong>Look at who already bought.</strong> List what your best customers had in common when they came in. That's your starting point.</li>\n<li><strong>Pick a few criteria.</strong> Four to six are enough at first. For example: right industry, decision-making role, asked for a quote, buying timeline.</li>\n<li><strong>Give them different weights.</strong> Asking for a quote is worth more than opening an email. A simple 0 to 100 scale makes it easy to read.</li>\n<li><strong>Set the bands.</strong> For example: above 70, the salesperson calls the same day; between 40 and 70, the lead enters a contact sequence; below 40, it goes into nurturing.</li>\n<li><strong>Put it in the CRM.</strong> The score needs to show up where the salesperson works, with the rule for who handles each band. If lead routing is still messy, see <a href=\"como-distribuir-leads-entre-vendedores-no-crm.html\">how to distribute leads among salespeople in the CRM</a>.</li>\n</ol>\n\n<h2>Where does BANT fit in?</h2>\n<p>BANT is a classic way to qualify leads in B2B sales, with four questions: is there a Budget, who has the Authority to decide, what is the Need and what is the Timing. It pairs well with lead scoring: each answer can become points.</p>\n<p>These questions can go in the form, in the first conversation or in an automated chat. An AI agent, for example, can ask them after hours and log the answers in the CRM. I wrote about this in <a href=\"agente-de-ia-para-qualificar-leads.html\">AI agent for lead qualification</a>.</p>\n\n<h2>How do you know the score is right?</h2>\n<p>Lead scoring is a hypothesis until it's tested. Every month, compare:</p>\n<ul>\n<li><strong>Conversion by band:</strong> are high-score leads closing more than low-score ones? If not, the weights are off.</li>\n<li><strong>Response time:</strong> are hot leads being handled first?</li>\n<li><strong>The sales team's view:</strong> do salespeople agree with the priority? They often notice signals that aren't in the rule yet.</li>\n</ul>\n<p>Adjust the weights little by little and log each change, so you know what improved the results.</p>\n\n<h2>What are the common mistakes?</h2>\n<ul>\n<li>Creating too many criteria so no one understands the score.</li>\n<li>Scoring only behavior and ignoring fit, which fills the top with the merely curious.</li>\n<li>Building the rule without listening to the sales team.</li>\n<li>Never revisiting the weights after launch.</li>\n</ul>",
+  "faq": [
+    {
+      "q": "Do I need a paid tool to do lead scoring?",
+      "a": "No. You can start with a spreadsheet or fields in the CRM you already use. What matters is having clear criteria and revisiting the weights based on results."
+    },
+    {
+      "q": "What's the difference between lead scoring and BANT?",
+      "a": "Lead scoring is the points system. BANT is a set of qualification questions: budget, authority, need and timing. BANT answers can become points in your lead score."
+    },
+    {
+      "q": "How many criteria should I use?",
+      "a": "Start with four to six. With more than that, the score gets hard to understand and the team stops trusting it."
+    },
+    {
+      "q": "How often should I review the score?",
+      "a": "A monthly review is a good pace at first. Compare conversion for each band and talk with the sales team before changing the weights."
+    }
+  ]
+}
