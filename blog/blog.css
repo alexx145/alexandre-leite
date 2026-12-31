@@ -99,6 +99,9 @@ img { max-width: 100%; height: auto; display: block; }
 .foot-links a:first-child { background: #fff; color: var(--navy); border-color: #fff; }
 .foot-copy { font-size: 0.8rem; color: #8fa6c9; margin-top: 1.75rem; }
 
+.lang-sw { display: inline-flex; margin-left: 0.35rem; border: 1px solid var(--line); border-radius: 999px; padding: 2px; background: var(--surface); }
+.navbar nav .lang-sw a { padding: 0.25rem 0.5rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; }
+@media (max-width: 420px) { .navbar nav > a:first-child, .navbar nav > a:nth-child(2) { display: none; } .navbar nav .nav-cta { padding: 0.4rem 0.7rem; margin-left: 0.1rem; } .navbar nav .lang-sw a { padding: 0.2rem 0.38rem; } .navbar nav .lang-sw { margin-left: 0.2rem; } }
 @media (min-width: 640px) {
     .grid { grid-template-columns: 1fr 1fr; }
     .blog-head { padding-top: 4rem; }
