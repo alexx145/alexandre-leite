@@ -1,0 +1,41 @@
+{
+  "slug": "automacoes-com-ia-para-marketing-de-conteudo",
+  "title": "5 automações com IA que economizam horas do time de conteúdo",
+  "seo_title": "5 automações com IA para o time de marketing de conteúdo",
+  "description": "Cinco automações com IA para o time de conteúdo: alertas de queda, conteúdo envelhecendo, citações em IA, checagem antes de publicar e reaproveitamento.",
+  "date": "2027-01-03",
+  "category": "CRM e automação",
+  "keywords": [
+    "automação de marketing com IA",
+    "IA no marketing de conteúdo",
+    "n8n",
+    "Make",
+    "Zapier",
+    "Search Console",
+    "alertas de SEO"
+  ],
+  "quick_answer": "As automações com IA que mais economizam tempo no conteúdo são as que avisam e preparam, mas deixam a decisão com uma pessoa: alerta de queda no Search Console, lista de conteúdo envelhecendo, monitor de citações em respostas de IA, checagem automática antes de publicar e rascunhos de reaproveitamento para revisão.",
+  "body_html": "<p>Boa parte do tempo de um time de conteúdo vai para tarefas que se repetem: abrir o Search Console para ver o que caiu, conferir se um texto tem título e descrição no tamanho certo, transformar um artigo aprovado em post e e-mail. São tarefas importantes, mas que não precisam começar do zero toda semana.</p>\n<p>A IA e as ferramentas de automação resolvem bem essa parte. O cuidado é não transformar automação em piloto automático. As cinco abaixo seguem a mesma regra: a máquina avisa e prepara, e uma pessoa decide.</p>\n\n<h2>Qual automação dá retorno mais rápido?</h2>\n<p><strong>O alerta de queda de cliques ou de posição no Search Console.</strong> Toda segunda-feira, a automação compara a semana com a anterior, separa as páginas que caíram além de um limite combinado e manda um resumo para o canal do time.</p>\n<p>Com IA, o alerta pode vir com um rascunho de briefing: quais buscas a página perdeu, o que mudou nos concorrentes que subiram e o que vale testar. A pessoa responsável decide se age, adia ou descarta.</p>\n\n<h2>Quais são as 5 automações e o que cada uma faz?</h2>\n<table>\n<thead><tr><th>Automação</th><th>Gatilho</th><th>O que entrega</th><th>Quem decide</th></tr></thead>\n<tbody>\n<tr><td>1. Alerta de queda</td><td>Semanal, dados do Search Console</td><td>Páginas que caíram e um rascunho de briefing</td><td>Responsável pelo SEO</td></tr>\n<tr><td>2. Conteúdo envelhecendo</td><td>Mensal</td><td>Lista de páginas perdendo cliques há meses, por prioridade</td><td>Editor de conteúdo</td></tr>\n<tr><td>3. Monitor de citações em IA</td><td>Semanal, perguntas fixas</td><td>Se a marca é citada no ChatGPT, Perplexity e Gemini, e quem é citado no lugar</td><td>Estratégia de conteúdo</td></tr>\n<tr><td>4. Checagem antes de publicar</td><td>A cada texto novo</td><td>Título, descrição, links, perguntas e dados estruturados conferidos</td><td>Quem publica</td></tr>\n<tr><td>5. Reaproveitamento assistido</td><td>Artigo aprovado</td><td>Rascunhos de LinkedIn, e-mail e vídeo curto</td><td>Revisor e aprovação da marca</td></tr>\n</tbody>\n</table>\n\n<h3>2. Conteúdo envelhecendo</h3>\n<p>Páginas antigas perdem cliques aos poucos, e ninguém percebe até a queda ficar grande. Uma lista mensal com as páginas que mais perderam em três meses, ordenada pelo valor de cada uma para o negócio, vira a pauta de atualização. Mostrei como decidir entre atualizar, unir ou redirecionar em <a href=\"como-atualizar-conteudo-antigo-seo.html\">como atualizar conteúdo antigo</a>.</p>\n<h3>3. Monitor de citações em IA</h3>\n<p>Uma lista fixa de perguntas que o cliente faz é enviada toda semana aos assistentes de IA. A automação registra se a marca aparece e quais fontes aparecem no lugar. As lacunas viram pauta. O lado da medição está em <a href=\"trafego-de-ia-no-ga4-chatgpt-perplexity.html\">tráfego de IA no GA4</a>.</p>\n<h3>4. Checagem antes de publicar</h3>\n<p>No meu próprio blog, um script confere cada artigo antes de ir ao ar: tamanho do título e da descrição, resposta rápida, número de subtítulos, perguntas frequentes e travessões. Se algo falha, o texto não publica até ser corrigido. É simples e evita erro bobo em escala.</p>\n<h3>5. Reaproveitamento assistido</h3>\n<p>Quando um artigo é aprovado, a IA prepara versões para outros canais mantendo números e afirmações exatamente como no original. O revisor ajusta o tom e aprova. O passo a passo está em <a href=\"reaproveitamento-de-conteudo-um-artigo-varios-canais.html\">reaproveitamento de conteúdo</a>.</p>\n\n<h2>Que ferramentas usar para montar essas automações?</h2>\n<p><strong>Uma ferramenta de fluxo, uma fonte de dados e um modelo de IA bastam para começar.</strong> n8n, Make, Zapier ou Power Automate ligam as peças. Search Console, GA4 e o CRM fornecem os dados. Claude, ChatGPT ou Copilot escrevem os resumos e rascunhos. O aviso chega no Slack, no Teams ou por e-mail, onde o time já trabalha.</p>\n<p>A escolha da ferramenta pesa menos do que a definição do fluxo: qual dado entra, qual regra dispara o aviso, o que a IA prepara e quem aprova.</p>\n\n<h2>Quais cuidados evitam problemas?</h2>\n<ul>\n<li><strong>Pessoa no circuito:</strong> nada vai ao ar sem aprovação humana, principalmente em temas de saúde, dinheiro ou jurídicos.</li>\n<li><strong>Dados sensíveis fora:</strong> não envie dados pessoais de clientes para ferramentas de IA sem base legal e sem acordo com o fornecedor.</li>\n<li><strong>Uma automação por vez:</strong> comece pela que resolve a dor mais frequente e só depois crie a próxima.</li>\n<li><strong>Meça o ganho:</strong> registre quantas horas por semana a automação economiza e quantos alertas viraram ação.</li>\n</ul>\n<p>Montei um agente de IA para qualificar leads com essa mesma lógica de revisão regular das respostas, como contei em <a href=\"agente-de-ia-para-qualificar-leads.html\">agente de IA para qualificar leads</a>. A automação ganha confiança do time quando as pessoas veem que ela ajuda e não decide sozinha.</p>\n<blockquote>Resumo prático: automatize o que se repete e deixe a decisão com quem responde pelo resultado. Comece pelo alerta de queda no Search Console, depois a lista de conteúdo envelhecendo, e meça as horas economizadas.</blockquote>",
+  "faq": [
+    {
+      "q": "Automação com IA substitui o time de conteúdo?",
+      "a": "Não. Ela tira do caminho tarefas repetitivas, como conferir dados e preparar rascunhos. Estratégia, decisão e aprovação continuam com as pessoas."
+    },
+    {
+      "q": "Preciso saber programar para criar essas automações?",
+      "a": "Não necessariamente. Ferramentas como n8n, Make e Zapier permitem montar fluxos visuais. Conhecer a lógica dos dados ajuda mais do que saber programar."
+    },
+    {
+      "q": "Por onde começar?",
+      "a": "Pelo alerta semanal de queda no Search Console. Ele é simples de montar, usa dados que o time já tem e mostra resultado logo nas primeiras semanas."
+    },
+    {
+      "q": "Como evitar que a IA publique algo errado?",
+      "a": "Defina que nenhuma saída da IA vai ao ar sem revisão humana e peça que ela mantenha números e afirmações exatamente como na fonte aprovada."
+    },
+    {
+      "q": "Como medir se a automação vale a pena?",
+      "a": "Registre as horas economizadas por semana e quantos alertas viraram ação. Se ninguém age a partir dos avisos, ajuste a regra ou desligue a automação."
+    }
+  ]
+}
