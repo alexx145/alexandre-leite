@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead scoring: cómo priorizar leads sin herramientas caras</title>
+    <meta name="description" content="Qué es el lead scoring, cómo armar una puntuación simple con perfil e interés, dónde entra el BANT y cómo validar los pesos en el CRM.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/lead-scoring-como-priorizar-leads.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/lead-scoring-how-to-prioritize-leads.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/lead-scoring-como-priorizar-leads.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Lead scoring: cómo priorizar leads sin herramientas caras">
+    <meta property="og:description" content="Qué es el lead scoring, cómo armar una puntuación simple con perfil e interés, dónde entra el BANT y cómo validar los pesos en el CRM.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html#article", "headline": "Lead scoring: cómo priorizar leads sin una herramienta cara", "description": "Qué es el lead scoring, cómo armar una puntuación simple con perfil e interés, dónde entra el BANT y cómo validar los pesos en el CRM.", "url": "https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "es", "wordCount": 693, "articleSection": "CRM y automatización", "keywords": "lead scoring, calificación de leads, BANT, CRM, priorizar leads, marketing y ventas", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/#blog", "name": "Blog de Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/blog/es/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Profesional de Marketing Digital y Periodista", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portafolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/es/"}, {"@type": "ListItem", "position": 3, "name": "Lead scoring: cómo priorizar leads sin una herramienta cara", "item": "https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/es/lead-scoring-como-priorizar-leads.html#faq", "mainEntity": [{"@type": "Question", "name": "¿Necesito una herramienta paga para hacer lead scoring?", "acceptedAnswer": {"@type": "Answer", "text": "No. Puedes empezar con una hoja de cálculo o con campos en el CRM que ya usas. Lo importante es tener criterios claros y revisar los pesos según los resultados."}}, {"@type": "Question", "name": "¿Cuál es la diferencia entre lead scoring y BANT?", "acceptedAnswer": {"@type": "Answer", "text": "El lead scoring es el sistema de puntos. El BANT es un conjunto de preguntas de calificación: presupuesto, quién decide, necesidad y plazo. Las respuestas del BANT pueden convertirse en puntos del lead scoring."}}, {"@type": "Question", "name": "¿Cuántos criterios debo usar?", "acceptedAnswer": {"@type": "Answer", "text": "Empieza con cuatro a seis. Con más que eso, la nota se vuelve difícil de entender y el equipo deja de confiar en ella."}}, {"@type": "Question", "name": "¿Cada cuánto revisar la puntuación?", "acceptedAnswer": {"@type": "Answer", "text": "Una revisión mensual es un buen ritmo al principio. Compara la conversión de cada rango y habla con el equipo comercial antes de cambiar los pesos."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-es.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navegación">
+                <a href="../../index-es.html">Portafolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-es.html#contato" class="nav-cta">Contacto</a><span class="lang-sw" aria-label="Idioma"><a href="../../blog/lead-scoring-como-priorizar-leads.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/lead-scoring-how-to-prioritize-leads.html" hreflang="en" lang="en">EN</a><a href="../../blog/es/lead-scoring-como-priorizar-leads.html" hreflang="es" lang="es" aria-current="true">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="Estás en"><a href="../../index-es.html">Portafolio</a> › <a href="./">Blog</a> › <span>CRM y automatización</span></nav>
+            <span class="tag c-navy">CRM y automatización</span>
+            <h1>Lead scoring: cómo priorizar leads sin una herramienta cara</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-es.html" rel="author">Alexandre Leite</a><span><time datetime="2026-12-22">22 de diciembre de 2026</time> · 3 min de lectura</span></p>
+            </div>
+            <aside class="quick" aria-label="Respuesta rápida">
+                <strong>Respuesta rápida</strong>
+                <p>El lead scoring consiste en dar puntos a cada lead según su perfil, que muestra si se parece a quienes te compran, y según su interés, que muestra qué tan cerca está de comprar. Suma los puntos, define rangos de prioridad y pon la nota en el CRM. Después compara la conversión por rango y ajusta los pesos cada mes.</p>
+            </aside>
+            <nav class="toc" aria-label="En este artículo">
+                <strong>En este artículo</strong>
+                <ol>
+                    <li><a href="#que-es-el-lead-scoring">¿Qué es el lead scoring?</a></li>
+                    <li><a href="#cuales-son-los-dos-tipos-de-se-ales-perfil-e-interes">¿Cuáles son los dos tipos de señales: perfil e interés?</a></li>
+                    <li><a href="#como-armar-un-lead-scoring-simple-en-5-pasos">¿Cómo armar un lead scoring simple en 5 pasos?</a></li>
+                    <li><a href="#y-donde-entra-el-bant">¿Y dónde entra el BANT?</a></li>
+                    <li><a href="#como-saber-si-la-puntuacion-es-correcta">¿Cómo saber si la puntuación es correcta?</a></li>
+                    <li><a href="#cuales-son-los-errores-comunes">¿Cuáles son los errores comunes?</a></li>
+                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>Cuando llegan más leads de los que el equipo comercial puede atender, alguien termina eligiendo a quién atender primero. Sin criterio, la elección se vuelve una corazonada: el lead más reciente, el nombre conocido, el que mandó el mensaje más largo. Y el lead que estaba listo para comprar espera hasta enfriarse.</p>
+<p>El lead scoring es darle una puntuación a cada lead, según señales de interés y de encaje, para que el equipo sepa por dónde empezar. Se puede hacer una versión simple, sin una herramienta cara, y mejorarla con el tiempo.</p>
+
+<h2 id="que-es-el-lead-scoring">¿Qué es el lead scoring?</h2>
+<p>Es un sistema de puntos. Cada característica o acción del lead suma puntos, y el total indica la prioridad. Un lead que pidió presupuesto, tiene el perfil de tu cliente ideal y respondió rápido queda arriba. Uno que solo descargó un material y no tiene el perfil va a nutrición.</p>
+<p>El objetivo no es acertar siempre. Es lograr que el equipo dedique más tiempo a quienes tienen más chances de convertirse en clientes.</p>
+
+<h2 id="cuales-son-los-dos-tipos-de-se-ales-perfil-e-interes">¿Cuáles son los dos tipos de señales: perfil e interés?</h2>
+<ul>
+<li><strong>Perfil (encaje):</strong> indica si el lead se parece a quienes te compran. Ejemplos: sector, tamaño de la empresa, cargo, zona atendida, rango de presupuesto.</li>
+<li><strong>Interés (comportamiento):</strong> indica qué tan cerca está de la compra. Ejemplos: pidió presupuesto, visitó la página de precios, respondió un correo, agendó una conversación.</li>
+</ul>
+<p>Un lead con perfil alto e interés bajo necesita nutrición. Uno con interés alto y perfil bajo merece una conversación rápida para entender si tiene sentido. Los dos altos son prioridad.</p>
+
+<h2 id="como-armar-un-lead-scoring-simple-en-5-pasos">¿Cómo armar un lead scoring simple en 5 pasos?</h2>
+<ol>
+<li><strong>Mira a quienes ya compraron.</strong> Haz una lista de lo que tenían en común tus mejores clientes cuando llegaron. Ese es tu punto de partida.</li>
+<li><strong>Elige pocos criterios.</strong> De cuatro a seis bastan al principio. Por ejemplo: sector correcto, cargo con poder de decisión, pidió presupuesto, plazo para comprar.</li>
+<li><strong>Dales pesos distintos.</strong> Pedir presupuesto vale más que abrir un correo. Una escala simple de 0 a 100 facilita la lectura.</li>
+<li><strong>Define los rangos.</strong> Por ejemplo: arriba de 70, el vendedor llama el mismo día; entre 40 y 70, entra en una secuencia de contacto; abajo de 40, va a nutrición.</li>
+<li><strong>Ponlo en el CRM.</strong> La puntuación tiene que aparecer donde trabaja el vendedor, con la regla de quién atiende cada rango. Si la distribución todavía es confusa, mira cómo distribuir leads entre vendedores en el CRM.</li>
+</ol>
+
+<h2 id="y-donde-entra-el-bant">¿Y dónde entra el BANT?</h2>
+<p>El BANT es una forma clásica de calificar leads en ventas B2B, con cuatro preguntas: si hay presupuesto (Budget), quién decide (Authority), cuál es la necesidad (Need) y cuál es el plazo (Timing). Combina bien con el lead scoring: cada respuesta puede convertirse en puntos.</p>
+<p>Estas preguntas pueden ir en el formulario, en la primera conversación o en una atención automática. Un agente de IA, por ejemplo, puede hacerlas fuera del horario comercial y registrar las respuestas en el CRM. Escribí sobre esto en <a href="agente-de-ia-para-calificar-leads.html">agente de IA para calificar leads</a>.</p>
+
+<h2 id="como-saber-si-la-puntuacion-es-correcta">¿Cómo saber si la puntuación es correcta?</h2>
+<p>El lead scoring es una hipótesis hasta que se prueba. Cada mes, compara:</p>
+<ul>
+<li><strong>Conversión por rango:</strong> ¿los leads con puntuación alta cierran más que los de puntuación baja? Si no, los pesos están mal.</li>
+<li><strong>Tiempo de respuesta:</strong> ¿los leads calientes se atienden primero?</li>
+<li><strong>La opinión del equipo comercial:</strong> ¿los vendedores están de acuerdo con la prioridad? Suelen notar señales que todavía no están en la regla.</li>
+</ul>
+<p>Ajusta los pesos de a poco y registra cada cambio, para saber qué mejoró el resultado.</p>
+
+<h2 id="cuales-son-los-errores-comunes">¿Cuáles son los errores comunes?</h2>
+<ul>
+<li>Crear demasiados criterios y que nadie entienda la nota.</li>
+<li>Puntuar solo el comportamiento e ignorar el perfil, llenando la cima de curiosos.</li>
+<li>Armar la regla sin escuchar al equipo comercial.</li>
+<li>No revisar nunca los pesos después del lanzamiento.</li>
+</ul>
+                <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                <h3>¿Necesito una herramienta paga para hacer lead scoring?</h3>
+                <p>No. Puedes empezar con una hoja de cálculo o con campos en el CRM que ya usas. Lo importante es tener criterios claros y revisar los pesos según los resultados.</p>
+                <h3>¿Cuál es la diferencia entre lead scoring y BANT?</h3>
+                <p>El lead scoring es el sistema de puntos. El BANT es un conjunto de preguntas de calificación: presupuesto, quién decide, necesidad y plazo. Las respuestas del BANT pueden convertirse en puntos del lead scoring.</p>
+                <h3>¿Cuántos criterios debo usar?</h3>
+                <p>Empieza con cuatro a seis. Con más que eso, la nota se vuelve difícil de entender y el equipo deja de confiar en ella.</p>
+                <h3>¿Cada cuánto revisar la puntuación?</h3>
+                <p>Una revisión mensual es un buen ritmo al principio. Compara la conversión de cada rango y habla con el equipo comercial antes de cambiar los pesos.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Profesional de marketing digital y periodista en Contagem, Brasil. Más de 5 años en SEO, medios pagados, CRM y contenido, y cubrió las elecciones de 2026 en Brasil para Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-es.html#resultados">Ver resultados</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html#contato">Contacto</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Sigue leyendo</h2>
+            <div class="grid">
+                <a class="card" href="segmentacion-en-el-crm-por-ciclo-de-vida.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Segmentación en el CRM: cómo dividir clientes por ciclo de vida</strong><span>Segmentar solo por datos de registro genera mensajes genéricos. Mira cómo dividir la base del CRM por ciclo de vida y qué comunicar en cada etapa.</span><small><time datetime="2026-10-22">22 de octubre de 2026</time> · 3 min de lectura</small></span></a>
+                <a class="card" href="agente-de-ia-para-calificar-leads.html"><span class="card-top c-navy">CRM y automatización</span><span class="card-body"><strong>Agente de IA para calificar leads: qué definir antes de activarlo</strong><span>La IA aplica el criterio que tú escribiste. Mira las 6 definiciones que deben existir antes de poner un agente de IA a calificar leads.</span><small><time datetime="2026-10-09">9 de octubre de 2026</time> · 4 min de lectura</small></span></a>
+                <a class="card" href="intencion-de-busqueda-seo.html"><span class="card-top c-blue">SEO e IA</span><span class="card-body"><strong>Intención de búsqueda: cómo descubrir qué quiere el usuario antes de escribir</strong><span>Qué es la intención de búsqueda, sus cuatro tipos y cómo descubrirla antes de escribir, para crear contenido que posiciona en Google y que la IA cita.</span><small><time datetime="2026-12-14">14 de diciembre de 2026</time> · 4 min de lectura</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">¿Hablamos?</p>
+            <p>Estoy abierto a oportunidades en marketing y contenido, remotas o en la región de Belo Horizonte.</p>
+            <p class="foot-links"><a href="../../index-es.html#contato">Contacto</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-es.html">Portafolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>

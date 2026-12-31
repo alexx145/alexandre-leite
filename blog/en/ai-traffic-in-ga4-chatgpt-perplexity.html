@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Traffic in GA4: Track ChatGPT, Perplexity and Gemini</title>
+    <meta name="description" content="How to create an AI assistants channel in GA4, what goes into it, what stays out and why part of those visits shows up as direct traffic.">
+    <meta name="author" content="Alexandre Leite">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#004488">
+    <link rel="canonical" href="https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexandreleite-mkt.vercel.app/blog/trafego-de-ia-no-ga4-chatgpt-perplexity.html">
+    <link rel="alternate" hreflang="en" href="https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html">
+    <link rel="alternate" hreflang="es" href="https://alexandreleite-mkt.vercel.app/blog/es/trafico-de-ia-en-ga4-chatgpt-perplexity.html">
+    <link rel="alternate" hreflang="x-default" href="https://alexandreleite-mkt.vercel.app/blog/trafego-de-ia-no-ga4-chatgpt-perplexity.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="AI Traffic in GA4: Track ChatGPT, Perplexity and Gemini">
+    <meta property="og:description" content="How to create an AI assistants channel in GA4, what goes into it, what stays out and why part of those visits shows up as direct traffic.">
+    <meta property="og:url" content="https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html">
+    <meta property="og:image" content="https://alexandreleite-mkt.vercel.app/assets/profile.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Alexandre Leite">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004488'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../blog.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html#article", "headline": "AI Traffic in GA4: How to Separate Visits From ChatGPT, Perplexity and Gemini", "description": "How to create an AI assistants channel in GA4, what goes into it, what stays out and why part of those visits shows up as direct traffic.", "url": "https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html", "mainEntityOfPage": "https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html", "datePublished": "2026-10-27", "dateModified": "2026-10-27", "inLanguage": "en", "wordCount": 854, "articleSection": "SEO and AI", "keywords": "AI traffic in GA4, ChatGPT traffic in Google Analytics, GA4 custom channel group, Perplexity, SEO for AI, GEO, AEO", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "author": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "publisher": {"@id": "https://alexandreleite-mkt.vercel.app/#person"}, "isPartOf": {"@type": "Blog", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/#blog", "name": "Alexandre Leite's blog", "url": "https://alexandreleite-mkt.vercel.app/blog/en/"}}, {"@type": "Person", "@id": "https://alexandreleite-mkt.vercel.app/#person", "name": "Alexandre Leite", "url": "https://alexandreleite-mkt.vercel.app/", "image": "https://alexandreleite-mkt.vercel.app/assets/profile.jpg", "jobTitle": "Digital Marketing Professional and Journalist", "sameAs": ["https://www.linkedin.com/in/alexandreleitemkt/", "https://www.instagram.com/alexandreleite_mkt/", "https://www.itatiaia.com.br/autor/alexandre-leite/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://alexandreleite-mkt.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://alexandreleite-mkt.vercel.app/blog/en/"}, {"@type": "ListItem", "position": 3, "name": "AI Traffic in GA4: How to Separate Visits From ChatGPT, Perplexity and Gemini", "item": "https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html"}]}, {"@type": "FAQPage", "@id": "https://alexandreleite-mkt.vercel.app/blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html#faq", "mainEntity": [{"@type": "Question", "name": "Where is ChatGPT traffic in Google Analytics 4?", "acceptedAnswer": {"@type": "Answer", "text": "By default, in the Referral channel, with chatgpt.com as the source. Clicks without a referrer, common in apps, show up as Direct."}}, {"@type": "Question", "name": "Can you measure clicks from AI Overviews in GA4?", "acceptedAnswer": {"@type": "Answer", "text": "Not separately. Those clicks arrive as Google organic search and stay mixed with the rest of organic."}}, {"@type": "Question", "name": "Why does the AI channel need to sit above Referral?", "acceptedAnswer": {"@type": "Answer", "text": "Because GA4 assigns each session to the first channel whose rule it meets. If Referral comes first, it keeps the assistants' visits."}}, {"@type": "Question", "name": "Which sources should you include in the rule?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the ones already showing in your acquisition report, like chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com and claude.ai, and review the list periodically."}}]}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="navbar">
+        <div class="wrap nav-row">
+            <a href="../../index-en.html" class="brand">Alexandre Leite</a>
+            <nav aria-label="Navigation">
+                <a href="../../index-en.html">Portfolio</a>
+                <a href="./">Blog</a>
+                <a href="../../index-en.html#contato" class="nav-cta">Contact</a><span class="lang-sw" aria-label="Language"><a href="../../blog/trafego-de-ia-no-ga4-chatgpt-perplexity.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../blog/en/ai-traffic-in-ga4-chatgpt-perplexity.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../../blog/es/trafico-de-ia-en-ga4-chatgpt-perplexity.html" hreflang="es" lang="es">ES</a></span>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="wrap post">
+            <nav class="crumbs" aria-label="You are here"><a href="../../index-en.html">Portfolio</a> › <a href="./">Blog</a> › <span>SEO and AI</span></nav>
+            <span class="tag c-blue">SEO and AI</span>
+            <h1>AI Traffic in GA4: How to Separate Visits From ChatGPT, Perplexity and Gemini</h1>
+            <div class="byline">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="44" height="44">
+                <p><a href="../../index-en.html" rel="author">Alexandre Leite</a><span><time datetime="2026-10-27">October 27, 2026</time> · 4 min read</span></p>
+            </div>
+            <aside class="quick" aria-label="Quick answer">
+                <strong>Quick answer</strong>
+                <p>In GA4, create a custom channel group with an "AI assistants" channel where the source matches a regex with chatgpt.com, perplexity.ai and gemini.google.com, and place it above Referral. The number is a floor: clicks without a referrer land in Direct, and AI Overviews stay in Google organic.</p>
+            </aside>
+            <nav class="toc" aria-label="In this article">
+                <strong>In this article</strong>
+                <ol>
+                    <li><a href="#where-does-ai-traffic-show-up-in-ga4-today">Where does AI traffic show up in GA4 today?</a></li>
+                    <li><a href="#how-do-you-create-an-ai-assistants-channel-in-ga4">How do you create an AI assistants channel in GA4?</a></li>
+                    <li><a href="#what-doesn-t-this-number-show">What doesn&#x27;t this number show?</a></li>
+                    <li><a href="#why-can-chatgpt-traffic-drop-overnight-in-the-report">Why can ChatGPT traffic drop overnight in the report?</a></li>
+                    <li><a href="#how-do-you-report-ai-traffic-to-leadership">How do you report AI traffic to leadership?</a></li>
+                    <li><a href="#what-s-the-short-version">What&#x27;s the short version?</a></li>
+                    <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+                </ol>
+            </nav>
+            <div class="prose">
+<p>Anyone working in SEO today hears the same question from leadership: how much of our traffic already comes from ChatGPT, Perplexity and other assistants? In GA4's default report, the answer is hidden inside Referral, mixed with any site that links to you.</p>
+<p>You can fix that in a few minutes with a custom channel group. Below is the step-by-step, the list of sources I use as a starting point and the limits of that number, which matter as much as the number itself.</p>
+
+<h2 id="where-does-ai-traffic-show-up-in-ga4-today">Where does AI traffic show up in GA4 today?</h2>
+<p><strong>By default, most of it lands in Referral, and some of it lands in Direct.</strong> When someone clicks a link inside an assistant's answer, the browser usually passes the source site (the referrer), and GA4 classifies the session as a referral from chatgpt.com, perplexity.ai and so on.</p>
+<p>To see what's already in your account, open Reports &gt; Acquisition &gt; Traffic acquisition, switch the primary dimension to Session source/medium and look for those domains. Write down the exact sources that appear: they go into the new channel's rule.</p>
+
+<h2 id="how-do-you-create-an-ai-assistants-channel-in-ga4">How do you create an AI assistants channel in GA4?</h2>
+<p>The path is Admin &gt; Data display &gt; Channel groups &gt; Create new channel group. Google explains the classification rules in its help article on <a href="https://support.google.com/analytics/answer/9756891?hl=en" target="_blank" rel="noopener">default and custom channel groups</a>.</p>
+<ol>
+<li><strong>Start from the default group.</strong> The new group already comes with GA4's channels (Organic Search, Referral, Direct and so on). You'll only add one.</li>
+<li><strong>Add a new channel.</strong> Give it a clear name, like "AI assistants."</li>
+<li><strong>Set the condition.</strong> Dimension Source, match type "matches regex" and an expression with the domains separated by a vertical bar. A starting point: <code>chatgpt\.com|chat\.openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai</code>.</li>
+<li><strong>Place the channel above Referral.</strong> GA4 assigns each session to the first channel whose rule it meets. If Referral comes first, it keeps those visits. Use Reorder, drag the channel up and save the group.</li>
+<li><strong>Use the group in reports.</strong> In the Traffic acquisition report, switch the dimension to your custom group. It also works in Explorations.</li>
+</ol>
+<p>Review the source list from time to time. Assistants change domains and new ones appear, and a forgotten rule starts counting less than it should.</p>
+
+<h2 id="what-doesn-t-this-number-show">What doesn't this number show?</h2>
+<p><strong>It shows the minimum, not the total.</strong> Three things stay out:</p>
+<ul>
+<li><strong>Clicks without a referrer.</strong> Mobile apps and some browsers don't pass the source. Those sessions land in Direct, with no sign that they came from AI.</li>
+<li><strong>Google's AI Overviews and AI Mode.</strong> Clicks from AI summaries in search arrive as Google organic search. GA4 has no way to separate them from the rest of organic.</li>
+<li><strong>People who read the answer and didn't click.</strong> Often the assistant answers the question and mentions your brand, but the person only visits later by searching your name. That effect shows up as more branded search and direct traffic, not as AI referrals.</li>
+</ul>
+
+<h2 id="why-can-chatgpt-traffic-drop-overnight-in-the-report">Why can ChatGPT traffic drop overnight in the report?</h2>
+<p><strong>Because the classification depends on how the assistant builds the link, and that changes without notice.</strong> Since 2025, ChatGPT adds the parameter utm_source=chatgpt.com to many of the links it shows, which helps GA4 recognize the source.</p>
+<p>In October 2026, during the GPT-6 launch, those links went a few days without the tag and without a referrer, and the visits ended up in Direct. <a href="https://seroundtable.com/utm-parameters-missing-chatgpt-42299.html" target="_blank" rel="noopener">Search Engine Roundtable</a> reported the change, which was later treated as a bug, and the tag came back. Anyone watching only the AI channel saw a drop that didn't really happen.</p>
+<p>The practical lesson: track the AI channel together with Direct. If one falls and the other rises in the same period, it's most likely a tracking issue, not a real loss of visits.</p>
+
+<h2 id="how-do-you-report-ai-traffic-to-leadership">How do you report AI traffic to leadership?</h2>
+<p>I split the report into three parts, so no one mistakes one part for the whole:</p>
+<ul>
+<li><strong>Measured visits:</strong> sessions, engagement and conversions from the AI assistants channel, with the caveat that it's a floor.</li>
+<li><strong>Indirect signals:</strong> the trend in branded search in Search Console and in direct traffic to the pages that usually get cited.</li>
+<li><strong>Presence in answers:</strong> a fixed set of questions from your market, tested every month in the main assistants, noting whether the brand shows up and which page is cited.</li>
+</ul>
+<p>To improve your chances of being cited, page structure matters a lot. I wrote about it in <a href="how-to-get-cited-by-ai-aeo.html">how to get your page cited by AI</a> and about <a href="structured-data-schema-seo-ai.html">structured data for SEO and AI</a>.</p>
+
+<h2 id="what-s-the-short-version">What's the short version?</h2>
+<p>A custom channel group pulls AI assistant traffic out of Referral and gives you a number to track. It takes a few minutes to set up, but it needs to be read carefully: it's a floor, it doesn't include AI Overviews and it depends on how each assistant builds links. Measured together with Direct and branded search, it already answers most of leadership's question.</p>
+                <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+                <h3>Where is ChatGPT traffic in Google Analytics 4?</h3>
+                <p>By default, in the Referral channel, with chatgpt.com as the source. Clicks without a referrer, common in apps, show up as Direct.</p>
+                <h3>Can you measure clicks from AI Overviews in GA4?</h3>
+                <p>Not separately. Those clicks arrive as Google organic search and stay mixed with the rest of organic.</p>
+                <h3>Why does the AI channel need to sit above Referral?</h3>
+                <p>Because GA4 assigns each session to the first channel whose rule it meets. If Referral comes first, it keeps the assistants' visits.</p>
+                <h3>Which sources should you include in the rule?</h3>
+                <p>Start with the ones already showing in your acquisition report, like chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com and claude.ai, and review the list periodically.</p>
+            </div>
+            <aside class="author">
+                <img src="../../assets/profile.jpg" alt="Alexandre Leite" width="72" height="72" loading="lazy">
+                <div>
+                    <strong>Alexandre Leite</strong>
+                    <p>Digital marketing professional and journalist based in Contagem, Brazil. Five-plus years in SEO, paid media, CRM and content, and covered the 2026 Brazilian elections for Rádio Itatiaia.</p>
+                    <p class="author-links"><a href="../../index-en.html#resultados">See results</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html#contato">Contact</a></p>
+                </div>
+            </aside>
+        </article>
+        <section class="wrap more">
+            <h2>Keep reading</h2>
+            <div class="grid">
+                <a class="card" href="structured-data-schema-seo-ai.html"><span class="card-top c-blue">SEO and AI</span><span class="card-body"><strong>Structured Data for SEO and AI: What to Mark Up First on Your Site</strong><span>Schema is no magic, but it helps Google and AI understand who you are. Here is which structured data to mark up first and how to validate it.</span><small><time datetime="2026-10-21">October 21, 2026</time> · 3 min read</small></span></a>
+                <a class="card" href="how-to-get-cited-by-ai-aeo.html"><span class="card-top c-blue">SEO and AI</span><span class="card-body"><strong>How to Get Your Page Cited by AI: 6 Structure Fixes</strong><span>AI cites the page that answers first, not the longest one. Here are 6 structure fixes (AEO) to get your content into AI-generated answers.</span><small><time datetime="2026-10-09">October 9, 2026</time> · 5 min read</small></span></a>
+                <a class="card" href="crm-lifecycle-segmentation.html"><span class="card-top c-navy">CRM and automation</span><span class="card-body"><strong>CRM Segmentation: How to Group Customers by Lifecycle Stage</strong><span>Segmenting only by profile data leads to generic messages. Here is how to split your CRM by lifecycle stage and what to say at each one.</span><small><time datetime="2026-10-22">October 22, 2026</time> · 3 min read</small></span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-title">Let's talk</p>
+            <p>I'm open to marketing and content roles, remote or in the Belo Horizonte area.</p>
+            <p class="foot-links"><a href="../../index-en.html#contato">Contact</a><a href="https://www.linkedin.com/in/alexandreleitemkt/" target="_blank" rel="noopener">LinkedIn</a><a href="../../index-en.html">Portfolio</a></p>
+            <p class="foot-copy">&copy; 2026 Alexandre Leite · Contagem, MG</p>
+        </div>
+    </footer>
+</body>
+</html>
