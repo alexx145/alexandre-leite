@@ -1,0 +1,42 @@
+{
+  "slug": "spanish-content-for-us-hispanic-audiences",
+  "pt": "conteudo-em-espanhol-para-hispanicos-nos-eua",
+  "title": "Spanish Content for U.S. Hispanic Audiences: Why Adapting Beats Translating",
+  "seo_title": "Spanish Content in the U.S.: Adapt It, Don’t Just Translate",
+  "description": "How to create Spanish content for U.S. Hispanic audiences: when it pays off, how to adapt instead of translate and how to set up SEO, CRM and campaigns.",
+  "date": "2026-12-31",
+  "category": "Marketing",
+  "keywords": [
+    "Spanish content",
+    "Hispanic audience",
+    "Hispanic marketing in the U.S.",
+    "content localization",
+    "translation vs adaptation",
+    "hreflang",
+    "multilingual marketing"
+  ],
+  "quick_answer": "Spanish content for U.S. Hispanic audiences works when it’s adapted, not just translated. Start from the questions these customers ask, use neutral U.S. Spanish, keep the terms the market uses, have a native speaker review it and organize pages, campaigns and CRM by language so you can measure conversion.",
+  "body_html": "<p>Many U.S. companies serve customers who prefer to speak Spanish. The most common path is to take the English page, run it through a translator and publish. It looks efficient, but the result usually reads oddly, and the page almost never converts like the original.</p>\n<p>I worked in marketing at a vehicle dealership in the United States where a significant share of customers spoke Spanish, and the campaigns were reorganized by language precisely because language changes the whole ad. I speak Spanish and teach it, so I see up close the difference between a translated text and one written for the reader.</p>\n\n<h2>Why isn't translation enough?</h2>\n<p><strong>Because literal translation keeps the structure, examples and vocabulary of the English, and readers notice in the first sentence.</strong> The text is correct by the dictionary and distant to read.</p>\n<ul>\n<li><strong>Technical terms:</strong> some words have an established equivalent; others people simply use in English. Translating an acronym everyone knows in English hurts more than it helps.</li>\n<li><strong>Tone:</strong> Spanish lets you address the reader as \"tú\" or \"usted.\" The choice changes the relationship with the brand and needs to be consistent.</li>\n<li><strong>Examples:</strong> a case that makes sense to one reader may not to another. Adapting includes changing examples, not just words.</li>\n<li><strong>Search:</strong> people don't search in Spanish with the words of a translation. Many mix English and Spanish in the same query.</li>\n</ul>\n\n<h2>When is Spanish content worth it?</h2>\n<p><strong>It's worth it when the company already serves, or wants to serve, customers in Spanish, not only when the Spanish keyword has high volume.</strong> Many Hispanics in the U.S. are bilingual and search in English, so Spanish search volume often looks small. The value is elsewhere: trust and conversion among people who prefer to read in their own language.</p>\n<p>Before producing anything, look at the signals the company already has:</p>\n<ol>\n<li>Does customer service or sales already talk to customers in Spanish?</li>\n<li>Does the CRM record the customer's preferred language?</li>\n<li>Does Search Console show Spanish queries reaching the site?</li>\n<li>Do sales and support hear the same questions in Spanish every week?</li>\n</ol>\n<p>If two or more answers are yes, there's an audience waiting for content in their language.</p>\n\n<h2>How do you adapt instead of translate?</h2>\n<p>The process I follow starts with the audience's questions, not with a finished text.</p>\n<ul>\n<li><strong>Start with real questions.</strong> Ask the people who serve customers in Spanish what they hear most. Those questions become titles and subheadings.</li>\n<li><strong>Use neutral U.S. Spanish.</strong> Avoid regionalisms from a single country and forms like \"vosotros,\" which sound foreign to most of this audience.</li>\n<li><strong>Keep the market's terms.</strong> If customers say the acronym in English, use it and explain it once.</li>\n<li><strong>Change what's cultural.</strong> Examples, dates, contact options and even sentence length.</li>\n<li><strong>Have a native speaker review it.</strong> Someone from the audience or the support team catches what sounds artificial.</li>\n</ul>\n<table>\n<thead><tr><th>Point</th><th>Literal translation</th><th>Adaptation</th></tr></thead>\n<tbody>\n<tr><td>Starting point</td><td>The English text</td><td>The Hispanic audience's questions</td></tr>\n<tr><td>Vocabulary</td><td>The dictionary's</td><td>What customers use, including English terms</td></tr>\n<tr><td>Examples</td><td>Same as the original</td><td>Chosen for this reader</td></tr>\n<tr><td>Call to action</td><td>Translated</td><td>Tied to service in Spanish</td></tr>\n</tbody>\n</table>\n\n<h2>How do you organize SEO, campaigns and CRM by language?</h2>\n<p><strong>Each language needs its own page, its own campaign and a clear path to service in the same language.</strong> A page in Spanish doesn't help if the form leads to a follow-up in English.</p>\n<ul>\n<li><strong>SEO:</strong> separate URLs per language, hreflang tags linking the versions and a visible language switcher. Structure pages with direct questions and answers, as I showed in <a href=\"como-ser-citado-por-ia-aeo.html\">how to get cited by AI</a>.</li>\n<li><strong>Paid media:</strong> separate campaigns per language, because creative, copy and page change. I wrote about this in <a href=\"estrutura-de-campanhas-meta-ads.html\">Meta Ads campaign structure</a>.</li>\n<li><strong>CRM:</strong> record the preferred language and use that field to route the lead to someone who speaks Spanish, as I described in <a href=\"como-distribuir-leads-entre-vendedores-no-crm.html\">how to distribute leads among salespeople</a>.</li>\n<li><strong>Lifecycle:</strong> emails and messages stay in the customer's preferred language, from first contact to renewal.</li>\n</ul>\n\n<h2>How do you measure whether Spanish content is working?</h2>\n<p>Compare versions by what matters to the business: page conversion rate, time to first contact, email reply rate and sales by language. Traffic alone is misleading, because the Spanish-speaking audience tends to be smaller and more qualified. If the Spanish version converts well with little traffic, it's doing its job.</p>\n<blockquote>The short version: start from the questions of people who prefer Spanish, adapt vocabulary, tone and examples, have a native speaker review it and connect each page to service in the same language. Measure by conversion, not just visits.</blockquote>",
+  "faq": [
+    {
+      "q": "Does translating with AI solve Spanish content?",
+      "a": "AI helps with a first draft, but it doesn’t replace adaptation. Review vocabulary, tone and examples with someone who speaks Spanish and knows the audience before publishing."
+    },
+    {
+      "q": "Which Spanish should you use for U.S. audiences?",
+      "a": "A neutral Spanish, without strong regionalisms from a single country and without forms like \"vosotros.\" Terms the audience uses in English can stay in English, with an explanation the first time."
+    },
+    {
+      "q": "Is it worth it if the Spanish keyword has low volume?",
+      "a": "It can be. Many bilingual Hispanics search in English but prefer to read and talk in Spanish when deciding. The gain shows up more in conversion than in traffic."
+    },
+    {
+      "q": "Do I need a whole website in Spanish?",
+      "a": "Not at first. Start with the pages that most influence the decision, like FAQs, pricing and contact, and connect each one to service in Spanish."
+    },
+    {
+      "q": "How do you measure the results?",
+      "a": "Compare conversion, response time and sales by language. Recording the preferred language in the CRM is what makes that comparison possible."
+    }
+  ]
+}

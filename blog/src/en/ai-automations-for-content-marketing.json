@@ -1,0 +1,42 @@
+{
+  "slug": "ai-automations-for-content-marketing",
+  "pt": "automacoes-com-ia-para-marketing-de-conteudo",
+  "title": "5 AI Automations That Save Your Content Team Hours",
+  "seo_title": "5 AI Automations for Content Marketing Teams",
+  "description": "Five AI automations for content teams: traffic drop alerts, content decay, AI citation tracking, pre-publish checks and assisted repurposing.",
+  "date": "2027-01-03",
+  "category": "CRM e automação",
+  "keywords": [
+    "AI marketing automation",
+    "AI in content marketing",
+    "n8n",
+    "Make",
+    "Zapier",
+    "Search Console",
+    "SEO alerts"
+  ],
+  "quick_answer": "The AI automations that save content teams the most time are the ones that alert and prepare but leave the decision to a person: Search Console drop alerts, a content decay list, an AI citation monitor, automatic pre-publish checks and repurposing drafts for review.",
+  "body_html": "<p>A lot of a content team's time goes to repetitive tasks: opening Search Console to see what dropped, checking whether a text has a title and description of the right length, turning an approved article into a post and an email. These tasks matter, but they don't need to start from scratch every week.</p>\n<p>AI and automation tools handle this part well. The catch is not to turn automation into autopilot. The five below follow the same rule: the machine alerts and prepares, and a person decides.</p>\n\n<h2>Which automation pays off fastest?</h2>\n<p><strong>The Search Console alert for drops in clicks or rankings.</strong> Every Monday, the automation compares the week with the previous one, flags pages that dropped beyond an agreed threshold and sends a summary to the team's channel.</p>\n<p>With AI, the alert can come with a draft brief: which queries the page lost, what changed on competitors that rose and what's worth testing. The owner decides whether to act, postpone or dismiss.</p>\n\n<h2>What are the 5 automations and what does each one do?</h2>\n<table>\n<thead><tr><th>Automation</th><th>Trigger</th><th>What it delivers</th><th>Who decides</th></tr></thead>\n<tbody>\n<tr><td>1. Drop alert</td><td>Weekly, Search Console data</td><td>Pages that dropped and a draft brief</td><td>SEO owner</td></tr>\n<tr><td>2. Content decay</td><td>Monthly</td><td>Pages losing clicks for months, by priority</td><td>Content editor</td></tr>\n<tr><td>3. AI citation monitor</td><td>Weekly, fixed questions</td><td>Whether the brand is cited in ChatGPT, Perplexity and Gemini, and who's cited instead</td><td>Content strategy</td></tr>\n<tr><td>4. Pre-publish check</td><td>Every new piece</td><td>Title, description, links, questions and structured data checked</td><td>Whoever publishes</td></tr>\n<tr><td>5. Assisted repurposing</td><td>Approved article</td><td>Drafts for LinkedIn, email and short video</td><td>Reviewer and brand approval</td></tr>\n</tbody>\n</table>\n\n<h3>2. Content decay</h3>\n<p>Old pages lose clicks little by little, and nobody notices until the drop is big. A monthly list of the pages that lost the most over three months, ordered by each page's business value, becomes the update plan. I showed how to choose between updating, merging or redirecting in <a href=\"como-atualizar-conteudo-antigo-seo.html\">how to update old content</a>.</p>\n<h3>3. AI citation monitor</h3>\n<p>A fixed list of questions customers ask is sent to AI assistants every week. The automation records whether the brand appears and which sources appear instead. The gaps become topics. The measurement side is in <a href=\"trafego-de-ia-no-ga4-chatgpt-perplexity.html\">AI traffic in GA4</a>.</p>\n<h3>4. Pre-publish check</h3>\n<p>On my own blog, a script checks every article before it goes live: title and description length, quick answer, number of subheadings, FAQs and em dashes. If something fails, the text doesn't publish until it's fixed. It's simple and prevents silly mistakes at scale.</p>\n<h3>5. Assisted repurposing</h3>\n<p>When an article is approved, AI prepares versions for other channels, keeping numbers and claims exactly as in the original. The reviewer adjusts the tone and approves. The step by step is in <a href=\"reaproveitamento-de-conteudo-um-artigo-varios-canais.html\">content repurposing</a>.</p>\n\n<h2>Which tools should you use to build these automations?</h2>\n<p><strong>A workflow tool, a data source and an AI model are enough to start.</strong> n8n, Make, Zapier or Power Automate connect the pieces. Search Console, GA4 and the CRM provide the data. Claude, ChatGPT or Copilot write the summaries and drafts. The alert lands in Slack, Teams or email, where the team already works.</p>\n<p>The tool choice matters less than defining the flow: which data comes in, which rule triggers the alert, what the AI prepares and who approves.</p>\n\n<h2>Which precautions prevent problems?</h2>\n<ul>\n<li><strong>A person in the loop:</strong> nothing goes live without human approval, especially on health, money or legal topics.</li>\n<li><strong>Keep sensitive data out:</strong> don't send customers' personal data to AI tools without a legal basis and an agreement with the vendor.</li>\n<li><strong>One automation at a time:</strong> start with the one that solves the most frequent pain, then build the next.</li>\n<li><strong>Measure the gain:</strong> record how many hours a week the automation saves and how many alerts turned into action.</li>\n</ul>\n<p>I built an AI agent to qualify leads with the same logic of regularly reviewing its answers, as I described in <a href=\"agente-de-ia-para-qualificar-leads.html\">AI agent for lead qualification</a>. Automation earns the team's trust when people see it helps rather than decides on its own.</p>\n<blockquote>The short version: automate what repeats and leave the decision with whoever owns the result. Start with the Search Console drop alert, then the content decay list, and measure the hours saved.</blockquote>",
+  "faq": [
+    {
+      "q": "Does AI automation replace the content team?",
+      "a": "No. It clears repetitive tasks out of the way, like checking data and preparing drafts. Strategy, decisions and approval stay with people."
+    },
+    {
+      "q": "Do I need to know how to code to build these automations?",
+      "a": "Not necessarily. Tools like n8n, Make and Zapier let you build visual workflows. Understanding the data logic helps more than coding."
+    },
+    {
+      "q": "Where should I start?",
+      "a": "With the weekly Search Console drop alert. It’s simple to build, uses data the team already has and shows results in the first few weeks."
+    },
+    {
+      "q": "How do you keep AI from publishing something wrong?",
+      "a": "Make it a rule that no AI output goes live without human review, and ask the AI to keep numbers and claims exactly as in the approved source."
+    },
+    {
+      "q": "How do you measure whether an automation is worth it?",
+      "a": "Record the hours saved per week and how many alerts turned into action. If nobody acts on the alerts, adjust the rule or turn the automation off."
+    }
+  ]
+}

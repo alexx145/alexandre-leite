@@ -1,0 +1,42 @@
+{
+  "slug": "healthcare-seo-ymyl-content",
+  "pt": "seo-para-saude-conteudo-ymyl",
+  "title": "SEO for Healthcare Companies: How to Write YMYL Content Google and AI Trust",
+  "seo_title": "Healthcare SEO: How to Write Trustworthy YMYL Content",
+  "description": "What YMYL content is, why health and health benefits need extra care and how to write pages that Google and AI answers treat as trustworthy.",
+  "date": "2027-01-01",
+  "category": "SEO e IA",
+  "keywords": [
+    "healthcare SEO",
+    "YMYL content",
+    "E-E-A-T",
+    "healthcare marketing",
+    "health benefits content",
+    "AI in content",
+    "expert review"
+  ],
+  "quick_answer": "YMYL content is anything that can affect a reader’s health, money or safety, like pages about health plans and treatments. For Google and AI to trust it, the page needs a qualified author or reviewer, primary sources, an update date, plain language and no promises the company can’t keep.",
+  "body_html": "<p>A page explaining how to choose a health plan isn't the same as a page with cake recipes. If the first one is wrong, someone may make a bad decision about their health or their money. That's why search engines and AI assistants hold this kind of content to a higher standard.</p>\n<p>In this article I explain what changes in practice when the topic is health, benefits or insurance, and how to write so you get found and cited without putting the brand at risk.</p>\n\n<h2>What is YMYL content?</h2>\n<p><strong>YMYL stands for \"Your Money or Your Life,\" Google's name for topics that can affect people's health, financial stability or safety.</strong> Health, health plans, medications, taxes, insurance and investments are on that list.</p>\n<p>Google explains in its own guidance on <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" target=\"_blank\" rel=\"noopener\">helpful, reliable content</a> that it gives even more weight to trust signals on these topics. In practice, a YMYL page needs to show who wrote it, where the information comes from and why the reader should believe it.</p>\n\n<h2>Why do health and health plans need extra care?</h2>\n<p>Three reasons come up in almost every project in the field:</p>\n<ul>\n<li><strong>Mistakes have a real cost.</strong> Wrong information about coverage, deadlines or price can lead someone to choose badly or skip care.</li>\n<li><strong>The rules change.</strong> Regulations, limits and deadlines are revised often, and a text that was right last year may be wrong today.</li>\n<li><strong>Trust decides.</strong> People choosing a benefit for their family or employees compare sources before deciding. A generic page loses to one that shows sources and accountable people.</li>\n</ul>\n\n<h2>What does YMYL content need?</h2>\n<p><strong>It needs identified owners, verifiable sources, an update date and language that separates information from advice.</strong> The table below sums up what I check before publishing.</p>\n<table>\n<thead><tr><th>Element</th><th>How to show it on the page</th></tr></thead>\n<tbody>\n<tr><td>Author or reviewer</td><td>Name, role and why the person knows the topic; in health, review by a qualified professional</td></tr>\n<tr><td>Sources</td><td>Links to official bodies, regulations and primary documents, not to other blogs</td></tr>\n<tr><td>Updates</td><td>A visible last-reviewed date and someone responsible for reviewing when rules change</td></tr>\n<tr><td>Limits</td><td>Making clear when the reader should talk to a professional or to customer service</td></tr>\n<tr><td>Transparency</td><td>Who the company is, what it sells and how to get in touch</td></tr>\n</tbody>\n</table>\n<p>I wrote more about showing real experience in the text in <a href=\"e-e-a-t-experiencia-no-conteudo.html\">E-E-A-T and experience in content</a>.</p>\n\n<h2>How do you use AI without putting the page at risk?</h2>\n<p><strong>Use AI for structure, drafts and clarity checks, never as the source of the information.</strong> Every claim about health, price or coverage needs to trace back to a primary source before it goes live.</p>\n<ul>\n<li>Ask AI to list the claims in the draft that need a source, instead of asking it to come up with the source.</li>\n<li>Never put patient or customer data into AI tools. Work only with public or anonymized information.</li>\n<li>Define who approves: health content goes through a subject-matter reviewer before publishing, and the approval is recorded.</li>\n</ul>\n<p>The full workflow, from brief to human review, is in <a href=\"fluxo-de-conteudo-com-ia-revisao-humana.html\">AI content workflow</a>, and number checking is in <a href=\"como-checar-dados-antes-de-publicar.html\">how to fact-check before publishing</a>.</p>\n\n<h2>How do you structure the page for Google and for AI answers?</h2>\n<p>The structure that works for search engines also helps AI assistants understand and cite the page:</p>\n<ol>\n<li>A title with the question the reader asks.</li>\n<li>A direct answer in the first two sentences.</li>\n<li>Question-style subheadings, each with a complete answer.</li>\n<li>FAQs at the end, with short answers.</li>\n<li>Article and FAQ structured data, as I showed in <a href=\"dados-estruturados-schema-seo-e-ia.html\">structured data</a>.</li>\n<li>Periodic review, updating the date only when the content actually changed.</li>\n</ol>\n\n<h2>What do I bring from the newsroom to this kind of content?</h2>\n<p>In journalism, I learned that information without a source doesn't go on air. I bring the same rule to brand content, and it matters even more on YMYL topics. At Saipos, I worked on SEO and content with that discipline of research and structure, and organic positioning grew 30%, as I show in my <a href=\"../#resultados\">portfolio results</a>.</p>\n<blockquote>The short version: in health and benefits, show who wrote and who reviewed, use primary sources, keep the update date visible, use AI only as support and never promise what the company can't guarantee.</blockquote>",
+  "faq": [
+    {
+      "q": "What does YMYL mean?",
+      "a": "It stands for \"Your Money or Your Life.\" Google uses the term for topics that can affect people’s health, money or safety, like health, insurance and finance."
+    },
+    {
+      "q": "Does health content have to be written by a doctor?",
+      "a": "Not necessarily, but it needs review by someone qualified in the topic and reliable sources. Showing the reviewer’s name and role on the page builds trust."
+    },
+    {
+      "q": "Can I use AI to write health content?",
+      "a": "You can use it for structure and drafts, as long as every claim is checked against a primary source and the text goes through expert review. Never use patient data in AI tools."
+    },
+    {
+      "q": "How often should you review a YMYL page?",
+      "a": "Whenever the rule, price or coverage changes, and at least once a year. Update the date only when the content actually changes."
+    },
+    {
+      "q": "What do AI answers consider when citing a page?",
+      "a": "Clarity of the answer, question-based structure, sources and trust signals. Pages with a direct answer up top and identified owners tend to have a better chance."
+    }
+  ]
+}

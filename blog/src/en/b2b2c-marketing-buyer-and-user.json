@@ -1,0 +1,38 @@
+{
+  "slug": "b2b2c-marketing-buyer-and-user",
+  "pt": "marketing-b2b2c-quem-compra-e-quem-usa",
+  "title": "B2B2C Marketing: How to Talk to the People Who Buy and the People Who Use",
+  "seo_title": "B2B2C Marketing: How to Reach Both the Buyer and the User",
+  "description": "In B2B2C, one company buys and someone else uses. How to separate messages, channels and metrics for the buyer and the end user without losing the link.",
+  "date": "2027-01-02",
+  "category": "Marketing",
+  "keywords": [
+    "B2B2C marketing",
+    "B2B2C",
+    "employee benefits",
+    "lifecycle marketing",
+    "onboarding",
+    "retention",
+    "buyer and user"
+  ],
+  "quick_answer": "B2B2C marketing is when one company buys a solution and someone else uses it, like a benefit HR offers employees. It works with two tracks: decision content for the buyer and usage content for the end user. Real usage becomes the strongest argument when the company renews.",
+  "body_html": "<p>In some businesses, the person who signs the contract isn't the person who uses the product. HR buys the benefit, and employees are the ones who need to understand how to use it. The company picks the system, and its customers are the ones who go through the experience. This model has a name: B2B2C.</p>\n<p>The most common mistake is treating both audiences with the same message. The buyer wants to know about cost, implementation effort and risk. The user wants to know what changes in their life and how to get started. Below is how I organize marketing when both exist.</p>\n\n<h2>What is B2B2C marketing?</h2>\n<p><strong>B2B2C is the model in which a company sells to another company, but the value only appears when that company's end customers use the product.</strong> Employee benefits, employer health plans, meal benefits, payroll apps and platforms used by other businesses' customers are common examples.</p>\n<p>Marketing needs to win the sale with the buyer and then make sure users adopt the product. If users don't use it, renewal is at risk, no matter how good the sale was.</p>\n\n<h2>Why doesn't the same message work for both audiences?</h2>\n<p><strong>Because buyers and users have different questions, channels and measures of success.</strong> The table sums up the differences that come up most.</p>\n<table>\n<thead><tr><th>Point</th><th>Buyer (company)</th><th>End user</th></tr></thead>\n<tbody>\n<tr><td>Main question</td><td>How much does it cost, how much work is it and what's the risk?</td><td>What do I get and how do I start?</td></tr>\n<tr><td>Moment</td><td>Evaluation, proposal and renewal</td><td>Enrollment, first use and ongoing use</td></tr>\n<tr><td>Channels</td><td>Website, LinkedIn, email, sales conversations</td><td>Welcome email, SMS, app, HR materials</td></tr>\n<tr><td>Metric</td><td>Opportunities, sales and renewal</td><td>Activation, usage and satisfaction</td></tr>\n</tbody>\n</table>\n\n<h2>How do you build a track for each audience?</h2>\n<h3>The buyer track</h3>\n<p>Decision content: pages that answer evaluators' questions, honest comparisons, clear explanations of cost and implementation, and an email sequence that follows the buying cycle. The sales team's questions are the best source of topics, as I showed in <a href=\"conteudo-fundo-de-funil-perguntas-de-vendas.html\">bottom-of-funnel content</a>.</p>\n<h3>The user track</h3>\n<p>Usage content: a clear welcome, one simple first step, reminders at the right moments and answers to the most common questions. Here, segmenting by lifecycle stage makes all the difference, as I described in <a href=\"segmentacao-de-base-no-crm-ciclo-de-vida.html\">CRM lifecycle segmentation</a>.</p>\n<h3>Materials for the go-between</h3>\n<p>Between the two tracks there's someone who passes the information along, like HR or a manager. Making that person's job easier with ready-made kits, announcement copy and a reminder calendar greatly increases adoption. It's internal communication done for another company.</p>\n\n<h2>How does end-user usage help you sell to the company?</h2>\n<p><strong>Real usage is the strongest argument at renewal.</strong> When buyers see that people use the product and like it, the conversation shifts from price to value.</p>\n<ul>\n<li>Simple adoption and satisfaction reports for the buyer, sent before renewal.</li>\n<li>User testimonials, with permission, to use in decision content.</li>\n<li>Recurring user questions turned into content, which cuts support tickets and improves the experience.</li>\n</ul>\n<p>At a subscription SaaS where I worked, I handled retention, churn and win-back campaigns. What became clear is that renewal starts on the first day of use, not in the month the contract expires.</p>\n\n<h2>Which mistakes hurt B2B2C marketing the most?</h2>\n<ul>\n<li><strong>One message for everyone:</strong> buyers find it shallow and users find it too technical.</li>\n<li><strong>Forgetting the user after the sale:</strong> without onboarding, the product becomes a benefit nobody uses.</li>\n<li><strong>Measuring only leads:</strong> in B2B2C, activation and usage are indicators of future revenue.</li>\n<li><strong>Ignoring the user's language:</strong> if part of the audience prefers another language, the usage track needs to be in it. I wrote about this in <a href=\"conteudo-em-espanhol-para-hispanicos-nos-eua.html\">Spanish content for Hispanic audiences</a>.</li>\n</ul>\n<blockquote>The short version: separate the buyer's decision track from the end user's usage track, help whoever bridges the two and use usage data as your renewal argument.</blockquote>",
+  "faq": [
+    {
+      "q": "What’s the difference between B2B, B2C and B2B2C?",
+      "a": "In B2B, one company sells to another. In B2C, it sells directly to consumers. In B2B2C, it sells to a company, but the value depends on that company’s end customers using the product."
+    },
+    {
+      "q": "Who is the main audience in B2B2C?",
+      "a": "Both. The buyer decides the sale and the renewal, and the end user decides whether the product gets used. Marketing needs a track for each."
+    },
+    {
+      "q": "Which metrics should you track in B2B2C?",
+      "a": "On the buyer side, opportunities, sales and renewal. On the user side, activation, usage and satisfaction. The two sets connect at renewal."
+    },
+    {
+      "q": "How do you help HR or managers promote the product?",
+      "a": "With ready-made materials: announcement copy, pieces for internal channels, FAQs and a reminder calendar. The less work for the go-between, the higher the adoption."
+    }
+  ]
+}
