@@ -1,0 +1,46 @@
+{
+  "slug": "como-ser-citado-por-la-ia-aeo",
+  "pt": "como-ser-citado-por-ia-aeo",
+  "title": "Cómo lograr que la IA cite tu página: 6 ajustes de estructura",
+  "seo_title": "Cómo ser citado por la IA: 6 ajustes de AEO en tu página",
+  "description": "La IA cita la página que responde primero, no la más larga. Mira 6 ajustes de estructura (AEO) para que tu contenido aparezca en respuestas de IA.",
+  "date": "2026-10-09",
+  "category": "SEO e IA",
+  "keywords": [
+    "AEO",
+    "GEO",
+    "SEO para IA",
+    "Answer Engine Optimization",
+    "ser citado por la IA",
+    "pirámide invertida",
+    "marketing de contenidos"
+  ],
+  "quick_answer": "Para que la IA cite una página, la respuesta debe ir justo después de un subtítulo en forma de pregunta, en dos o tres frases que se entiendan solas. Trata un tema por bloque, usa los términos exactos, indica la fuente y la fecha de los datos e identifica al autor. La IA usa fragmentos, no páginas enteras.",
+  "body_html": "<p>En la búsqueda con IA, la respuesta que ve la persona suele armarse con fragmentos de varias páginas. ChatGPT, Gemini, Perplexity y los resúmenes con IA de Google leen páginas, separan partes y reescriben o citan las que resuelven la pregunta. Un fragmento solo se aprovecha cuando se entiende por sí solo, fuera del artículo de donde salió.</p>\n<p>Por eso muchas páginas buenas quedan fuera. El contenido es correcto, pero la respuesta aparece recién en el sexto párrafo, después de una introducción larga. Para el lector con prisa, para el buscador y para la IA, es como si no existiera.</p>\n\n<h2>¿Qué es AEO y por qué la estructura pesa tanto?</h2>\n<p><strong>AEO (Answer Engine Optimization) es el trabajo de preparar un contenido para que los asistentes de IA y los buscadores lo usen como respuesta.</strong> También verás el término GEO (Generative Engine Optimization) para la misma idea. No reemplaza al SEO: la página sigue necesitando ser encontrada, rastreada y considerada confiable. Lo que cambia es el cuidado con la forma en que se escribe cada fragmento.</p>\n<p>En el SEO tradicional, la competencia es por la posición de la página entera. En la respuesta generada por IA, la competencia es por fragmento. Una página puede estar bien posicionada y aun así no ser citada, porque ninguno de sus párrafos responde a la pregunta de forma directa y completa.</p>\n\n<h2>¿Cuáles son los 6 ajustes que reviso en una página?</h2>\n<p>Esta es la lista que uso cuando reviso un contenido pensando en SEO y en AEO al mismo tiempo. Ningún punto exige una herramienta paga.</p>\n<h3>1. Pregunta en el subtítulo</h3>\n<p>Escribe el subtítulo como lo preguntaría una persona. \"¿Cómo funciona el pedido en línea?\" funciona mejor que \"Funcionamiento\". La pregunta en el subtítulo le avisa al lector y a la máquina qué duda resuelve ese bloque.</p>\n<h3>2. La respuesta justo debajo</h3>\n<p>En las dos o tres primeras frases después del subtítulo, entrega la respuesta. El detalle, el contexto y el ejemplo vienen después. Si alguien lee solo ese comienzo, ya debe salir con la duda resuelta.</p>\n<h3>3. Un tema por bloque</h3>\n<p>Cada sección trata una sola cosa y se sostiene sin el resto del texto. Evita frases como \"como vimos arriba\" o \"como se explicó antes\". Fuera de la página, no significan nada.</p>\n<h3>4. Términos exactos</h3>\n<p>Usa el nombre del producto, de la categoría y del concepto. Cambia \"esta solución\" y \"la herramienta\" por el nombre real. Los pronombres y los apodos obligan a la IA a adivinar de qué hablas, y puede preferir una página que lo dejó claro.</p>\n<h3>5. Fuente y fecha</h3>\n<p>Di de dónde salió cada dato y cuándo se actualizó la página. Un número sin fuente le quita confianza al lector y es un motivo para que el fragmento se ignore. Si no tienes la fuente, escribe sin el número.</p>\n<h3>6. Autor identificado</h3>\n<p>Muestra quién escribió y por qué esa persona sabe del tema. Nombre, cargo, una línea de experiencia y un enlace al perfil profesional son suficientes. Un contenido sin autor parece contenido de nadie.</p>\n\n<h2>¿Cómo queda una sección antes y después del ajuste?</h2>\n<p>El ejemplo de abajo usa una duda común en el sitio de un sistema para restaurantes. El contenido es el mismo en las dos versiones. Solo cambian el orden y la forma.</p>\n<table>\n<thead><tr><th>Elemento</th><th>Antes</th><th>Después</th></tr></thead>\n<tbody>\n<tr><td>Subtítulo</td><td>Funcionamiento</td><td>¿Cómo funciona el pedido en línea?</td></tr>\n<tr><td>Primera frase</td><td>Contexto sobre el mercado de delivery</td><td>El cliente elige los productos, paga y sigue la entrega desde el celular</td></tr>\n<tr><td>Dónde está la respuesta</td><td>En el sexto párrafo</td><td>En las dos primeras frases</td></tr>\n<tr><td>Cómo se nombra el producto</td><td>\"Esta solución\"</td><td>Nombre del producto y de la categoría</td></tr>\n<tr><td>Datos</td><td>Número sin origen</td><td>Número con fuente y fecha</td></tr>\n<tr><td>Autoría</td><td>Sin firma</td><td>Nombre, cargo y enlace del autor</td></tr>\n</tbody>\n</table>\n\n<h2>¿Conviene más reorganizar una página o escribir otra?</h2>\n<p><strong>En la mayoría de los casos, reorganizar una página que ya existe rinde más que escribir otra desde cero.</strong> La página antigua ya fue rastreada, puede tener enlaces que apuntan a ella y suele tener historial de búsquedas en Google Search Console. Solo falta poner la respuesta en el lugar correcto.</p>\n<p>Cuando trabajé con contenido en un SaaS de gestión para restaurantes, el posicionamiento orgánico del sitio creció 30% con SEO técnico y de contenido. Lo que me quedó de ese trabajo es que revisar lo que ya estaba publicado fue una parte importante del resultado. Encuentras este y otros casos en la sección de <a href=\"../#resultados\">resultados de mi portafolio</a>.</p>\n<p>Un orden de trabajo que funciona bien:</p>\n<ol>\n<li>Lista las páginas que ya reciben impresiones en Google Search Console.</li>\n<li>Para cada una, anota la pregunta principal que debería responder.</li>\n<li>Revisa si la respuesta está en las primeras frases del bloque correcto.</li>\n<li>Aplica los 6 ajustes y actualiza la fecha de la página.</li>\n<li>Acompáñala unas semanas antes de volver a tocarla.</li>\n</ol>\n\n<h2>¿Qué tiene que ver el periodismo con esto?</h2>\n<p>El periodismo llama a esta técnica pirámide invertida: lo más importante va primero y los detalles aparecen en orden decreciente de importancia. Existe porque el lector puede detenerse en cualquier párrafo y aun así tiene que salir informado.</p>\n<p>Soy periodista de formación y uso la misma lógica en el marketing de contenidos. La pregunta que me hago al revisar un texto es simple: si la persona lee solo este bloque, ¿lo entiende? Si la respuesta es sí, el fragmento sirve para el lector con prisa, para el buscador y para la IA.</p>\n<blockquote>En resumen: pregunta en el subtítulo, respuesta en las primeras frases, un tema por bloque, términos exactos, fuente con fecha y autor identificado.</blockquote>",
+  "faq": [
+    {
+      "q": "¿Qué es AEO?",
+      "a": "AEO (Answer Engine Optimization) es la preparación de un contenido para que los asistentes de IA y los buscadores lo usen como respuesta. En la práctica, significa escribir respuestas directas, completas y fáciles de extraer, justo debajo de subtítulos en forma de pregunta."
+    },
+    {
+      "q": "¿El AEO reemplaza al SEO?",
+      "a": "No. La página todavía necesita ser rastreada, indexada y considerada confiable, que es el trabajo del SEO. El AEO suma el cuidado con la forma de cada fragmento, para que pueda citarse fuera de la página."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre AEO y GEO?",
+      "a": "Los dos términos se usan para la misma idea: optimizar contenido para respuestas generadas por IA. GEO significa Generative Engine Optimization. El nombre varía entre profesionales, pero las prácticas son las mismas."
+    },
+    {
+      "q": "¿Un texto largo ayuda a que la IA te cite?",
+      "a": "El tamaño por sí solo no ayuda. Lo que cuenta es tener un fragmento que responda la pregunta de forma directa y que se entienda aislado. Un texto largo con la respuesta escondida en el medio suele perder frente a uno más corto que responde primero."
+    },
+    {
+      "q": "¿Necesito reescribir todo mi sitio?",
+      "a": "No. Empieza por las páginas que ya reciben impresiones en Google Search Console y reorganiza cada una: pregunta en el subtítulo, respuesta en las primeras frases, fuente, fecha y autor. Reorganizar suele rendir más que crear páginas nuevas."
+    },
+    {
+      "q": "¿Cómo saber si una IA está citando mi página?",
+      "a": "Haz en las herramientas de IA las preguntas que haría tu público y mira qué fuentes aparecen. También conviene seguir en Google Search Console las consultas en forma de pregunta y el tráfico de referencia que llega desde asistentes de IA en tu herramienta de analítica."
+    }
+  ]
+}

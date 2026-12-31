@@ -1,0 +1,38 @@
+{
+  "slug": "segmentacion-en-el-crm-por-ciclo-de-vida",
+  "pt": "segmentacao-de-base-no-crm-ciclo-de-vida",
+  "title": "Segmentación en el CRM: cómo dividir clientes por ciclo de vida",
+  "seo_title": "Segmentación en el CRM por ciclo de vida del cliente",
+  "description": "Segmentar solo por datos de registro genera mensajes genéricos. Mira cómo dividir la base del CRM por ciclo de vida y qué comunicar en cada etapa.",
+  "date": "2026-10-22",
+  "category": "CRM e automação",
+  "keywords": [
+    "segmentación de base",
+    "segmentación en el CRM",
+    "ciclo de vida del cliente",
+    "lifecycle marketing",
+    "flujos de relación",
+    "retención",
+    "onboarding"
+  ],
+  "quick_answer": "Segmentar la base por ciclo de vida es agrupar contactos según el momento de su relación con la empresa, como nuevo, activo, en riesgo, inactivo y perdido, y no solo por datos de registro. Cada etapa recibe un objetivo y un flujo propio: enseñar al inicio, aportar valor en el medio y reactivar a quien se enfrió.",
+  "body_html": "<p>Muchas bases de CRM se segmentan por ciudad, cargo o rango de precio. Esos datos ayudan, pero dicen poco sobre lo que la persona necesita escuchar ahora. Un cliente que compró ayer y otro que no aparece hace seis meses pueden tener el mismo perfil y necesitar mensajes opuestos.</p>\n<p>En este texto muestro cómo organizo la base por ciclo de vida y qué entra en cada etapa.</p>\n\n<h2>¿Qué es la segmentación por ciclo de vida?</h2>\n<p><strong>Es dividir la base según el momento de la relación con la empresa, usando comportamiento: fecha de la última compra, uso del producto, apertura de mensajes y atrasos.</strong> El dato de registro sigue siendo útil para personalizar, pero es el momento el que define el objetivo de la comunicación.</p>\n\n<h2>¿Cuáles son las etapas y qué comunicar en cada una?</h2>\n<table>\n<thead><tr><th>Etapa</th><th>Señal en el CRM</th><th>Objetivo</th><th>Ejemplo de acción</th></tr></thead>\n<tbody>\n<tr><td>Nuevo</td><td>Primera compra o alta reciente</td><td>Enseñar a usar y confirmar la elección</td><td>Bienvenida y onboarding en los primeros 90 días</td></tr>\n<tr><td>Activo</td><td>Compra o uso frecuente</td><td>Aportar más valor</td><td>Contenido útil, beneficios, upgrade en el momento justo</td></tr>\n<tr><td>En riesgo</td><td>Caída de uso, primer atraso, no abre mensajes</td><td>Evitar la salida</td><td>Flujo preventivo con reconocimiento, no con promociones</td></tr>\n<tr><td>Inactivo</td><td>Meses sin compra ni uso</td><td>Retomar la conversación</td><td>Win-back corto, empezando por el motivo de su interés</td></tr>\n<tr><td>Perdido</td><td>Canceló o pidió salir</td><td>Respetar y aprender</td><td>Encuesta de salida y, si lo autoriza, contacto futuro espaciado</td></tr>\n</tbody>\n</table>\n\n<h2>¿Cómo definir los criterios de cada etapa?</h2>\n<p><strong>Usa reglas que cualquier persona del equipo pueda aplicar de la misma forma y que el CRM pueda calcular solo.</strong> \"Cliente desconectado\" es vago. \"Sin compra en los últimos 90 días y sin abrir correos en los últimos 60\" es aplicable.</p>\n<ul>\n<li><strong>Elige pocas señales.</strong> Recencia, frecuencia y un indicador de uso suelen bastar para empezar.</li>\n<li><strong>Ajusta al ciclo del producto.</strong> En una suscripción mensual, 30 días sin uso ya es alerta. En la compra de un auto, el intervalo es de años.</li>\n<li><strong>Haz que el cambio de etapa sea automático.</strong> El contacto cambia de etapa solo cuando cambia su comportamiento y entra en el flujo correcto.</li>\n</ul>\n\n<h2>¿Cómo empezar con la base que ya tienes?</h2>\n<ol>\n<li><strong>Exporta la base con tres columnas:</strong> fecha de la última compra o uso, cantidad de compras y fecha de la última interacción con mensajes.</li>\n<li><strong>Clasifica cada contacto en una etapa</strong> usando las reglas que escribiste. Una hoja de cálculo sirve al principio.</li>\n<li><strong>Elige una etapa para empezar.</strong> En general, los contactos en riesgo dan el retorno más rápido, porque todavía recuerdan a la empresa.</li>\n<li><strong>Arma un flujo corto para esa etapa</strong> y mídelo contra un grupo de control antes de ampliarlo a las demás.</li>\n</ol>\n\n<h2>¿Qué errores evitar?</h2>\n<ul>\n<li><strong>Crear demasiados segmentos.</strong> Diez segmentos sin flujo propio son solo filtros. Empieza con cinco y una acción clara para cada uno.</li>\n<li><strong>Mandar promociones a quien está en riesgo.</strong> Para quien se está alejando, el reconocimiento y la utilidad suelen funcionar mejor que un descuento.</li>\n<li><strong>Olvidar el consentimiento.</strong> Segmentar no cambia las reglas de privacidad, como la LGPD en Brasil o CAN-SPAM en EE. UU. Cada contacto necesita una base legal y una salida fácil.</li>\n<li><strong>No medir por etapa.</strong> Sigue cuántos contactos pasan de una etapa a otra cada mes. Ese flujo muestra si la estrategia funciona.</li>\n</ul>\n\n<h2>¿De dónde viene esta visión?</h2>\n<p>En un SaaS por suscripción trabajé en acciones de retención, reducción de churn, reactivación y win-back, con comunicación para cada etapa del ciclo de vida. Después, en una concesionaria de vehículos en EE. UU., implementé el CRM como base central, estructuré el recorrido del lead hasta la venta y armé flujos segmentados de correo y SMS, con flujos de reactivación para quien se enfriaba. En los dos modelos, segmentar por momento fue lo que permitió mandar menos mensajes y más relevantes.</p>",
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre la segmentación por registro y por ciclo de vida?",
+      "a": "La de registro agrupa por quién es la persona, como ciudad o cargo. La de ciclo de vida agrupa por el momento de la relación, como nuevo, activo o en riesgo. La segunda define el objetivo del mensaje y la primera ayuda a personalizarlo."
+    },
+    {
+      "q": "¿Cuántos segmentos crear en el CRM?",
+      "a": "Empieza con unas cinco etapas, cada una con un objetivo y un flujo propio. Crea segmentos nuevos solo cuando haya una acción distinta para ellos."
+    },
+    {
+      "q": "¿Qué datos usar para segmentar por ciclo de vida?",
+      "a": "La recencia de la última compra o uso, la frecuencia y señales de interacción, como apertura de mensajes y atrasos de pago, suelen bastar para empezar."
+    },
+    {
+      "q": "¿La segmentación por ciclo de vida sirve para empresas pequeñas?",
+      "a": "Sí. Incluso una hoja de cálculo o un CRM simple puede separar clientes nuevos, activos e inactivos por la fecha de la última compra, y eso ya mejora la relevancia de los mensajes."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "lead-scoring-como-priorizar-leads",
+  "pt": "lead-scoring-como-priorizar-leads",
+  "title": "Lead scoring: cómo priorizar leads sin una herramienta cara",
+  "seo_title": "Lead scoring: cómo priorizar leads sin herramientas caras",
+  "description": "Qué es el lead scoring, cómo armar una puntuación simple con perfil e interés, dónde entra el BANT y cómo validar los pesos en el CRM.",
+  "date": "2026-12-22",
+  "category": "CRM e automação",
+  "keywords": [
+    "lead scoring",
+    "calificación de leads",
+    "BANT",
+    "CRM",
+    "priorizar leads",
+    "marketing y ventas"
+  ],
+  "quick_answer": "El lead scoring consiste en dar puntos a cada lead según su perfil, que muestra si se parece a quienes te compran, y según su interés, que muestra qué tan cerca está de comprar. Suma los puntos, define rangos de prioridad y pon la nota en el CRM. Después compara la conversión por rango y ajusta los pesos cada mes.",
+  "body_html": "<p>Cuando llegan más leads de los que el equipo comercial puede atender, alguien termina eligiendo a quién atender primero. Sin criterio, la elección se vuelve una corazonada: el lead más reciente, el nombre conocido, el que mandó el mensaje más largo. Y el lead que estaba listo para comprar espera hasta enfriarse.</p>\n<p>El lead scoring es darle una puntuación a cada lead, según señales de interés y de encaje, para que el equipo sepa por dónde empezar. Se puede hacer una versión simple, sin una herramienta cara, y mejorarla con el tiempo.</p>\n\n<h2>¿Qué es el lead scoring?</h2>\n<p>Es un sistema de puntos. Cada característica o acción del lead suma puntos, y el total indica la prioridad. Un lead que pidió presupuesto, tiene el perfil de tu cliente ideal y respondió rápido queda arriba. Uno que solo descargó un material y no tiene el perfil va a nutrición.</p>\n<p>El objetivo no es acertar siempre. Es lograr que el equipo dedique más tiempo a quienes tienen más chances de convertirse en clientes.</p>\n\n<h2>¿Cuáles son los dos tipos de señales: perfil e interés?</h2>\n<ul>\n<li><strong>Perfil (encaje):</strong> indica si el lead se parece a quienes te compran. Ejemplos: sector, tamaño de la empresa, cargo, zona atendida, rango de presupuesto.</li>\n<li><strong>Interés (comportamiento):</strong> indica qué tan cerca está de la compra. Ejemplos: pidió presupuesto, visitó la página de precios, respondió un correo, agendó una conversación.</li>\n</ul>\n<p>Un lead con perfil alto e interés bajo necesita nutrición. Uno con interés alto y perfil bajo merece una conversación rápida para entender si tiene sentido. Los dos altos son prioridad.</p>\n\n<h2>¿Cómo armar un lead scoring simple en 5 pasos?</h2>\n<ol>\n<li><strong>Mira a quienes ya compraron.</strong> Haz una lista de lo que tenían en común tus mejores clientes cuando llegaron. Ese es tu punto de partida.</li>\n<li><strong>Elige pocos criterios.</strong> De cuatro a seis bastan al principio. Por ejemplo: sector correcto, cargo con poder de decisión, pidió presupuesto, plazo para comprar.</li>\n<li><strong>Dales pesos distintos.</strong> Pedir presupuesto vale más que abrir un correo. Una escala simple de 0 a 100 facilita la lectura.</li>\n<li><strong>Define los rangos.</strong> Por ejemplo: arriba de 70, el vendedor llama el mismo día; entre 40 y 70, entra en una secuencia de contacto; abajo de 40, va a nutrición.</li>\n<li><strong>Ponlo en el CRM.</strong> La puntuación tiene que aparecer donde trabaja el vendedor, con la regla de quién atiende cada rango. Si la distribución todavía es confusa, mira <a href=\"como-distribuir-leads-entre-vendedores-no-crm.html\">cómo distribuir leads entre vendedores en el CRM</a>.</li>\n</ol>\n\n<h2>¿Y dónde entra el BANT?</h2>\n<p>El BANT es una forma clásica de calificar leads en ventas B2B, con cuatro preguntas: si hay presupuesto (Budget), quién decide (Authority), cuál es la necesidad (Need) y cuál es el plazo (Timing). Combina bien con el lead scoring: cada respuesta puede convertirse en puntos.</p>\n<p>Estas preguntas pueden ir en el formulario, en la primera conversación o en una atención automática. Un agente de IA, por ejemplo, puede hacerlas fuera del horario comercial y registrar las respuestas en el CRM. Escribí sobre esto en <a href=\"agente-de-ia-para-qualificar-leads.html\">agente de IA para calificar leads</a>.</p>\n\n<h2>¿Cómo saber si la puntuación es correcta?</h2>\n<p>El lead scoring es una hipótesis hasta que se prueba. Cada mes, compara:</p>\n<ul>\n<li><strong>Conversión por rango:</strong> ¿los leads con puntuación alta cierran más que los de puntuación baja? Si no, los pesos están mal.</li>\n<li><strong>Tiempo de respuesta:</strong> ¿los leads calientes se atienden primero?</li>\n<li><strong>La opinión del equipo comercial:</strong> ¿los vendedores están de acuerdo con la prioridad? Suelen notar señales que todavía no están en la regla.</li>\n</ul>\n<p>Ajusta los pesos de a poco y registra cada cambio, para saber qué mejoró el resultado.</p>\n\n<h2>¿Cuáles son los errores comunes?</h2>\n<ul>\n<li>Crear demasiados criterios y que nadie entienda la nota.</li>\n<li>Puntuar solo el comportamiento e ignorar el perfil, llenando la cima de curiosos.</li>\n<li>Armar la regla sin escuchar al equipo comercial.</li>\n<li>No revisar nunca los pesos después del lanzamiento.</li>\n</ul>",
+  "faq": [
+    {
+      "q": "¿Necesito una herramienta paga para hacer lead scoring?",
+      "a": "No. Puedes empezar con una hoja de cálculo o con campos en el CRM que ya usas. Lo importante es tener criterios claros y revisar los pesos según los resultados."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre lead scoring y BANT?",
+      "a": "El lead scoring es el sistema de puntos. El BANT es un conjunto de preguntas de calificación: presupuesto, quién decide, necesidad y plazo. Las respuestas del BANT pueden convertirse en puntos del lead scoring."
+    },
+    {
+      "q": "¿Cuántos criterios debo usar?",
+      "a": "Empieza con cuatro a seis. Con más que eso, la nota se vuelve difícil de entender y el equipo deja de confiar en ella."
+    },
+    {
+      "q": "¿Cada cuánto revisar la puntuación?",
+      "a": "Una revisión mensual es un buen ritmo al principio. Compara la conversión de cada rango y habla con el equipo comercial antes de cambiar los pesos."
+    }
+  ]
+}

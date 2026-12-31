@@ -1,0 +1,38 @@
+{
+  "slug": "datos-estructurados-schema-seo-e-ia",
+  "pt": "dados-estruturados-schema-seo-e-ia",
+  "title": "Datos estructurados para SEO e IA: qué marcar primero en tu sitio",
+  "seo_title": "Datos estructurados para SEO e IA: qué marcar primero",
+  "description": "El schema no hace milagros, pero ayuda a Google y a las IA a entender quién eres. Mira qué datos estructurados marcar primero y cómo validarlos.",
+  "date": "2026-10-21",
+  "category": "SEO e IA",
+  "keywords": [
+    "datos estructurados",
+    "schema markup",
+    "schema.org",
+    "SEO para IA",
+    "GEO",
+    "AEO",
+    "JSON-LD"
+  ],
+  "quick_answer": "Empieza por los datos estructurados que describen quién está detrás del sitio: Organization o Person en la página de inicio, Article en los posts con autor y fecha, y BreadcrumbList en la navegación. Usa JSON-LD, marca solo lo que aparece en la página y valida con las herramientas de Google antes de publicar.",
+  "body_html": "<p>Los datos estructurados son un bloque de código que describe el contenido de la página en un lenguaje que los buscadores y los sistemas de IA entienden sin ambigüedad. No ponen a nadie en el primer lugar por sí solos, pero reducen la probabilidad de que tu sitio se interprete mal.</p>\n<p>En este texto muestro por dónde empiezo cuando voy a marcar un sitio.</p>\n\n<h2>¿Qué son los datos estructurados?</h2>\n<p><strong>Los datos estructurados son información sobre la página organizada con el vocabulario de Schema.org, normalmente en formato JSON-LD.</strong> En lugar de que el buscador deduzca que un texto es un artículo, que un nombre es el autor y que una fecha es la de publicación, lo declaras de forma explícita.</p>\n<p>El formato JSON-LD va en un bloque de script separado del HTML visible. Eso facilita el mantenimiento, porque no necesitas tocar el diseño para marcar el contenido.</p>\n\n<h2>¿Por qué importan para las búsquedas con IA?</h2>\n<p><strong>Las respuestas generadas por IA dependen de entender entidades: quién es la empresa, quién escribió, de qué trata la página.</strong> Los datos estructurados dejan esas relaciones claras y consistentes entre las páginas del sitio.</p>\n<p>No garantizan una cita en herramientas como Google AI Overviews, ChatGPT o Perplexity. Lo que entra en una respuesta sigue dependiendo de que el contenido sea útil, directo y confiable. El marcado ayuda a la máquina a conectar ese contenido con la persona o empresa correcta.</p>\n\n<h2>¿Qué marcar primero?</h2>\n<table>\n<thead><tr><th>Tipo</th><th>Dónde usarlo</th><th>Qué declara</th></tr></thead>\n<tbody>\n<tr><td>Organization o Person</td><td>Página de inicio</td><td>Nombre, logo o foto, sitio, perfiles oficiales (sameAs)</td></tr>\n<tr><td>Article o BlogPosting</td><td>Cada post</td><td>Título, autor, fecha de publicación y de actualización</td></tr>\n<tr><td>BreadcrumbList</td><td>Páginas internas</td><td>Dónde está la página en la estructura del sitio</td></tr>\n<tr><td>Product o Service</td><td>Páginas comerciales</td><td>Qué se vende y quién lo vende</td></tr>\n<tr><td>LocalBusiness</td><td>Negocio con dirección física</td><td>Dirección, horario, zona atendida</td></tr>\n</tbody>\n</table>\n<h3>Empieza por la entidad principal</h3>\n<p>Organization o Person en la página de inicio es la base de todo. El campo sameAs conecta el sitio con los perfiles oficiales, como LinkedIn e Instagram, y ayuda a separarte de personas con el mismo nombre.</p>\n<h3>Después, autor y fecha en cada artículo</h3>\n<p>Un autor identificado y la fecha de actualización son señales simples de confianza. Conecta el autor del artículo con la misma entidad Person de la página de inicio, para que todo apunte a la misma persona.</p>\n\n<h2>¿Qué errores evitar?</h2>\n<ul>\n<li><strong>Marcar lo que no aparece en la página.</strong> Reseñas, precios o preguntas que el visitante no ve pueden tratarse como spam.</li>\n<li><strong>Información distinta entre páginas.</strong> El nombre de la empresa escrito de tres formas confunde más de lo que ayuda.</li>\n<li><strong>Esperar un resultado visual garantizado.</strong> Google decide cuándo mostrar resultados enriquecidos y ya limitó algunos tipos, como los de preguntas frecuentes, a pocos sitios.</li>\n<li><strong>Publicar sin validar.</strong> Un error de sintaxis hace que se ignore el bloque entero.</li>\n</ul>\n\n<h2>¿Cuánto tiempo tarda en verse el efecto?</h2>\n<p><strong>El buscador necesita rastrear la página otra vez para leer el marcado, lo que puede tomar de días a algunas semanas.</strong> Por eso no tiene sentido evaluar el resultado al día siguiente.</p>\n<p>Las señales más prácticas para seguir son tres: el marcado aparece sin errores en Search Console, las páginas importantes están indexadas y la forma en que se describe el sitio en las búsquedas y en las respuestas de IA se vuelve más precisa con el tiempo. Si una IA describe tu empresa con el nombre equivocado o con un servicio que no ofreces, revisa la entidad principal y los perfiles conectados a ella.</p>\n\n<h2>¿Cómo validar el marcado?</h2>\n<p><strong>Prueba cada tipo de página en la prueba de resultados enriquecidos de Google (Rich Results Test) y en el validador de Schema.org antes de publicar.</strong> Después, sigue los informes de mejoras en Google Search Console para ver los errores que aparezcan con el tiempo.</p>\n<p>En mi portafolio, cada página tiene la entidad Person conectada a los perfiles oficiales, y cada artículo del blog declara autor, fechas, la ruta de navegación y las preguntas frecuentes. Es un trabajo que se hace una vez en la plantilla del sitio y vale para todas las páginas nuevas.</p>",
+  "faq": [
+    {
+      "q": "¿Los datos estructurados mejoran el posicionamiento?",
+      "a": "No directamente. Ayudan al buscador a entender la página y pueden habilitar resultados enriquecidos, lo que suele mejorar la tasa de clics. El posicionamiento sigue dependiendo del contenido y de la autoridad del sitio."
+    },
+    {
+      "q": "¿Qué formato de datos estructurados usar?",
+      "a": "JSON-LD es el formato que recomienda Google y el más simple de mantener, porque queda separado del HTML visible de la página."
+    },
+    {
+      "q": "¿El schema ayuda a aparecer en ChatGPT y en AI Overviews?",
+      "a": "Ayuda a la máquina a entender quién es el autor y de qué trata la página, pero no garantiza una cita. El contenido directo, útil y confiable sigue siendo el factor principal."
+    },
+    {
+      "q": "¿Cómo saber si el schema está funcionando?",
+      "a": "Valida cada plantilla de página con las herramientas de Google y de Schema.org y sigue los informes de mejoras en Google Search Console."
+    }
+  ]
+}

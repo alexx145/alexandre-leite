@@ -1,0 +1,42 @@
+{
+  "slug": "agente-de-ia-para-calificar-leads",
+  "pt": "agente-de-ia-para-qualificar-leads",
+  "title": "Agente de IA para calificar leads: qué definir antes de activarlo",
+  "seo_title": "Agente de IA para calificar leads: qué definir antes",
+  "description": "La IA aplica el criterio que tú escribiste. Mira las 6 definiciones que deben existir antes de poner un agente de IA a calificar leads.",
+  "date": "2026-10-09",
+  "category": "CRM e automação",
+  "keywords": [
+    "agente de IA",
+    "calificación de leads",
+    "lead scoring",
+    "CRM",
+    "IA conversacional",
+    "marketing y ventas",
+    "BANT"
+  ],
+  "quick_answer": "Antes de poner un agente de IA a calificar leads, define por escrito seis cosas: el criterio de lead listo acordado con ventas, las pocas preguntas que cambian el siguiente paso, la regla de traspaso al vendedor, los límites de lo que la IA no responde, el aviso de que la persona habla con una IA y una revisión semanal de las conversaciones.",
+  "body_html": "<p>Un agente de IA para calificar leads se volvió un pedido común en marketing. El riesgo es activar la herramienta antes de definir qué es un buen lead. En ese caso, la IA solo repite la confusión, más rápido.</p>\n<p>En este texto muestro lo que defino antes de poner a un agente a conversar con contactos reales.</p>\n\n<h2>¿Qué hace un agente de IA en la calificación de leads?</h2>\n<p><strong>Un agente de IA de calificación conversa con el contacto, hace las preguntas acordadas, clasifica el lead según un criterio y deriva los que están listos a un vendedor.</strong> No decide solo qué es un buen lead. Aplica la regla que escribió el equipo.</p>\n<p>La ganancia principal es el tiempo de respuesta. Quien llena un formulario de noche o el fin de semana recibe atención al momento, y el vendedor empieza el día con las conversaciones ya resumidas.</p>\n\n<h2>¿Cuáles son las 6 definiciones que van antes de la herramienta?</h2>\n<h3>1. Criterio escrito</h3>\n<p>Perfil, necesidad y momento de compra, acordados con ventas. Si marketing y ventas no coinciden en qué es un lead listo, la IA va a heredar ese desacuerdo. Modelos conocidos, como BANT (presupuesto, autoridad, necesidad y plazo), sirven de punto de partida.</p>\n<h3>2. Pocas preguntas</h3>\n<p>Solo las que cambian el siguiente paso. Si la respuesta no altera el destino del lead, la pregunta no necesita existir.</p>\n<h3>3. Regla de traspaso</h3>\n<p>Define cuándo el lead pasa a un vendedor y con qué resumen de la conversación. El vendedor no debería tener que preguntar de nuevo lo que la persona ya respondió.</p>\n<h3>4. Límites</h3>\n<p>Haz una lista de lo que la IA no responde, como precio final, condiciones de contrato y plazos de entrega. En esos casos, avisa que un especialista continuará la conversación.</p>\n<h3>5. Transparencia</h3>\n<p>La persona sabe que habla con una IA y puede pedir un humano en cualquier momento. Ocultarlo perjudica la confianza cuando el contacto se da cuenta.</p>\n<h3>6. Revisión semanal</h3>\n<p>Lee conversaciones reales y compara la clasificación de la IA con lo que encontró ventas. En esa revisión descubres preguntas mal formuladas y criterios que necesitan ajuste.</p>\n\n<h2>¿Cómo escribir el criterio de lead listo?</h2>\n<p><strong>Escribe el criterio en frases que cualquier persona del equipo pueda aplicar de la misma forma.</strong> Términos como \"lead caliente\" no sirven, porque cada vendedor los entiende a su manera.</p>\n<table>\n<thead><tr><th>Dimensión</th><th>Vago</th><th>Aplicable</th></tr></thead>\n<tbody>\n<tr><td>Perfil</td><td>Cliente con potencial</td><td>Empresa del segmento que atendemos, en nuestra zona</td></tr>\n<tr><td>Necesidad</td><td>Mostró interés</td><td>Describió un problema que el producto resuelve</td></tr>\n<tr><td>Momento</td><td>Quiere comprar pronto</td><td>Piensa decidir en los próximos 30 días</td></tr>\n<tr><td>Siguiente paso</td><td>Pasar a ventas</td><td>Agendar visita o reunión con fecha y hora</td></tr>\n</tbody>\n</table>\n\n<h2>¿Cómo saber si el agente está funcionando?</h2>\n<p>Mira lo que pasa después del traspaso, no solo el volumen de conversaciones. Tres números ayudan:</p>\n<ul>\n<li>Tiempo hasta la primera respuesta al lead.</li>\n<li>Proporción de leads derivados que ventas acepta como listos.</li>\n<li>Conversión de lead en venta, comparada con el período anterior.</li>\n</ul>\n<p>Si ventas rechaza muchos leads que la IA marcó como listos, el problema está en el criterio o en las preguntas, no en la herramienta.</p>\n\n<h2>¿Qué aprendí usando un agente de IA en ventas?</h2>\n<p>Trabajé con una concesionaria de vehículos en EE. UU. donde implementé y entrené un agente de IA conversacional para calificar contactos fuera del horario comercial y agendar visitas a la tienda. Junto con landing pages rehechas y una secuencia de seguimiento estandarizada para los vendedores, la conversión de lead en venta subió 20%. El caso está en los <a href=\"../#resultados\">resultados de mi portafolio</a>.</p>\n<p>Lo que me quedó de ese trabajo es que marketing y ventas necesitan usar la misma definición de lead listo, y eso va antes de cualquier herramienta. La página que recibe el contacto también cuenta: escribí sobre ella en <a href=\"custo-por-lead-alto-landing-page.html\">6 puntos de la landing page para revisar antes de subir el presupuesto</a>.</p>\n<blockquote>En resumen: la IA le da escala al proceso. El criterio sigue siendo decisión del equipo.</blockquote>",
+  "faq": [
+    {
+      "q": "¿Qué es la calificación de leads?",
+      "a": "Es el proceso de evaluar si un contacto tiene el perfil, la necesidad y el momento de compra para que lo atienda un vendedor. Evita que el equipo de ventas pierda tiempo con contactos que todavía no están listos."
+    },
+    {
+      "q": "¿La IA reemplaza al vendedor en la calificación?",
+      "a": "No. La IA hace la primera atención, reúne la información acordada y deriva los leads listos. La negociación, las excepciones y las decisiones sobre el criterio siguen en manos de las personas."
+    },
+    {
+      "q": "¿Tengo que avisar que la atención la hace una IA?",
+      "a": "Es la práctica que recomiendo. Informar que la persona habla con una IA y ofrecer la opción de un agente humano preserva la confianza y evita frustraciones."
+    },
+    {
+      "q": "¿Qué es BANT?",
+      "a": "Es un modelo de calificación que evalúa cuatro puntos: presupuesto (Budget), autoridad para decidir (Authority), necesidad (Need) y plazo (Timeline). Se puede adaptar al ciclo de venta de cada empresa."
+    },
+    {
+      "q": "¿Con qué frecuencia debo revisar las conversaciones del agente?",
+      "a": "Cada semana, al menos al principio. Leer conversaciones reales y comparar la clasificación de la IA con lo que reporta ventas muestra rápido qué ajustar en las preguntas y en el criterio."
+    }
+  ]
+}

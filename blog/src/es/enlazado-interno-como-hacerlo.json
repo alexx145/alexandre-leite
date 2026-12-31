@@ -1,0 +1,38 @@
+{
+  "slug": "enlazado-interno-como-hacerlo",
+  "pt": "linkagem-interna-como-fazer",
+  "title": "Enlazado interno: cómo conectar las páginas del sitio para Google y para el lector",
+  "seo_title": "Enlazado interno: cómo conectar las páginas de tu sitio",
+  "description": "Cómo planificar enlaces internos: páginas pilar, texto ancla, páginas huérfanas y una rutina simple para revisar los enlaces con cada contenido nuevo.",
+  "date": "2026-11-06",
+  "category": "SEO e IA",
+  "keywords": [
+    "enlazado interno",
+    "enlaces internos",
+    "texto ancla",
+    "página pilar",
+    "páginas huérfanas",
+    "SEO on-page",
+    "arquitectura del sitio"
+  ],
+  "quick_answer": "El enlazado interno es conectar las páginas de tu propio sitio con enlaces dentro del texto. Elige las páginas más importantes, haz que los contenidos relacionados apunten a ellas con un texto ancla que describa el destino y asegúrate de que ninguna página quede sin enlaces entrantes. Con cada artículo nuevo, agrega enlaces de ida y de vuelta.",
+  "body_html": "<p>Mucha gente publica un buen artículo y espera que aparezca en Google solo. Pero Google descubre y entiende las páginas, en buena parte, a través de los enlaces. Si un contenido nuevo no recibe ningún enlace de otras páginas del sitio, tarda más en encontrarse y parece menos importante de lo que es.</p>\n<p>El enlazado interno es una de las tareas de SEO más baratas: no depende de nadie externo y se puede hacer en cualquier CMS. Abajo está el proceso que uso.</p>\n\n<h2>¿Por qué importan los enlaces internos?</h2>\n<p>Los enlaces internos hacen tres cosas al mismo tiempo:</p>\n<ul>\n<li><strong>Ayudan a Google a encontrar páginas:</strong> el robot sigue enlaces. Una página sin enlaces entrantes es más difícil de rastrear.</li>\n<li><strong>Muestran qué es lo más importante:</strong> las páginas que reciben muchos enlaces del propio sitio suelen verse como centrales.</li>\n<li><strong>Explican el tema de cada página:</strong> el texto del enlace (texto ancla) da contexto sobre el destino.</li>\n</ul>\n<p>Para el lector, el efecto es simple: encuentra el siguiente paso sin volver a la búsqueda.</p>\n\n<h2>¿Por dónde empezar?</h2>\n<p>Antes de salir a poner enlaces, define qué páginas quieres fortalecer. Normalmente son las que generan negocio: páginas de servicio, de producto, de demostración o las guías más completas de cada tema. A esas las llamo páginas pilar.</p>\n<p>Después, agrupa los contenidos por tema. Cada grupo debe tener una página pilar y varios artículos de apoyo que responden dudas más específicas. La regla: los artículos de apoyo apuntan a la pilar y la pilar apunta a los artículos de apoyo.</p>\n<table>\n<thead><tr><th>Tipo de página</th><th>Recibe enlaces de</th><th>Apunta a</th></tr></thead>\n<tbody>\n<tr><td>Página pilar</td><td>Artículos de apoyo del mismo tema, menú y página de inicio</td><td>Artículos de apoyo y página de conversión</td></tr>\n<tr><td>Artículo de apoyo</td><td>Página pilar y artículos vecinos</td><td>Página pilar y uno o dos artículos relacionados</td></tr>\n<tr><td>Página de conversión</td><td>Pilar y artículos con intención de compra</td><td>Pocos enlaces, para no distraer</td></tr>\n</tbody>\n</table>\n\n<h2>¿Cómo escribir el texto ancla?</h2>\n<p>El texto ancla debe decir qué va a encontrar la persona al hacer clic. \"Haz clic aquí\" y \"saber más\" no dicen nada. \"Cómo armar un flujo de correos para clientes inactivos\" sí lo dice.</p>\n<p>Algunos cuidados:</p>\n<ol>\n<li>Varía el texto. No uses exactamente la misma frase en todos los enlaces a la misma página.</li>\n<li>Pon el enlace en medio del texto, donde tenga sentido para quien lee.</li>\n<li>Evita demasiados enlaces en el mismo párrafo. Si todo es enlace, nada se destaca.</li>\n<li>No apuntes dos anclas iguales a páginas distintas. Confunde al lector y a Google.</li>\n</ol>\n\n<h2>¿Qué son las páginas huérfanas y cómo encontrarlas?</h2>\n<p>Una página huérfana es aquella a la que no enlaza ninguna otra página del sitio. Puede estar en el sitemap, pero sin enlaces entrantes queda aislada.</p>\n<p>Para encontrarlas, compara la lista de URL del sitemap con las páginas que reciben enlaces internos. Herramientas de rastreo como Screaming Frog o el informe de enlaces de Google Search Console ayudan. En un sitio pequeño, una hoja de cálculo sirve: haz una lista de las páginas y anota cuántos enlaces internos recibe cada una.</p>\n<blockquote>Si no puedes llegar a una página haciendo clic desde la página de inicio, a Google también le va a costar más.</blockquote>\n\n<h2>¿Qué rutina seguir con cada contenido nuevo?</h2>\n<p>La forma más fácil de mantener el enlazado al día es convertirlo en hábito con cada publicación:</p>\n<ul>\n<li><strong>Enlaces de salida:</strong> el artículo nuevo apunta a la página pilar del tema y a uno o dos artículos relacionados.</li>\n<li><strong>Enlaces de entrada:</strong> vuelve a dos o tres contenidos antiguos del mismo tema y agrega un enlace al nuevo. Este es el paso que más gente olvida.</li>\n<li><strong>Revisión trimestral:</strong> busca enlaces rotos, enlaces que pasan por redirecciones y páginas huérfanas.</li>\n</ul>\n<p>Para encontrar los contenidos antiguos correctos, busca en Google site:tudominio.com seguido del tema. Los primeros resultados suelen ser los mejores lugares para poner el enlace.</p>\n\n<h2>¿El enlazado interno ayuda a aparecer en respuestas de IA?</h2>\n<p>De forma indirecta, sí. Las herramientas de IA que buscan en la web también dependen de páginas fáciles de rastrear y de entender. Un sitio organizado por temas, con páginas pilar claras y enlaces descriptivos, deja más claro de qué hablas en profundidad. No garantiza una cita, pero quita obstáculos del camino.</p>",
+  "faq": [
+    {
+      "q": "¿Cuántos enlaces internos debo poner en un artículo?",
+      "a": "No hay un número fijo. Pon los enlaces que ayudan al lector en el siguiente paso: normalmente la página pilar del tema y uno o dos artículos relacionados son suficientes."
+    },
+    {
+      "q": "¿Los enlaces del menú y del pie de página cuentan como enlaces internos?",
+      "a": "Sí, pero los enlaces dentro del texto suelen pasar más contexto, porque vienen acompañados del tema que los rodea. Usa los dos."
+    },
+    {
+      "q": "¿Debo usar la misma palabra clave en todos los textos ancla?",
+      "a": "No. Varía el texto manteniendo el sentido. Repetir exactamente la misma ancla en todos los enlaces suena artificial para el lector."
+    },
+    {
+      "q": "¿Con qué frecuencia revisar los enlaces internos?",
+      "a": "Agrega enlaces con cada contenido nuevo y haz una revisión general cada tres meses, buscando enlaces rotos, redirecciones y páginas huérfanas."
+    }
+  ]
+}

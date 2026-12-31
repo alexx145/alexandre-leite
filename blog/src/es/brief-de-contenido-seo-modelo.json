@@ -1,0 +1,38 @@
+{
+  "slug": "brief-de-contenido-seo-modelo",
+  "pt": "briefing-de-conteudo-seo-modelo",
+  "title": "Brief de contenido para SEO: qué incluir antes de escribir cualquier artículo",
+  "seo_title": "Brief de contenido para SEO: qué incluir, con modelo",
+  "description": "Qué poner en un brief de contenido para SEO: búsqueda principal, intención, preguntas, estructura, fuentes y enlaces, con un modelo para copiar.",
+  "date": "2026-11-08",
+  "category": "SEO e IA",
+  "keywords": [
+    "brief de contenido",
+    "content brief",
+    "brief SEO",
+    "intención de búsqueda",
+    "pauta de contenido",
+    "SEO para IA",
+    "producción de contenido"
+  ],
+  "quick_answer": "Un brief de contenido para SEO define, antes de escribir, la búsqueda principal, la intención de quien busca, las preguntas que el texto debe responder, la estructura de subtítulos, las fuentes y los enlaces internos. Evita textos genéricos, reduce el retrabajo en la revisión y le deja claro al redactor lo que la página debe entregar para competir.",
+  "body_html": "<p>Buena parte de los textos que no posicionan tienen el mismo problema: se escribieron sin que nadie decidiera antes qué necesitaba resolver la página. El redactor recibe solo un tema, como \"escribir sobre email marketing\", y entrega un texto correcto, pero parecido a otros cien que ya existen.</p>\n<p>El brief es el paso que resuelve esto. Funciona como la pauta en el periodismo: antes de investigar y escribir, alguien define el ángulo, lo que hay que responder y con qué fuentes. Abajo está lo que pongo en un brief de SEO.</p>\n\n<h2>¿Qué necesita tener un brief de contenido?</h2>\n<table>\n<thead><tr><th>Campo</th><th>Qué definir</th></tr></thead>\n<tbody>\n<tr><td>Búsqueda principal</td><td>La consulta que la página quiere responder, tal como la escribe la gente</td></tr>\n<tr><td>Intención</td><td>Aprender, comparar, elegir un proveedor o resolver un problema ahora</td></tr>\n<tr><td>Lector</td><td>Quién busca y qué sabe ya sobre el tema</td></tr>\n<tr><td>Respuesta directa</td><td>La respuesta en dos o tres frases, que abrirá el texto</td></tr>\n<tr><td>Preguntas</td><td>Las dudas relacionadas que el texto debe cubrir</td></tr>\n<tr><td>Estructura</td><td>Los subtítulos, de preferencia en forma de pregunta</td></tr>\n<tr><td>Fuentes</td><td>Datos, estudios, especialistas o documentación oficial que se usarán</td></tr>\n<tr><td>Enlaces</td><td>Páginas internas a las que apunta el texto y páginas que apuntarán a él</td></tr>\n<tr><td>Llamada a la acción</td><td>El siguiente paso que debe dar el lector</td></tr>\n</tbody>\n</table>\n\n<h2>¿Cómo descubrir la intención de búsqueda?</h2>\n<p>Busca la consulta principal en Google y mira con atención la primera página. Si aparecen guías y artículos, la intención es aprender. Si aparecen comparativas y listas de herramientas, la persona está eligiendo. Si aparecen páginas de servicio y tiendas, quiere contratar o comprar.</p>\n<p>Escribir una guía para una búsqueda en la que Google muestra páginas de servicio rara vez funciona, por mejor que sea el texto. El brief debe registrar esa lectura, para que el redactor no vaya en la dirección equivocada.</p>\n\n<h2>¿De dónde sacar las preguntas que el texto debe responder?</h2>\n<ul>\n<li><strong>Google Search Console:</strong> consultas que ya traen impresiones a páginas parecidas de tu sitio.</li>\n<li><strong>\"Más preguntas\":</strong> el recuadro de preguntas de la página de resultados.</li>\n<li><strong>Equipos de ventas y atención:</strong> las dudas que hacen los clientes antes de comprar suelen ser los mejores temas.</li>\n<li><strong>Herramientas de IA:</strong> pregúntale el tema a ChatGPT o a Perplexity y mira qué subtemas aparecen. Úsalo como punto de partida, no como fuente.</li>\n</ul>\n\n<h2>¿Por qué la respuesta directa va en el brief?</h2>\n<p>Porque es la parte más importante del texto y la más fácil de errar. Cuando quien planifica escribe la respuesta en dos o tres frases, queda claro si el tema está bien entendido. Esa respuesta abre el artículo, ayuda al lector con prisa y aumenta la probabilidad de que la página se use como fuente en resúmenes de IA.</p>\n<blockquote>Si no puedes escribir la respuesta en tres frases en el brief, el texto todavía no está listo para escribirse.</blockquote>\n\n<h2>¿Cuánto detalle poner en la estructura?</h2>\n<p>Lo suficiente para que el redactor sepa qué cubrir, sin encorsetar el texto. Una lista de subtítulos con una línea que explique qué debe responder cada sección suele bastar. Indica también lo que no entra, para evitar desvíos: si el artículo trata de un flujo de correos para clientes inactivos, no hace falta explicar qué es el email marketing.</p>\n\n<h2>¿Cómo es un modelo de brief?</h2>\n<ol>\n<li><strong>Búsqueda principal:</strong> ...</li>\n<li><strong>Búsquedas secundarias:</strong> ...</li>\n<li><strong>Intención:</strong> aprender / comparar / contratar / resolver ahora</li>\n<li><strong>Lector:</strong> quién es y qué sabe ya</li>\n<li><strong>Respuesta directa (hasta 60 palabras):</strong> ...</li>\n<li><strong>Subtítulos y qué responde cada uno:</strong> ...</li>\n<li><strong>Lo que no entra:</strong> ...</li>\n<li><strong>Fuentes obligatorias:</strong> ...</li>\n<li><strong>Enlaces internos (de salida y de entrada):</strong> ...</li>\n<li><strong>Llamada a la acción:</strong> ...</li>\n<li><strong>Cómo lo vamos a medir:</strong> consulta principal, clics y conversiones de la página</li>\n</ol>\n<p>Un brief así toma de 20 a 40 minutos. Ese tiempo vuelve en la revisión: el texto llega más cerca de lo que necesitaba ser y la conversación entre quien planifica y quien escribe se vuelve más concreta.</p>",
+  "faq": [
+    {
+      "q": "¿Quién debe hacer el brief de contenido?",
+      "a": "Quien conoce la estrategia de SEO y el negocio, normalmente el analista de SEO o el responsable de contenido. El redactor puede sugerir ajustes, pero la búsqueda principal y la intención deben estar definidas antes."
+    },
+    {
+      "q": "¿El brief de contenido sirve para textos hechos con IA?",
+      "a": "Sirve todavía más. Sin un brief claro, la IA tiende a producir texto genérico. Con la búsqueda, la intención, las preguntas, las fuentes y la estructura definidas, el borrador sale más cerca de lo que la página necesita."
+    },
+    {
+      "q": "¿El brief debe definir el largo del texto?",
+      "a": "Es mejor definir lo que hay que responder que un número de palabras. El largo correcto es el necesario para cubrir las preguntas con claridad."
+    },
+    {
+      "q": "¿Necesito una herramienta paga para armar un brief?",
+      "a": "No. Google Search Console, la propia página de resultados de Google y las conversaciones con el equipo comercial ya dan material suficiente para la mayoría de los briefs."
+    }
+  ]
+}
